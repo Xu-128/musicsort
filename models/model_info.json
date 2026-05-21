@@ -1,0 +1,13 @@
+{
+  "feature_dim": 1000,
+  "pca_n_components": 104,
+  "train_samples": 226,
+  "test_samples": 132,
+  "labels": [
+    "un-voices",
+    "voices"
+  ],
+  "accuracy": 0.8939393939393939,
+  "feature_description": "MFCC(20) + delta + delta2 stats (mean/std/min/max/median), Log-Mel(128) stats, Spectral Centroid/Rolloff/Bandwidth stats, Spectral Contrast(7) stats, Zero Crossing Rate stats, RMS Energy stats. Total fixed-length: 1000 features.",
+  "created_at": "2026-05-20T15:22:03.081024+00:00"
+}
