@@ -1,3 +1,6 @@
 testing/
 training/
+musdb18/
 .claude/
+*.zip
+TODO.md
