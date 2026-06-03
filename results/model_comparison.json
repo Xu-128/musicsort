@@ -1,0 +1,38 @@
+[
+  {
+    "model": "svm",
+    "display_name": "SVM",
+    "accuracy": 0.91,
+    "precision": 0.902,
+    "recall": 0.92,
+    "f1": 0.9109,
+    "roc_auc": 0.9872,
+    "train_time_sec": 0.052,
+    "predict_time_sec": 0.0054,
+    "model_size_kb": 405.5
+  },
+  {
+    "model": "bp",
+    "display_name": "BP 神经网络",
+    "accuracy": 0.92,
+    "precision": 0.875,
+    "recall": 0.98,
+    "f1": 0.9245,
+    "roc_auc": 0.9632,
+    "train_time_sec": 0.099,
+    "predict_time_sec": 0.002,
+    "model_size_kb": 559.0
+  },
+  {
+    "model": "bayes",
+    "display_name": "高斯朴素贝叶斯",
+    "accuracy": 0.74,
+    "precision": 0.6714,
+    "recall": 0.94,
+    "f1": 0.7833,
+    "roc_auc": 0.9516,
+    "train_time_sec": 0.045,
+    "predict_time_sec": 0.0035,
+    "model_size_kb": 337.3
+  }
+]

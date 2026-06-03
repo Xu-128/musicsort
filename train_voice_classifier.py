@@ -169,3 +169,8 @@ print(f"Model info saved to {INFO_PATH}")
 print("\n" + "=" * 60)
 print("Done.")
 print("=" * 60)
+
+print(
+    "\nTo compare SVM, BP and Bayes models, run:\n"
+    "  python train_compare_classifiers.py"
+)

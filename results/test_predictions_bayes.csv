@@ -1,0 +1,101 @@
+file_path,true_label,true_label_name,predicted_label,predicted_label_name,probability_un_voice,probability_voice,correct
+D:\Work\MusicSort\testing\voices\Al James - Schoolboy Facination.stem_vocals.mp3,1,voices,1,voices,0.0025052499520906678,0.9974947500479161,True
+D:\Work\MusicSort\testing\voices\AM Contra - Heart Peripheral.stem_vocals.mp3,1,voices,1,voices,0.00771983159243858,0.9922801684075564,True
+D:\Work\MusicSort\testing\voices\Angels In Amplifiers - I'm Alright.stem_vocals.mp3,1,voices,1,voices,0.004051494407112662,0.9959485055928837,True
+D:\Work\MusicSort\testing\voices\Arise - Run Run Run.stem_vocals.mp3,1,voices,0,un-voices,0.6880228550842964,0.31197714491569,False
+D:\Work\MusicSort\testing\voices\Ben Carrigan - We'll Talk About It All Tonight.stem_vocals.mp3,1,voices,1,voices,0.008957394381439334,0.9910426056185663,True
+D:\Work\MusicSort\testing\voices\BKS - Bulldozer.stem_vocals.mp3,1,voices,1,voices,0.010271446865011646,0.9897285531349946,True
+D:\Work\MusicSort\testing\voices\BKS - Too Much.stem_vocals.mp3,1,voices,1,voices,0.00873423940608324,0.9912657605939141,True
+D:\Work\MusicSort\testing\voices\Bobby Nobody - Stitch Up.stem_vocals.mp3,1,voices,1,voices,0.0022630747484236337,0.9977369252515812,True
+D:\Work\MusicSort\testing\voices\Buitraker - Revo X.stem_vocals.mp3,1,voices,1,voices,0.014392789114697383,0.9856072108853077,True
+D:\Work\MusicSort\testing\voices\Carlos Gonzalez - A Place For Us.stem_vocals.mp3,1,voices,1,voices,0.005372449467296723,0.9946275505327112,True
+D:\Work\MusicSort\testing\voices\Cristina Vane - So Easy.stem_vocals.mp3,1,voices,1,voices,0.00966776872713359,0.9903322312728735,True
+D:\Work\MusicSort\testing\voices\Detsky Sad - Walkie Talkie.stem_vocals.mp3,1,voices,1,voices,0.019253434963169502,0.9807465650368171,True
+D:\Work\MusicSort\testing\voices\Enda Reilly - Cur An Long Ag Seol.stem_vocals.mp3,1,voices,1,voices,0.010180079230880932,0.989819920769112,True
+D:\Work\MusicSort\testing\voices\Forkupines - Semantics.stem_vocals.mp3,1,voices,1,voices,0.01410336933857781,0.9858966306614264,True
+D:\Work\MusicSort\testing\voices\Georgia Wonder - Siren.stem_vocals.mp3,1,voices,1,voices,0.015986599270371778,0.9840134007296376,True
+D:\Work\MusicSort\testing\voices\Girls Under Glass - We Feel Alright.stem_vocals.mp3,1,voices,1,voices,0.019254873893456145,0.9807451261065467,True
+D:\Work\MusicSort\testing\voices\Hollow Ground - Ill Fate.stem_vocals.mp3,1,voices,1,voices,0.10415632449924611,0.8958436755007672,True
+D:\Work\MusicSort\testing\voices\James Elder & Mark M Thompson - The English Actor.stem_vocals.mp3,1,voices,1,voices,0.002413511171804657,0.9975864888281877,True
+D:\Work\MusicSort\testing\voices\Juliet's Rescue - Heartbeats.stem_vocals.mp3,1,voices,1,voices,0.04192492815770401,0.9580750718422919,True
+D:\Work\MusicSort\testing\voices\Little Chicago's Finest - My Own.stem_vocals.mp3,1,voices,1,voices,0.0565770556294647,0.9434229443705404,True
+D:\Work\MusicSort\testing\voices\Louis Cressy Band - Good Time.stem_vocals.mp3,1,voices,1,voices,0.00703778248635418,0.9929622175136523,True
+D:\Work\MusicSort\testing\voices\Lyndsey Ollard - Catching Up.stem_vocals.mp3,1,voices,1,voices,0.027327242242515107,0.9726727577574866,True
+D:\Work\MusicSort\testing\voices\M.E.R.C. Music - Knockout.stem_vocals.mp3,1,voices,1,voices,0.003672134715038329,0.9963278652849688,True
+D:\Work\MusicSort\testing\voices\Moosmusic - Big Dummy Shake.stem_vocals.mp3,1,voices,1,voices,0.008944063003192565,0.9910559369968038,True
+D:\Work\MusicSort\testing\voices\Motor Tapes - Shore.stem_vocals.mp3,1,voices,1,voices,0.05025807628803415,0.9497419237119717,True
+D:\Work\MusicSort\testing\voices\Mu - Too Bright.stem_vocals.mp3,1,voices,1,voices,0.01589387519138963,0.9841061248086158,True
+D:\Work\MusicSort\testing\voices\Nerve 9 - Pray For The Rain.stem_vocals.mp3,1,voices,1,voices,0.0023041797511241927,0.9976958202488728,True
+D:\Work\MusicSort\testing\voices\PR - Happy Daze.stem_vocals.mp3,1,voices,0,un-voices,0.99801865198971,0.001981348010294642,False
+D:\Work\MusicSort\testing\voices\PR - Oh No.stem_vocals.mp3,1,voices,0,un-voices,0.6976010543137543,0.3023989456862488,False
+D:\Work\MusicSort\testing\voices\Punkdisco - Oral Hygiene.stem_vocals.mp3,1,voices,1,voices,0.08247378370927926,0.9175262162907134,True
+D:\Work\MusicSort\testing\voices\Raft Monk - Tiring.stem_vocals.mp3,1,voices,1,voices,0.0183642768131899,0.981635723186813,True
+D:\Work\MusicSort\testing\voices\Sambasevam Shanmugam - Kaathaadi.stem_vocals.mp3,1,voices,1,voices,0.010807126227790181,0.9891928737722157,True
+D:\Work\MusicSort\testing\voices\Secretariat - Borderline.stem_vocals.mp3,1,voices,1,voices,0.018238831872655067,0.9817611681273491,True
+D:\Work\MusicSort\testing\voices\Secretariat - Over The Top.stem_vocals.mp3,1,voices,1,voices,0.012357233207991347,0.9876427667919976,True
+D:\Work\MusicSort\testing\voices\Side Effects Project - Sing With Me.stem_vocals.mp3,1,voices,1,voices,0.013521866945034265,0.9864781330549574,True
+D:\Work\MusicSort\testing\voices\Signe Jakobsen - What Have You Done To Me.stem_vocals.mp3,1,voices,1,voices,0.00225689463488339,0.9977431053651142,True
+D:\Work\MusicSort\testing\voices\Skelpolu - Resurrection.stem_vocals.mp3,1,voices,1,voices,0.021935606215586784,0.9780643937844169,True
+D:\Work\MusicSort\testing\voices\Speak Softly - Broken Man.stem_vocals.mp3,1,voices,1,voices,0.03687409802188271,0.9631259019781199,True
+D:\Work\MusicSort\testing\voices\Speak Softly - Like Horses.stem_vocals.mp3,1,voices,1,voices,0.07760580821220035,0.9223941917878112,True
+D:\Work\MusicSort\testing\voices\The Doppler Shift - Atrophy.stem_vocals.mp3,1,voices,1,voices,0.022950737349920022,0.9770492626500729,True
+D:\Work\MusicSort\testing\voices\The Easton Ellises (Baumi) - SDRNR.stem_vocals.mp3,1,voices,1,voices,0.031191250720318968,0.968808749279668,True
+D:\Work\MusicSort\testing\voices\The Easton Ellises - Falcon 69.stem_vocals.mp3,1,voices,1,voices,0.009820483662124234,0.9901795163378787,True
+D:\Work\MusicSort\testing\voices\The Long Wait - Dark Horses.stem_vocals.mp3,1,voices,1,voices,0.017722405830238395,0.982277594169764,True
+D:\Work\MusicSort\testing\voices\The Mountaineering Club - Mallory.stem_vocals.mp3,1,voices,1,voices,0.0066120050894584404,0.993387994910529,True
+D:\Work\MusicSort\testing\voices\The Sunshine Garcia Band - For I Am The Moon.stem_vocals.mp3,1,voices,1,voices,0.010612242254697236,0.9893877577452926,True
+D:\Work\MusicSort\testing\voices\Timboz - Pony.stem_vocals.mp3,1,voices,1,voices,0.0667327094368976,0.9332672905631052,True
+D:\Work\MusicSort\testing\voices\Tom McKenzie - Directions.stem_vocals.mp3,1,voices,1,voices,0.012927646992065781,0.9870723530079388,True
+D:\Work\MusicSort\testing\voices\Triviul feat. The Fiend - Widow.stem_vocals.mp3,1,voices,1,voices,0.016652247643354094,0.9833477523566493,True
+D:\Work\MusicSort\testing\voices\We Fell From The Sky - Not You.stem_vocals.mp3,1,voices,1,voices,0.02582826263208586,0.9741717373679076,True
+D:\Work\MusicSort\testing\voices\Zeno - Signs.stem_vocals.mp3,1,voices,1,voices,0.0019890542132810006,0.9980109457867303,True
+D:\Work\MusicSort\testing\un-voices\Al James - Schoolboy Facination.stem_unvoice.mp3,0,un-voices,1,voices,0.23501811577639634,0.764981884223605,False
+D:\Work\MusicSort\testing\un-voices\AM Contra - Heart Peripheral.stem_unvoice.mp3,0,un-voices,1,voices,0.3824963456916799,0.6175036543083063,False
+D:\Work\MusicSort\testing\un-voices\Angels In Amplifiers - I'm Alright.stem_unvoice.mp3,0,un-voices,1,voices,0.11019464281748143,0.8898053571825243,False
+D:\Work\MusicSort\testing\un-voices\Arise - Run Run Run.stem_unvoice.mp3,0,un-voices,0,un-voices,0.989960392989659,0.010039607010350214,True
+D:\Work\MusicSort\testing\un-voices\Ben Carrigan - We'll Talk About It All Tonight.stem_unvoice.mp3,0,un-voices,0,un-voices,0.5781953261552304,0.421804673844761,True
+D:\Work\MusicSort\testing\un-voices\BKS - Bulldozer.stem_unvoice.mp3,0,un-voices,1,voices,0.08361032337632784,0.9163896766236808,False
+D:\Work\MusicSort\testing\un-voices\BKS - Too Much.stem_unvoice.mp3,0,un-voices,1,voices,0.31181986295881714,0.6881801370411795,False
+D:\Work\MusicSort\testing\un-voices\Bobby Nobody - Stitch Up.stem_unvoice.mp3,0,un-voices,0,un-voices,0.6160838656743004,0.3839161343257002,True
+D:\Work\MusicSort\testing\un-voices\Buitraker - Revo X.stem_unvoice.mp3,0,un-voices,0,un-voices,0.6034050736586055,0.39659492634139293,True
+D:\Work\MusicSort\testing\un-voices\Carlos Gonzalez - A Place For Us.stem_unvoice.mp3,0,un-voices,1,voices,0.4091532673586516,0.5908467326413472,False
+D:\Work\MusicSort\testing\un-voices\Cristina Vane - So Easy.stem_unvoice.mp3,0,un-voices,1,voices,0.1967110552298804,0.8032889447701296,False
+D:\Work\MusicSort\testing\un-voices\Detsky Sad - Walkie Talkie.stem_unvoice.mp3,0,un-voices,1,voices,0.3978124169956896,0.602187583004323,False
+D:\Work\MusicSort\testing\un-voices\Enda Reilly - Cur An Long Ag Seol.stem_unvoice.mp3,0,un-voices,0,un-voices,0.6982908878145854,0.3017091121854072,True
+D:\Work\MusicSort\testing\un-voices\Forkupines - Semantics.stem_unvoice.mp3,0,un-voices,0,un-voices,0.6557740890453586,0.3442259109546424,True
+D:\Work\MusicSort\testing\un-voices\Georgia Wonder - Siren.stem_unvoice.mp3,0,un-voices,0,un-voices,0.631768620685032,0.3682313793149562,True
+D:\Work\MusicSort\testing\un-voices\Girls Under Glass - We Feel Alright.stem_unvoice.mp3,0,un-voices,0,un-voices,0.6101867082811707,0.38981329171883083,True
+D:\Work\MusicSort\testing\un-voices\Hollow Ground - Ill Fate.stem_unvoice.mp3,0,un-voices,0,un-voices,0.6524193131101864,0.34758068688981575,True
+D:\Work\MusicSort\testing\un-voices\James Elder & Mark M Thompson - The English Actor.stem_unvoice.mp3,0,un-voices,1,voices,0.19287230763886706,0.8071276923611227,False
+D:\Work\MusicSort\testing\un-voices\Juliet's Rescue - Heartbeats.stem_unvoice.mp3,0,un-voices,1,voices,0.37909815098999355,0.6209018490100073,False
+D:\Work\MusicSort\testing\un-voices\Little Chicago's Finest - My Own.stem_unvoice.mp3,0,un-voices,0,un-voices,0.9995797569719311,0.0004202430280776342,True
+D:\Work\MusicSort\testing\un-voices\Louis Cressy Band - Good Time.stem_unvoice.mp3,0,un-voices,1,voices,0.21323909897312657,0.7867609010268697,False
+D:\Work\MusicSort\testing\un-voices\Lyndsey Ollard - Catching Up.stem_unvoice.mp3,0,un-voices,0,un-voices,0.5659117408391215,0.43408825916088967,True
+D:\Work\MusicSort\testing\un-voices\M.E.R.C. Music - Knockout.stem_unvoice.mp3,0,un-voices,0,un-voices,0.6842978347435634,0.31570216525642547,True
+D:\Work\MusicSort\testing\un-voices\Moosmusic - Big Dummy Shake.stem_unvoice.mp3,0,un-voices,0,un-voices,0.6056791960963542,0.3943208039036522,True
+D:\Work\MusicSort\testing\un-voices\Motor Tapes - Shore.stem_unvoice.mp3,0,un-voices,0,un-voices,0.9284380148771116,0.07156198512287802,True
+D:\Work\MusicSort\testing\un-voices\Mu - Too Bright.stem_unvoice.mp3,0,un-voices,1,voices,0.4273274908018323,0.5726725091981625,False
+D:\Work\MusicSort\testing\un-voices\Nerve 9 - Pray For The Rain.stem_unvoice.mp3,0,un-voices,1,voices,0.3095434200261232,0.6904565799738709,False
+D:\Work\MusicSort\testing\un-voices\PR - Happy Daze.stem_unvoice.mp3,0,un-voices,0,un-voices,0.999815174696097,0.0001848253039045337,True
+D:\Work\MusicSort\testing\un-voices\PR - Oh No.stem_unvoice.mp3,0,un-voices,0,un-voices,0.9510532483707625,0.04894675162923388,True
+D:\Work\MusicSort\testing\un-voices\Punkdisco - Oral Hygiene.stem_unvoice.mp3,0,un-voices,0,un-voices,0.9044173515746373,0.09558264842536227,True
+D:\Work\MusicSort\testing\un-voices\Raft Monk - Tiring.stem_unvoice.mp3,0,un-voices,0,un-voices,0.6429323009893078,0.3570676990107039,True
+D:\Work\MusicSort\testing\un-voices\Sambasevam Shanmugam - Kaathaadi.stem_unvoice.mp3,0,un-voices,1,voices,0.4720615572864107,0.5279384427135868,False
+D:\Work\MusicSort\testing\un-voices\Secretariat - Borderline.stem_unvoice.mp3,0,un-voices,1,voices,0.2810434337248722,0.7189565662751185,False
+D:\Work\MusicSort\testing\un-voices\Secretariat - Over The Top.stem_unvoice.mp3,0,un-voices,0,un-voices,0.507447984131263,0.4925520158687504,True
+D:\Work\MusicSort\testing\un-voices\Side Effects Project - Sing With Me.stem_unvoice.mp3,0,un-voices,0,un-voices,0.9388684151635683,0.061131584836420075,True
+D:\Work\MusicSort\testing\un-voices\Signe Jakobsen - What Have You Done To Me.stem_unvoice.mp3,0,un-voices,1,voices,0.4695792324773725,0.5304207675226155,False
+D:\Work\MusicSort\testing\un-voices\Skelpolu - Resurrection.stem_unvoice.mp3,0,un-voices,1,voices,0.20580096006647766,0.7941990399335138,False
+D:\Work\MusicSort\testing\un-voices\Speak Softly - Broken Man.stem_unvoice.mp3,0,un-voices,0,un-voices,0.8105829601816229,0.18941703981838368,True
+D:\Work\MusicSort\testing\un-voices\Speak Softly - Like Horses.stem_unvoice.mp3,0,un-voices,0,un-voices,0.8361453569062685,0.16385464309372774,True
+D:\Work\MusicSort\testing\un-voices\The Doppler Shift - Atrophy.stem_unvoice.mp3,0,un-voices,0,un-voices,0.94820876296808,0.051791237031909194,True
+D:\Work\MusicSort\testing\un-voices\The Easton Ellises (Baumi) - SDRNR.stem_unvoice.mp3,0,un-voices,1,voices,0.3799186592464685,0.6200813407535397,False
+D:\Work\MusicSort\testing\un-voices\The Easton Ellises - Falcon 69.stem_unvoice.mp3,0,un-voices,1,voices,0.246458686548558,0.7535413134514366,False
+D:\Work\MusicSort\testing\un-voices\The Long Wait - Dark Horses.stem_unvoice.mp3,0,un-voices,1,voices,0.46307609545318545,0.5369239045468168,False
+D:\Work\MusicSort\testing\un-voices\The Mountaineering Club - Mallory.stem_unvoice.mp3,0,un-voices,1,voices,0.3371878511705325,0.6628121488294539,False
+D:\Work\MusicSort\testing\un-voices\The Sunshine Garcia Band - For I Am The Moon.stem_unvoice.mp3,0,un-voices,1,voices,0.2007189382863568,0.799281061713641,False
+D:\Work\MusicSort\testing\un-voices\Timboz - Pony.stem_unvoice.mp3,0,un-voices,0,un-voices,0.719273487271837,0.2807265127281615,True
+D:\Work\MusicSort\testing\un-voices\Tom McKenzie - Directions.stem_unvoice.mp3,0,un-voices,0,un-voices,0.9766439424299771,0.023356057570025894,True
+D:\Work\MusicSort\testing\un-voices\Triviul feat. The Fiend - Widow.stem_unvoice.mp3,0,un-voices,0,un-voices,0.5567964777884373,0.4432035222115545,True
+D:\Work\MusicSort\testing\un-voices\We Fell From The Sky - Not You.stem_unvoice.mp3,0,un-voices,0,un-voices,0.9474571041086863,0.052542895891313446,True
+D:\Work\MusicSort\testing\un-voices\Zeno - Signs.stem_unvoice.mp3,0,un-voices,1,voices,0.42272443351492484,0.577275566485072,False

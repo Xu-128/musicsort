@@ -1,6 +1,6 @@
 # Voice / No-Voice Audio Classifier
 
-基于传统机器学习（MFCC + 频谱特征 + PCA + SVM）的音频二分类程序，用于判断 MP3 文件是否包含人声。
+基于传统机器学习（MFCC + 频谱特征 + PCA）的音频二分类程序，用于判断 MP3 文件是否包含人声。支持三种分类方法：SVM、BP 神经网络、高斯朴素贝叶斯。
 
 本项目的数据集来自 musdb18 的 MP4 文件，剥离了有人声的通道作为人声训练。
 
@@ -8,22 +8,38 @@
 
 ```
 .
-├── audio_features.py          # 共享模块：特征提取 + 数据集加载
-├── train_voice_classifier.py  # 训练脚本
-├── predict_voice.py           # 单文件预测脚本
-├── requirements.txt           # Python 依赖
-├── README.md                  # 本文件
+├── audio_features.py              # 共享模块：特征提取 + 数据集加载
+├── model_factory.py               # 模型工厂：统一创建 SVM/BP/Bayes pipeline
+├── evaluation_utils.py            # 共享模块：评估函数 + 结果保存
+├── train_voice_classifier.py      # 原有 SVM 训练脚本（兼容旧用法）
+├── train_compare_classifiers.py   # 三模型对比实验脚本
+├── predict_voice.py               # 单文件预测脚本（支持 --model 参数）
+├── evaluate_model.py              # 独立评估脚本（支持 --model 参数）
+├── script.py                      # 数据准备：musdb18 MP4 → training/testing MP3
+├── requirements.txt               # Python 依赖
+├── README.md                      # 本文件
+├── CLAUDE.md                      # Claude Code 指引
 ├── training/
-│   ├── voices/                # 训练集：有人声 MP3
-│   └── un-voices/             # 训练集：无人声 MP3
+│   ├── voices/                    # 训练集：有人声 MP3
+│   └── un-voices/                 # 训练集：无人声 MP3
 ├── testing/
-│   ├── voices/                # 测试集：有人声 MP3
-│   └── un-voices/             # 测试集：无人声 MP3
+│   ├── voices/                    # 测试集：有人声 MP3
+│   └── un-voices/                 # 测试集：无人声 MP3
 ├── models/
-│   ├── voice_svm_pipeline.joblib  # 训练好的 pipeline
-│   └── model_info.json           # 模型元信息
+│   ├── voice_svm_pipeline.joblib
+│   ├── voice_bp_pipeline.joblib
+│   ├── voice_bayes_pipeline.joblib
+│   ├── model_info.json
+│   ├── model_info_svm.json
+│   ├── model_info_bp.json
+│   └── model_info_bayes.json
 └── results/
-    └── test_predictions.csv      # 测试集逐文件预测结果
+    ├── test_predictions.csv
+    ├── test_predictions_svm.csv
+    ├── test_predictions_bp.csv
+    ├── test_predictions_bayes.csv
+    ├── model_comparison.csv
+    └── model_comparison.json
 ```
 
 ## 安装依赖
@@ -32,33 +48,62 @@
 pip install -r requirements.txt
 ```
 
-## 训练和评估
+## 训练
+
+### 三模型对比实验（推荐）
 
 ```bash
-python train_voice_classifier.py
+python train_compare_classifiers.py
 ```
 
 训练前请确保 `training/voices/` 和 `training/un-voices/` 目录中已放入 MP3 文件。
 
 脚本会：
 1. 加载 training 和 testing 数据并提取特征
-2. 训练 StandardScaler + PCA + SVM pipeline
-3. 在测试集上评估，打印准确率、分类报告、混淆矩阵
-4. 保存模型到 `models/`，预测结果 CSV 到 `results/`
+2. 依次训练 SVM、BP 神经网络、高斯朴素贝叶斯三个模型
+3. 在同一个测试集上评估所有模型，打印准确率、精确率、召回率、F1、ROC-AUC、混淆矩阵
+4. 保存所有模型到 `models/`，预测结果 CSV 到 `results/`
+5. 输出统一对比汇总表
+
+### 仅训练 SVM（旧用法保持兼容）
+
+```bash
+python train_voice_classifier.py
+```
 
 ## 单文件预测
 
 ```bash
+# 默认使用 SVM
 python predict_voice.py testing/voices/example.mp3
+
+# 指定模型
+python predict_voice.py testing/voices/example.mp3 --model svm
+python predict_voice.py testing/voices/example.mp3 --model bp
+python predict_voice.py testing/voices/example.mp3 --model bayes
 ```
 
 输出示例：
+
 ```
+Model: SVM
 Extracting features from: testing/voices/example.mp3
 
 Prediction: voices (human voice)
   Probability (un-voice): 0.1234
   Probability (voice):    0.8766
+```
+
+## 独立评估（已训练的模型）
+
+```bash
+# 评估单个模型
+python evaluate_model.py --model svm
+python evaluate_model.py --model bp
+python evaluate_model.py --model bayes
+
+# 评估所有模型并对比
+python evaluate_model.py --model all
 ```
 
 ## 提取的特征
@@ -79,15 +124,37 @@ Prediction: voices (human voice)
 | RMS Energy | 1 | ×5 | 5 |
 | **总计** | | | **1000** |
 
-## 流水线
+## 三种方法对比说明
+
+三种模型使用完全相同的特征、训练集、测试集和评价指标，结果可比较。
+
+### SVM
 
 ```
-StandardScaler → PCA (保留 95% 方差) → SVM (RBF kernel, C=10)
+StandardScaler → PCA (保留 95% 方差) → SVC (RBF kernel, C=10, class_weight="balanced")
 ```
 
-- `StandardScaler` 将特征标准化到零均值单位方差
-- `PCA(n_components=0.95)` 自动选择保留 95% 方差所需的主成分数量
-- `SVC(kernel="rbf", class_weight="balanced")` 处理类别不平衡
+适合中小样本、高维特征，分类边界非线性能力强，通常稳定性较好。
+
+### BP 神经网络
+
+```
+StandardScaler → PCA (保留 95% 方差) → MLPClassifier (128→64, ReLU, Adam, early_stopping)
+```
+
+使用 scikit-learn 的 `MLPClassifier`，基于反向传播算法训练。可以学习复杂非线性关系，但对样本数量、超参数和过拟合更敏感。
+
+### 高斯朴素贝叶斯
+
+```
+StandardScaler → PCA (保留 95% 方差) → GaussianNB
+```
+
+基于训练集估计每一类的先验概率和各特征的高斯分布参数，再根据贝叶斯公式计算后验概率进行分类。训练速度快、可解释性较强，但特征独立性假设较强，复杂音频特征下可能精度较低。
+
+### 评估指标
+
+三者比较以同一 testing 数据集上的 accuracy、precision、recall、f1-score、ROC-AUC、混淆矩阵和耗时为准。对比结果保存在 `results/model_comparison.csv` 和 `results/model_comparison.json`。
 
 ## 常见问题
 
@@ -100,7 +167,19 @@ SVM 在小样本场景下表现尚可，但 PCA 的方差估计和分类评估�
 ### 类别不平衡怎么办？
 `class_weight="balanced"` 会自动根据各类样本数量调整 SVM 的惩罚权重，缓解不平衡问题。
 
-### 为什么用 StandardScaler + PCA + SVM？
-- **StandardScaler**：音频特征量纲差异大（如频谱质心 vs MFCC），标准化后 PCA 和 SVM 才能正常工作
+### 为什么用 StandardScaler + PCA？
+- **StandardScaler**：音频特征量纲差异大（如频谱质心 vs MFCC），标准化后 PCA 才能正常工作
 - **PCA**：1000 维特征高度冗余（相邻 Mel 频带、相邻 MFCC 系数强相关），PCA 降维去噪、减少过拟合
-- **SVM (RBF)**：在高维特征空间中寻找最优分类超平面，适合中小规模音频分类任务
+## 实验报告生成
+
+```bash
+python generate_experiment_report.py
+```
+
+生成结果：
+
+- `reports/experiment_report.md` — Markdown 格式实验报告
+- `reports/experiment_report.html` — HTML 格式实验报告（需 `markdown` 包）
+- `reports/figures/` — 所有图表（PNG，300 DPI）
+
+注意：如果系统没有中文字体，图表会自动切换为英文标签以避免中文显示为黑框或乱码。报告正文仍为中文。

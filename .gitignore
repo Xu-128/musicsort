@@ -2,5 +2,11 @@ testing/
 training/
 musdb18/
 .claude/
+CLAUDE.md
 *.zip
 TODO.md
+__pycache__/
+*.pyc
+reports/
+*.png
+models/

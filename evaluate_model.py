@@ -1,99 +1,139 @@
 """
-Evaluate a trained model on testing data without retraining.
+Evaluate trained voice classification models without retraining.
 
 Usage:
-    python evaluate_model.py
+    python evaluate_model.py                        # default: SVM
+    python evaluate_model.py --model svm
+    python evaluate_model.py --model bp
+    python evaluate_model.py --model bayes
+    python evaluate_model.py --model all
 
-Requires a trained model at models/voice_svm_pipeline.joblib.
+Requires trained model files at models/voice_{name}_pipeline.joblib.
 """
 
+import argparse
+import json
+import sys
 import warnings
 from pathlib import Path
 
-import numpy as np
 import pandas as pd
 from joblib import load
-from sklearn.metrics import accuracy_score, classification_report, confusion_matrix
 
 from audio_features import load_dataset
+from evaluation_utils import (
+    evaluate_classifier,
+    print_evaluation_results,
+    save_predictions_csv,
+)
+from model_factory import MODEL_DISPLAY_NAMES, get_available_models
 
 warnings.filterwarnings("ignore")
 
 PROJECT_DIR = Path(__file__).resolve().parent
 TEST_DIR = PROJECT_DIR / "testing"
-MODEL_PATH = PROJECT_DIR / "models" / "voice_svm_pipeline.joblib"
+MODEL_DIR = PROJECT_DIR / "models"
 RESULTS_DIR = PROJECT_DIR / "results"
-CSV_PATH = RESULTS_DIR / "test_predictions.csv"
 
-LABEL_NAMES = {0: "un-voices", 1: "voices"}
 
-# ---------------------------------------------------------------------------
-# 1. Load model
-# ---------------------------------------------------------------------------
-if not MODEL_PATH.exists():
-    print(f"Error: model not found at {MODEL_PATH}")
-    print("Run train_voice_classifier.py first to train and save the model.")
-    raise SystemExit(1)
+def get_model_path(model_name: str) -> Path:
+    """Return the model file path for a given model name."""
+    return MODEL_DIR / f"voice_{model_name}_pipeline.joblib"
 
-print("Loading model ...")
-pipeline = load(MODEL_PATH)
 
-# ---------------------------------------------------------------------------
-# 2. Load testing data
-# ---------------------------------------------------------------------------
-print("Loading testing data ...")
-X_test, y_test, test_paths = load_dataset(str(TEST_DIR))
+def evaluate_one_model(model_name: str, X_test, y_test, test_paths):
+    """Evaluate a single model and save predictions."""
+    display_name = MODEL_DISPLAY_NAMES[model_name]
+    model_path = get_model_path(model_name)
 
-print(f"Testing samples:  {X_test.shape[0]}")
-print(f"Feature dimension: {X_test.shape[1]}")
+    if not model_path.exists():
+        print(
+            f"[ERROR] Model file not found: {model_path}\n"
+            f"Please run: python train_compare_classifiers.py"
+        )
+        return None
 
-# ---------------------------------------------------------------------------
-# 3. Evaluate
-# ---------------------------------------------------------------------------
-print("\n" + "=" * 60)
-print("Evaluating on test set ...")
-print("=" * 60)
+    print("=" * 60)
+    print(f"Evaluating: {display_name}")
+    print(f"Model: {model_path}")
+    print("=" * 60)
 
-y_pred = pipeline.predict(X_test)
-y_proba = pipeline.predict_proba(X_test)
+    pipeline = load(model_path)
+    metrics = evaluate_classifier(pipeline, X_test, y_test)
+    print_evaluation_results(metrics, display_name)
 
-acc = accuracy_score(y_test, y_pred)
-print(f"\nAccuracy: {acc:.4f}")
+    # Save predictions
+    csv_path = RESULTS_DIR / f"test_predictions_{model_name}.csv"
+    save_predictions_csv(
+        y_test, metrics["y_pred"], metrics["y_proba"], test_paths, csv_path
+    )
 
-print("\nClassification Report:")
-print(classification_report(y_test, y_pred, target_names=[LABEL_NAMES[0], LABEL_NAMES[1]]))
-
-print("Confusion Matrix:")
-cm = confusion_matrix(y_test, y_pred)
-print("               Predicted")
-print("               un-voice  voice")
-print(f"True un-voice  {cm[0, 0]:>8}  {cm[0, 1]:>5}")
-print(f"True voice     {cm[1, 0]:>8}  {cm[1, 1]:>5}")
-
-# ---------------------------------------------------------------------------
-# 4. Save per-file predictions to CSV
-# ---------------------------------------------------------------------------
-print("\n" + "=" * 60)
-print("Saving test predictions ...")
-print("=" * 60)
-
-RESULTS_DIR.mkdir(parents=True, exist_ok=True)
-
-df = pd.DataFrame(
-    {
-        "file_path": test_paths,
-        "true_label": y_test,
-        "true_label_name": [LABEL_NAMES[l] for l in y_test],
-        "predicted_label": y_pred,
-        "predicted_label_name": [LABEL_NAMES[l] for l in y_pred],
-        "probability_un_voice": y_proba[:, 0],
-        "probability_voice": y_proba[:, 1],
-        "correct": (y_test == y_pred),
+    result = {
+        "model": model_name,
+        "display_name": display_name,
+        "accuracy": float(metrics["accuracy"]),
+        "precision": float(metrics["precision"]),
+        "recall": float(metrics["recall"]),
+        "f1": float(metrics["f1"]),
+        "roc_auc": float(metrics["roc_auc"]) if metrics["roc_auc"] is not None else None,
+        "predict_time_sec": round(metrics["predict_time_sec"], 4),
     }
-)
-df.to_csv(CSV_PATH, index=False)
-print(f"Saved {len(df)} predictions to {CSV_PATH}")
+    return result
 
-print("\n" + "=" * 60)
-print("Done.")
-print("=" * 60)
+
+def main():
+    parser = argparse.ArgumentParser(
+        description="Evaluate voice classification models."
+    )
+    parser.add_argument(
+        "--model",
+        choices=["svm", "bp", "bayes", "all"],
+        default="svm",
+        help="Model to evaluate (default: svm). Use 'all' to compare all models.",
+    )
+    args = parser.parse_args()
+
+    # Load testing data once
+    print("Loading testing data ...")
+    X_test, y_test, test_paths = load_dataset(str(TEST_DIR))
+    print(f"Testing samples:  {X_test.shape[0]}")
+    print(f"Feature dimension: {X_test.shape[1]}\n")
+
+    RESULTS_DIR.mkdir(parents=True, exist_ok=True)
+
+    if args.model == "all":
+        all_results = []
+        for model_name in get_available_models():
+            result = evaluate_one_model(model_name, X_test, y_test, test_paths)
+            if result:
+                all_results.append(result)
+            print()
+
+        if all_results:
+            print("=" * 60)
+            print("Model Comparison Summary")
+            print("=" * 60)
+            header = (
+                f"{'model':<8} {'accuracy':>8} {'precision':>10} "
+                f"{'recall':>8} {'f1':>8} {'roc_auc':>8}"
+            )
+            print(header)
+            print("-" * len(header))
+            for r in all_results:
+                auc_str = f"{r['roc_auc']:.4f}" if r["roc_auc"] is not None else "N/A"
+                print(
+                    f"{r['display_name']:<8} "
+                    f"{r['accuracy']:>8.4f} "
+                    f"{r['precision']:>10.4f} "
+                    f"{r['recall']:>8.4f} "
+                    f"{r['f1']:>8.4f} "
+                    f"{auc_str:>8}"
+                )
+    else:
+        evaluate_one_model(args.model, X_test, y_test, test_paths)
+
+    print("\nDone.")
+
+
+if __name__ == "__main__":
+    main()

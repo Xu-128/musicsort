@@ -1,0 +1,4 @@
+model,display_name,accuracy,precision,recall,f1,roc_auc,train_time_sec,predict_time_sec,model_size_kb
+svm,SVM,0.91,0.902,0.92,0.9109,0.9872,0.052,0.0054,405.5
+bp,BP 神经网络,0.92,0.875,0.98,0.9245,0.9632,0.099,0.002,559.0
+bayes,高斯朴素贝叶斯,0.74,0.6714,0.94,0.7833,0.9516,0.045,0.0035,337.3
