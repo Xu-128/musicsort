@@ -183,3 +183,26 @@ python generate_experiment_report.py
 - `reports/figures/` — 所有图表（PNG，300 DPI）
 
 注意：如果系统没有中文字体，图表会自动切换为英文标签以避免中文显示为黑框或乱码。报告正文仍为中文。
+
+## 贝叶斯假设分析与改进实验
+
+运行：
+
+```bash
+python train_bayes_improvements.py
+python generate_bayes_assumption_report.py
+```
+
+生成结果：
+
+- `results/bayes_assumption_metrics.csv`
+- `results/bayes_assumption_metrics.json`
+- `results/bayes_model_comparison.csv`
+- `results/bayes_model_comparison.json`
+- `results/bayes_extended_model_comparison.csv`
+- `reports/bayes_assumption_and_improvement_report.md`
+- `reports/bayes_assumption_and_improvement_report.html`
+- `reports/figures/`
+
+说明：该专题报告独立于 `reports/experiment_report.*`。绘图时会检测中文字体；如果没有可用中文字体，图表自动切换为英文标签以避免黑框或乱码。
+
