@@ -1,101 +1,233 @@
-file_path,true_label,true_label_name,predicted_label,predicted_label_name,probability_un_voice,probability_voice,correct
-D:\Work\MusicSort\testing\voices\Al James - Schoolboy Facination.stem_vocals.mp3,1,voices,1,voices,0.001034379,0.9989656,True
-D:\Work\MusicSort\testing\voices\AM Contra - Heart Peripheral.stem_vocals.mp3,1,voices,1,voices,0.015635014,0.984365,True
-D:\Work\MusicSort\testing\voices\Angels In Amplifiers - I'm Alright.stem_vocals.mp3,1,voices,1,voices,0.007027626,0.9929724,True
-D:\Work\MusicSort\testing\voices\Arise - Run Run Run.stem_vocals.mp3,1,voices,1,voices,0.0079751015,0.9920249,True
-D:\Work\MusicSort\testing\voices\Ben Carrigan - We'll Talk About It All Tonight.stem_vocals.mp3,1,voices,1,voices,0.12253386,0.87746614,True
-D:\Work\MusicSort\testing\voices\BKS - Bulldozer.stem_vocals.mp3,1,voices,1,voices,0.06976986,0.93023014,True
-D:\Work\MusicSort\testing\voices\BKS - Too Much.stem_vocals.mp3,1,voices,1,voices,0.0112525225,0.9887475,True
-D:\Work\MusicSort\testing\voices\Bobby Nobody - Stitch Up.stem_vocals.mp3,1,voices,1,voices,0.00096297264,0.999037,True
-D:\Work\MusicSort\testing\voices\Buitraker - Revo X.stem_vocals.mp3,1,voices,1,voices,0.10194188,0.8980581,True
-D:\Work\MusicSort\testing\voices\Carlos Gonzalez - A Place For Us.stem_vocals.mp3,1,voices,1,voices,0.039341867,0.96065813,True
-D:\Work\MusicSort\testing\voices\Cristina Vane - So Easy.stem_vocals.mp3,1,voices,1,voices,0.0016819239,0.9983181,True
-D:\Work\MusicSort\testing\voices\Detsky Sad - Walkie Talkie.stem_vocals.mp3,1,voices,1,voices,0.000770092,0.9992299,True
-D:\Work\MusicSort\testing\voices\Enda Reilly - Cur An Long Ag Seol.stem_vocals.mp3,1,voices,1,voices,0.04272145,0.95727855,True
-D:\Work\MusicSort\testing\voices\Forkupines - Semantics.stem_vocals.mp3,1,voices,1,voices,0.21651703,0.78348297,True
-D:\Work\MusicSort\testing\voices\Georgia Wonder - Siren.stem_vocals.mp3,1,voices,1,voices,0.003516078,0.9964839,True
-D:\Work\MusicSort\testing\voices\Girls Under Glass - We Feel Alright.stem_vocals.mp3,1,voices,1,voices,0.028816402,0.9711836,True
-D:\Work\MusicSort\testing\voices\Hollow Ground - Ill Fate.stem_vocals.mp3,1,voices,0,un-voices,0.8322691,0.16773093,False
-D:\Work\MusicSort\testing\voices\James Elder & Mark M Thompson - The English Actor.stem_vocals.mp3,1,voices,1,voices,0.0047330856,0.9952669,True
-D:\Work\MusicSort\testing\voices\Juliet's Rescue - Heartbeats.stem_vocals.mp3,1,voices,1,voices,0.00048017502,0.9995198,True
-D:\Work\MusicSort\testing\voices\Little Chicago's Finest - My Own.stem_vocals.mp3,1,voices,1,voices,0.0001462698,0.99985373,True
-D:\Work\MusicSort\testing\voices\Louis Cressy Band - Good Time.stem_vocals.mp3,1,voices,1,voices,0.010977507,0.9890225,True
-D:\Work\MusicSort\testing\voices\Lyndsey Ollard - Catching Up.stem_vocals.mp3,1,voices,1,voices,0.00046908855,0.9995309,True
-D:\Work\MusicSort\testing\voices\M.E.R.C. Music - Knockout.stem_vocals.mp3,1,voices,1,voices,0.0021640658,0.99783593,True
-D:\Work\MusicSort\testing\voices\Moosmusic - Big Dummy Shake.stem_vocals.mp3,1,voices,1,voices,0.02524966,0.97475034,True
-D:\Work\MusicSort\testing\voices\Motor Tapes - Shore.stem_vocals.mp3,1,voices,1,voices,0.30386114,0.69613886,True
-D:\Work\MusicSort\testing\voices\Mu - Too Bright.stem_vocals.mp3,1,voices,1,voices,0.04187548,0.9581245,True
-D:\Work\MusicSort\testing\voices\Nerve 9 - Pray For The Rain.stem_vocals.mp3,1,voices,1,voices,0.00690794,0.99309206,True
-D:\Work\MusicSort\testing\voices\PR - Happy Daze.stem_vocals.mp3,1,voices,1,voices,0.072611034,0.92738897,True
-D:\Work\MusicSort\testing\voices\PR - Oh No.stem_vocals.mp3,1,voices,1,voices,0.36906964,0.63093036,True
-D:\Work\MusicSort\testing\voices\Punkdisco - Oral Hygiene.stem_vocals.mp3,1,voices,1,voices,0.06183982,0.9381602,True
-D:\Work\MusicSort\testing\voices\Raft Monk - Tiring.stem_vocals.mp3,1,voices,1,voices,0.08439112,0.9156089,True
-D:\Work\MusicSort\testing\voices\Sambasevam Shanmugam - Kaathaadi.stem_vocals.mp3,1,voices,1,voices,0.0070697665,0.99293023,True
-D:\Work\MusicSort\testing\voices\Secretariat - Borderline.stem_vocals.mp3,1,voices,1,voices,0.080480695,0.9195193,True
-D:\Work\MusicSort\testing\voices\Secretariat - Over The Top.stem_vocals.mp3,1,voices,1,voices,0.044689417,0.9553106,True
-D:\Work\MusicSort\testing\voices\Side Effects Project - Sing With Me.stem_vocals.mp3,1,voices,1,voices,2.3841858e-06,0.9999976,True
-D:\Work\MusicSort\testing\voices\Signe Jakobsen - What Have You Done To Me.stem_vocals.mp3,1,voices,1,voices,0.0017569065,0.9982431,True
-D:\Work\MusicSort\testing\voices\Skelpolu - Resurrection.stem_vocals.mp3,1,voices,1,voices,0.31492114,0.68507886,True
-D:\Work\MusicSort\testing\voices\Speak Softly - Broken Man.stem_vocals.mp3,1,voices,1,voices,0.28158736,0.71841264,True
-D:\Work\MusicSort\testing\voices\Speak Softly - Like Horses.stem_vocals.mp3,1,voices,1,voices,0.31570947,0.6842905,True
-D:\Work\MusicSort\testing\voices\The Doppler Shift - Atrophy.stem_vocals.mp3,1,voices,1,voices,0.026652098,0.9733479,True
-D:\Work\MusicSort\testing\voices\The Easton Ellises (Baumi) - SDRNR.stem_vocals.mp3,1,voices,1,voices,0.06762463,0.9323754,True
-D:\Work\MusicSort\testing\voices\The Easton Ellises - Falcon 69.stem_vocals.mp3,1,voices,1,voices,0.09478414,0.90521586,True
-D:\Work\MusicSort\testing\voices\The Long Wait - Dark Horses.stem_vocals.mp3,1,voices,1,voices,0.012755573,0.9872444,True
-D:\Work\MusicSort\testing\voices\The Mountaineering Club - Mallory.stem_vocals.mp3,1,voices,1,voices,0.10681838,0.8931816,True
-D:\Work\MusicSort\testing\voices\The Sunshine Garcia Band - For I Am The Moon.stem_vocals.mp3,1,voices,1,voices,2.849102e-05,0.9999715,True
-D:\Work\MusicSort\testing\voices\Timboz - Pony.stem_vocals.mp3,1,voices,1,voices,0.29729462,0.7027054,True
-D:\Work\MusicSort\testing\voices\Tom McKenzie - Directions.stem_vocals.mp3,1,voices,1,voices,0.024328709,0.9756713,True
-D:\Work\MusicSort\testing\voices\Triviul feat. The Fiend - Widow.stem_vocals.mp3,1,voices,1,voices,0.0009741783,0.9990258,True
-D:\Work\MusicSort\testing\voices\We Fell From The Sky - Not You.stem_vocals.mp3,1,voices,1,voices,0.21984363,0.7801564,True
-D:\Work\MusicSort\testing\voices\Zeno - Signs.stem_vocals.mp3,1,voices,1,voices,0.00059759617,0.9994024,True
-D:\Work\MusicSort\testing\un-voices\Al James - Schoolboy Facination.stem_unvoice.mp3,0,un-voices,0,un-voices,0.6416306,0.3583694,True
-D:\Work\MusicSort\testing\un-voices\AM Contra - Heart Peripheral.stem_unvoice.mp3,0,un-voices,0,un-voices,0.835761,0.16423899,True
-D:\Work\MusicSort\testing\un-voices\Angels In Amplifiers - I'm Alright.stem_unvoice.mp3,0,un-voices,1,voices,0.2326175,0.7673825,False
-D:\Work\MusicSort\testing\un-voices\Arise - Run Run Run.stem_unvoice.mp3,0,un-voices,0,un-voices,0.5554869,0.44451308,True
-D:\Work\MusicSort\testing\un-voices\Ben Carrigan - We'll Talk About It All Tonight.stem_unvoice.mp3,0,un-voices,0,un-voices,0.9182078,0.081792176,True
-D:\Work\MusicSort\testing\un-voices\BKS - Bulldozer.stem_unvoice.mp3,0,un-voices,0,un-voices,0.67093694,0.3290631,True
-D:\Work\MusicSort\testing\un-voices\BKS - Too Much.stem_unvoice.mp3,0,un-voices,0,un-voices,0.94891757,0.051082436,True
-D:\Work\MusicSort\testing\un-voices\Bobby Nobody - Stitch Up.stem_unvoice.mp3,0,un-voices,0,un-voices,0.97426784,0.025732176,True
-D:\Work\MusicSort\testing\un-voices\Buitraker - Revo X.stem_unvoice.mp3,0,un-voices,0,un-voices,0.80582696,0.19417305,True
-D:\Work\MusicSort\testing\un-voices\Carlos Gonzalez - A Place For Us.stem_unvoice.mp3,0,un-voices,0,un-voices,0.82655543,0.17344458,True
-D:\Work\MusicSort\testing\un-voices\Cristina Vane - So Easy.stem_unvoice.mp3,0,un-voices,0,un-voices,0.9367828,0.06321722,True
-D:\Work\MusicSort\testing\un-voices\Detsky Sad - Walkie Talkie.stem_unvoice.mp3,0,un-voices,1,voices,0.004481077,0.9955189,False
-D:\Work\MusicSort\testing\un-voices\Enda Reilly - Cur An Long Ag Seol.stem_unvoice.mp3,0,un-voices,0,un-voices,0.9880933,0.0119066825,True
-D:\Work\MusicSort\testing\un-voices\Forkupines - Semantics.stem_unvoice.mp3,0,un-voices,0,un-voices,0.9733033,0.02669666,True
-D:\Work\MusicSort\testing\un-voices\Georgia Wonder - Siren.stem_unvoice.mp3,0,un-voices,1,voices,0.0695225,0.9304775,False
-D:\Work\MusicSort\testing\un-voices\Girls Under Glass - We Feel Alright.stem_unvoice.mp3,0,un-voices,0,un-voices,0.94363487,0.056365162,True
-D:\Work\MusicSort\testing\un-voices\Hollow Ground - Ill Fate.stem_unvoice.mp3,0,un-voices,0,un-voices,0.9873791,0.012620907,True
-D:\Work\MusicSort\testing\un-voices\James Elder & Mark M Thompson - The English Actor.stem_unvoice.mp3,0,un-voices,0,un-voices,0.8249257,0.1750743,True
-D:\Work\MusicSort\testing\un-voices\Juliet's Rescue - Heartbeats.stem_unvoice.mp3,0,un-voices,0,un-voices,0.8890772,0.110922806,True
-D:\Work\MusicSort\testing\un-voices\Little Chicago's Finest - My Own.stem_unvoice.mp3,0,un-voices,1,voices,0.38120806,0.61879194,False
-D:\Work\MusicSort\testing\un-voices\Louis Cressy Band - Good Time.stem_unvoice.mp3,0,un-voices,0,un-voices,0.744061,0.25593898,True
-D:\Work\MusicSort\testing\un-voices\Lyndsey Ollard - Catching Up.stem_unvoice.mp3,0,un-voices,0,un-voices,0.9940961,0.0059038945,True
-D:\Work\MusicSort\testing\un-voices\M.E.R.C. Music - Knockout.stem_unvoice.mp3,0,un-voices,0,un-voices,0.77259326,0.22740677,True
-D:\Work\MusicSort\testing\un-voices\Moosmusic - Big Dummy Shake.stem_unvoice.mp3,0,un-voices,0,un-voices,0.73124236,0.26875764,True
-D:\Work\MusicSort\testing\un-voices\Motor Tapes - Shore.stem_unvoice.mp3,0,un-voices,0,un-voices,0.9975526,0.002447428,True
-D:\Work\MusicSort\testing\un-voices\Mu - Too Bright.stem_unvoice.mp3,0,un-voices,0,un-voices,0.8697082,0.13029182,True
-D:\Work\MusicSort\testing\un-voices\Nerve 9 - Pray For The Rain.stem_unvoice.mp3,0,un-voices,0,un-voices,0.98103654,0.01896347,True
-D:\Work\MusicSort\testing\un-voices\PR - Happy Daze.stem_unvoice.mp3,0,un-voices,1,voices,0.46881914,0.53118086,False
-D:\Work\MusicSort\testing\un-voices\PR - Oh No.stem_unvoice.mp3,0,un-voices,0,un-voices,0.92027193,0.07972807,True
-D:\Work\MusicSort\testing\un-voices\Punkdisco - Oral Hygiene.stem_unvoice.mp3,0,un-voices,0,un-voices,0.9775907,0.022409292,True
-D:\Work\MusicSort\testing\un-voices\Raft Monk - Tiring.stem_unvoice.mp3,0,un-voices,0,un-voices,0.95860773,0.04139226,True
-D:\Work\MusicSort\testing\un-voices\Sambasevam Shanmugam - Kaathaadi.stem_unvoice.mp3,0,un-voices,0,un-voices,0.5615376,0.43846235,True
-D:\Work\MusicSort\testing\un-voices\Secretariat - Borderline.stem_unvoice.mp3,0,un-voices,0,un-voices,0.71853596,0.28146404,True
-D:\Work\MusicSort\testing\un-voices\Secretariat - Over The Top.stem_unvoice.mp3,0,un-voices,0,un-voices,0.919155,0.080844976,True
-D:\Work\MusicSort\testing\un-voices\Side Effects Project - Sing With Me.stem_unvoice.mp3,0,un-voices,0,un-voices,0.6628058,0.3371942,True
-D:\Work\MusicSort\testing\un-voices\Signe Jakobsen - What Have You Done To Me.stem_unvoice.mp3,0,un-voices,0,un-voices,0.96353424,0.036465786,True
-D:\Work\MusicSort\testing\un-voices\Skelpolu - Resurrection.stem_unvoice.mp3,0,un-voices,0,un-voices,0.8090185,0.1909815,True
-D:\Work\MusicSort\testing\un-voices\Speak Softly - Broken Man.stem_unvoice.mp3,0,un-voices,0,un-voices,0.98817265,0.011827323,True
-D:\Work\MusicSort\testing\un-voices\Speak Softly - Like Horses.stem_unvoice.mp3,0,un-voices,0,un-voices,0.9940565,0.0059434576,True
-D:\Work\MusicSort\testing\un-voices\The Doppler Shift - Atrophy.stem_unvoice.mp3,0,un-voices,0,un-voices,0.9884925,0.01150752,True
-D:\Work\MusicSort\testing\un-voices\The Easton Ellises (Baumi) - SDRNR.stem_unvoice.mp3,0,un-voices,0,un-voices,0.5913844,0.40861562,True
-D:\Work\MusicSort\testing\un-voices\The Easton Ellises - Falcon 69.stem_unvoice.mp3,0,un-voices,0,un-voices,0.76834667,0.23165333,True
-D:\Work\MusicSort\testing\un-voices\The Long Wait - Dark Horses.stem_unvoice.mp3,0,un-voices,0,un-voices,0.9749249,0.025075078,True
-D:\Work\MusicSort\testing\un-voices\The Mountaineering Club - Mallory.stem_unvoice.mp3,0,un-voices,0,un-voices,0.9956623,0.0043377047,True
-D:\Work\MusicSort\testing\un-voices\The Sunshine Garcia Band - For I Am The Moon.stem_unvoice.mp3,0,un-voices,1,voices,0.25703412,0.7429659,False
-D:\Work\MusicSort\testing\un-voices\Timboz - Pony.stem_unvoice.mp3,0,un-voices,0,un-voices,0.96169955,0.03830045,True
-D:\Work\MusicSort\testing\un-voices\Tom McKenzie - Directions.stem_unvoice.mp3,0,un-voices,0,un-voices,0.99176204,0.008237956,True
-D:\Work\MusicSort\testing\un-voices\Triviul feat. The Fiend - Widow.stem_unvoice.mp3,0,un-voices,1,voices,0.22926056,0.77073944,False
-D:\Work\MusicSort\testing\un-voices\We Fell From The Sky - Not You.stem_unvoice.mp3,0,un-voices,0,un-voices,0.99604803,0.003951982,True
-D:\Work\MusicSort\testing\un-voices\Zeno - Signs.stem_unvoice.mp3,0,un-voices,0,un-voices,0.81230897,0.18769103,True
+model,display_name,filename,file_path,true_label_id,true_label,predicted_label_id,predicted_label,correct,prob_un_voice,prob_voice,confidence
+bp,BP Neural Network,00001.mp3,D:\Project\MusicSort\testing\voices\00001.mp3,1,voices,1,voices,True,0.00979757308959961,0.9902024269104004,0.9902024269104004
+bp,BP Neural Network,00002.mp3,D:\Project\MusicSort\testing\voices\00002.mp3,1,voices,0,un-voices,False,0.6680508852005005,0.3319490849971771,0.6680508852005005
+bp,BP Neural Network,00003.mp3,D:\Project\MusicSort\testing\voices\00003.mp3,1,voices,1,voices,True,0.11248117685317993,0.8875188231468201,0.8875188231468201
+bp,BP Neural Network,00004.mp3,D:\Project\MusicSort\testing\voices\00004.mp3,1,voices,1,voices,True,0.02136826515197754,0.9786317348480225,0.9786317348480225
+bp,BP Neural Network,00005.mp3,D:\Project\MusicSort\testing\voices\00005.mp3,1,voices,1,voices,True,0.10277527570724487,0.8972247242927551,0.8972247242927551
+bp,BP Neural Network,00006.mp3,D:\Project\MusicSort\testing\voices\00006.mp3,1,voices,1,voices,True,0.02166217565536499,0.978337824344635,0.978337824344635
+bp,BP Neural Network,00007.mp3,D:\Project\MusicSort\testing\voices\00007.mp3,1,voices,1,voices,True,0.05967843532562256,0.9403215646743774,0.9403215646743774
+bp,BP Neural Network,00008.mp3,D:\Project\MusicSort\testing\voices\00008.mp3,1,voices,1,voices,True,0.30868977308273315,0.6913102269172668,0.6913102269172668
+bp,BP Neural Network,00009.mp3,D:\Project\MusicSort\testing\voices\00009.mp3,1,voices,1,voices,True,0.054694294929504395,0.9453057050704956,0.9453057050704956
+bp,BP Neural Network,00010.mp3,D:\Project\MusicSort\testing\voices\00010.mp3,1,voices,1,voices,True,0.16397780179977417,0.8360221982002258,0.8360221982002258
+bp,BP Neural Network,00011.mp3,D:\Project\MusicSort\testing\voices\00011.mp3,1,voices,1,voices,True,0.16334664821624756,0.8366533517837524,0.8366533517837524
+bp,BP Neural Network,00012.mp3,D:\Project\MusicSort\testing\voices\00012.mp3,1,voices,1,voices,True,0.08088535070419312,0.9191146492958069,0.9191146492958069
+bp,BP Neural Network,00013.mp3,D:\Project\MusicSort\testing\voices\00013.mp3,1,voices,1,voices,True,0.2112470269203186,0.7887529730796814,0.7887529730796814
+bp,BP Neural Network,00014.mp3,D:\Project\MusicSort\testing\voices\00014.mp3,1,voices,1,voices,True,0.21386587619781494,0.7861341238021851,0.7861341238021851
+bp,BP Neural Network,00015.mp3,D:\Project\MusicSort\testing\voices\00015.mp3,1,voices,1,voices,True,0.0032810568809509277,0.9967189431190491,0.9967189431190491
+bp,BP Neural Network,00016.mp3,D:\Project\MusicSort\testing\voices\00016.mp3,1,voices,1,voices,True,0.05639350414276123,0.9436064958572388,0.9436064958572388
+bp,BP Neural Network,00017.mp3,D:\Project\MusicSort\testing\voices\00017.mp3,1,voices,1,voices,True,0.05639350414276123,0.9436064958572388,0.9436064958572388
+bp,BP Neural Network,00018.mp3,D:\Project\MusicSort\testing\voices\00018.mp3,1,voices,1,voices,True,0.0011870861053466797,0.9988129138946533,0.9988129138946533
+bp,BP Neural Network,00019.mp3,D:\Project\MusicSort\testing\voices\00019.mp3,1,voices,1,voices,True,0.046470046043395996,0.953529953956604,0.953529953956604
+bp,BP Neural Network,00020.mp3,D:\Project\MusicSort\testing\voices\00020.mp3,1,voices,1,voices,True,0.01844102144241333,0.9815589785575867,0.9815589785575867
+bp,BP Neural Network,00021.mp3,D:\Project\MusicSort\testing\voices\00021.mp3,1,voices,1,voices,True,0.04796630144119263,0.9520336985588074,0.9520336985588074
+bp,BP Neural Network,00022.mp3,D:\Project\MusicSort\testing\voices\00022.mp3,1,voices,1,voices,True,0.010887563228607178,0.9891124367713928,0.9891124367713928
+bp,BP Neural Network,00023.mp3,D:\Project\MusicSort\testing\voices\00023.mp3,1,voices,1,voices,True,0.013481318950653076,0.9865186810493469,0.9865186810493469
+bp,BP Neural Network,00024.mp3,D:\Project\MusicSort\testing\voices\00024.mp3,1,voices,1,voices,True,0.02192544937133789,0.9780745506286621,0.9780745506286621
+bp,BP Neural Network,00025.mp3,D:\Project\MusicSort\testing\voices\00025.mp3,1,voices,1,voices,True,0.0138358473777771,0.9861641526222229,0.9861641526222229
+bp,BP Neural Network,00026.mp3,D:\Project\MusicSort\testing\voices\00026.mp3,1,voices,1,voices,True,0.034425199031829834,0.9655748009681702,0.9655748009681702
+bp,BP Neural Network,00027.mp3,D:\Project\MusicSort\testing\voices\00027.mp3,1,voices,1,voices,True,0.16392242908477783,0.8360775709152222,0.8360775709152222
+bp,BP Neural Network,00028.mp3,D:\Project\MusicSort\testing\voices\00028.mp3,1,voices,1,voices,True,0.4625987410545349,0.5374012589454651,0.5374012589454651
+bp,BP Neural Network,00029.mp3,D:\Project\MusicSort\testing\voices\00029.mp3,1,voices,1,voices,True,0.18040210008621216,0.8195978999137878,0.8195978999137878
+bp,BP Neural Network,00030.mp3,D:\Project\MusicSort\testing\voices\00030.mp3,1,voices,1,voices,True,0.07621222734451294,0.9237877726554871,0.9237877726554871
+bp,BP Neural Network,00031.mp3,D:\Project\MusicSort\testing\voices\00031.mp3,1,voices,1,voices,True,0.013787984848022461,0.9862120151519775,0.9862120151519775
+bp,BP Neural Network,00032.mp3,D:\Project\MusicSort\testing\voices\00032.mp3,1,voices,1,voices,True,0.043148040771484375,0.9568519592285156,0.9568519592285156
+bp,BP Neural Network,00033.mp3,D:\Project\MusicSort\testing\voices\00033.mp3,1,voices,1,voices,True,0.23604387044906616,0.7639561295509338,0.7639561295509338
+bp,BP Neural Network,00034.mp3,D:\Project\MusicSort\testing\voices\00034.mp3,1,voices,1,voices,True,0.012422561645507812,0.9875774383544922,0.9875774383544922
+bp,BP Neural Network,00035.mp3,D:\Project\MusicSort\testing\voices\00035.mp3,1,voices,1,voices,True,0.05700838565826416,0.9429916143417358,0.9429916143417358
+bp,BP Neural Network,00036.mp3,D:\Project\MusicSort\testing\voices\00036.mp3,1,voices,1,voices,True,0.0615498423576355,0.9384501576423645,0.9384501576423645
+bp,BP Neural Network,00037.mp3,D:\Project\MusicSort\testing\voices\00037.mp3,1,voices,1,voices,True,0.0641525387763977,0.9358474612236023,0.9358474612236023
+bp,BP Neural Network,00038.mp3,D:\Project\MusicSort\testing\voices\00038.mp3,1,voices,1,voices,True,0.28149670362472534,0.7185032963752747,0.7185032963752747
+bp,BP Neural Network,00039.mp3,D:\Project\MusicSort\testing\voices\00039.mp3,1,voices,1,voices,True,0.006537318229675293,0.9934626817703247,0.9934626817703247
+bp,BP Neural Network,00040.mp3,D:\Project\MusicSort\testing\voices\00040.mp3,1,voices,1,voices,True,0.013215482234954834,0.9867845177650452,0.9867845177650452
+bp,BP Neural Network,00041.mp3,D:\Project\MusicSort\testing\voices\00041.mp3,1,voices,1,voices,True,0.005696296691894531,0.9943037033081055,0.9943037033081055
+bp,BP Neural Network,00042.mp3,D:\Project\MusicSort\testing\voices\00042.mp3,1,voices,1,voices,True,0.005696296691894531,0.9943037033081055,0.9943037033081055
+bp,BP Neural Network,00043.mp3,D:\Project\MusicSort\testing\voices\00043.mp3,1,voices,1,voices,True,0.10754925012588501,0.892450749874115,0.892450749874115
+bp,BP Neural Network,00044.mp3,D:\Project\MusicSort\testing\voices\00044.mp3,1,voices,1,voices,True,0.006070375442504883,0.9939296245574951,0.9939296245574951
+bp,BP Neural Network,00045.mp3,D:\Project\MusicSort\testing\voices\00045.mp3,1,voices,1,voices,True,0.006070375442504883,0.9939296245574951,0.9939296245574951
+bp,BP Neural Network,00046.mp3,D:\Project\MusicSort\testing\voices\00046.mp3,1,voices,1,voices,True,0.0007458329200744629,0.9992541670799255,0.9992541670799255
+bp,BP Neural Network,00047.mp3,D:\Project\MusicSort\testing\voices\00047.mp3,1,voices,1,voices,True,0.0007458329200744629,0.9992541670799255,0.9992541670799255
+bp,BP Neural Network,00048.mp3,D:\Project\MusicSort\testing\voices\00048.mp3,1,voices,1,voices,True,0.06339824199676514,0.9366017580032349,0.9366017580032349
+bp,BP Neural Network,00049.mp3,D:\Project\MusicSort\testing\voices\00049.mp3,1,voices,1,voices,True,0.06339824199676514,0.9366017580032349,0.9366017580032349
+bp,BP Neural Network,00050.mp3,D:\Project\MusicSort\testing\voices\00050.mp3,1,voices,1,voices,True,0.10537582635879517,0.8946241736412048,0.8946241736412048
+bp,BP Neural Network,00051.mp3,D:\Project\MusicSort\testing\voices\00051.mp3,1,voices,1,voices,True,0.10537582635879517,0.8946241736412048,0.8946241736412048
+bp,BP Neural Network,00052.mp3,D:\Project\MusicSort\testing\voices\00052.mp3,1,voices,1,voices,True,0.003945708274841309,0.9960542917251587,0.9960542917251587
+bp,BP Neural Network,00053.mp3,D:\Project\MusicSort\testing\voices\00053.mp3,1,voices,1,voices,True,0.004667222499847412,0.9953327775001526,0.9953327775001526
+bp,BP Neural Network,00054.mp3,D:\Project\MusicSort\testing\voices\00054.mp3,1,voices,1,voices,True,0.00016319751739501953,0.999836802482605,0.999836802482605
+bp,BP Neural Network,00055.mp3,D:\Project\MusicSort\testing\voices\00055.mp3,1,voices,1,voices,True,0.00016319751739501953,0.999836802482605,0.999836802482605
+bp,BP Neural Network,00056.mp3,D:\Project\MusicSort\testing\voices\00056.mp3,1,voices,1,voices,True,0.018460333347320557,0.9815396666526794,0.9815396666526794
+bp,BP Neural Network,00057.mp3,D:\Project\MusicSort\testing\voices\00057.mp3,1,voices,1,voices,True,0.10770606994628906,0.8922939300537109,0.8922939300537109
+bp,BP Neural Network,00058.mp3,D:\Project\MusicSort\testing\voices\00058.mp3,1,voices,1,voices,True,0.01634359359741211,0.9836564064025879,0.9836564064025879
+bp,BP Neural Network,00059.mp3,D:\Project\MusicSort\testing\voices\00059.mp3,1,voices,1,voices,True,0.0021752119064331055,0.9978247880935669,0.9978247880935669
+bp,BP Neural Network,00060.mp3,D:\Project\MusicSort\testing\voices\00060.mp3,1,voices,1,voices,True,0.0016530752182006836,0.9983469247817993,0.9983469247817993
+bp,BP Neural Network,00061.mp3,D:\Project\MusicSort\testing\voices\00061.mp3,1,voices,1,voices,True,0.0026195645332336426,0.9973804354667664,0.9973804354667664
+bp,BP Neural Network,00062.mp3,D:\Project\MusicSort\testing\voices\00062.mp3,1,voices,1,voices,True,0.0015344619750976562,0.9984655380249023,0.9984655380249023
+bp,BP Neural Network,00063.mp3,D:\Project\MusicSort\testing\voices\00063.mp3,1,voices,1,voices,True,0.2703933119773865,0.7296066880226135,0.7296066880226135
+bp,BP Neural Network,00064.mp3,D:\Project\MusicSort\testing\voices\00064.mp3,1,voices,1,voices,True,0.00041860342025756836,0.9995813965797424,0.9995813965797424
+bp,BP Neural Network,00065.mp3,D:\Project\MusicSort\testing\voices\00065.mp3,1,voices,1,voices,True,0.054881393909454346,0.9451186060905457,0.9451186060905457
+bp,BP Neural Network,00066.mp3,D:\Project\MusicSort\testing\voices\00066.mp3,1,voices,1,voices,True,0.0059362053871154785,0.9940637946128845,0.9940637946128845
+bp,BP Neural Network,00067.mp3,D:\Project\MusicSort\testing\voices\00067.mp3,1,voices,1,voices,True,0.034906983375549316,0.9650930166244507,0.9650930166244507
+bp,BP Neural Network,00068.mp3,D:\Project\MusicSort\testing\voices\00068.mp3,1,voices,1,voices,True,0.030807077884674072,0.9691929221153259,0.9691929221153259
+bp,BP Neural Network,00069.mp3,D:\Project\MusicSort\testing\voices\00069.mp3,1,voices,0,un-voices,False,0.5105825066566467,0.48941749334335327,0.5105825066566467
+bp,BP Neural Network,00070.mp3,D:\Project\MusicSort\testing\voices\00070.mp3,1,voices,1,voices,True,0.258857786655426,0.741142213344574,0.741142213344574
+bp,BP Neural Network,00071.mp3,D:\Project\MusicSort\testing\voices\00071.mp3,1,voices,1,voices,True,0.021728456020355225,0.9782715439796448,0.9782715439796448
+bp,BP Neural Network,00072.mp3,D:\Project\MusicSort\testing\voices\00072.mp3,1,voices,1,voices,True,0.09522515535354614,0.9047748446464539,0.9047748446464539
+bp,BP Neural Network,00073.mp3,D:\Project\MusicSort\testing\voices\00073.mp3,1,voices,1,voices,True,0.030492186546325684,0.9695078134536743,0.9695078134536743
+bp,BP Neural Network,00074.mp3,D:\Project\MusicSort\testing\voices\00074.mp3,1,voices,1,voices,True,0.0010114312171936035,0.9989885687828064,0.9989885687828064
+bp,BP Neural Network,00075.mp3,D:\Project\MusicSort\testing\voices\00075.mp3,1,voices,1,voices,True,0.23133879899978638,0.7686612010002136,0.7686612010002136
+bp,BP Neural Network,00076.mp3,D:\Project\MusicSort\testing\voices\00076.mp3,1,voices,1,voices,True,0.013286709785461426,0.9867132902145386,0.9867132902145386
+bp,BP Neural Network,00077.mp3,D:\Project\MusicSort\testing\voices\00077.mp3,1,voices,1,voices,True,0.3321716785430908,0.6678283214569092,0.6678283214569092
+bp,BP Neural Network,00078.mp3,D:\Project\MusicSort\testing\voices\00078.mp3,1,voices,1,voices,True,0.020244717597961426,0.9797552824020386,0.9797552824020386
+bp,BP Neural Network,00079.mp3,D:\Project\MusicSort\testing\voices\00079.mp3,1,voices,1,voices,True,0.061057090759277344,0.9389429092407227,0.9389429092407227
+bp,BP Neural Network,00080.mp3,D:\Project\MusicSort\testing\voices\00080.mp3,1,voices,1,voices,True,0.21851134300231934,0.7814886569976807,0.7814886569976807
+bp,BP Neural Network,00081.mp3,D:\Project\MusicSort\testing\voices\00081.mp3,1,voices,1,voices,True,0.06012988090515137,0.9398701190948486,0.9398701190948486
+bp,BP Neural Network,00082.mp3,D:\Project\MusicSort\testing\voices\00082.mp3,1,voices,1,voices,True,0.11544346809387207,0.8845565319061279,0.8845565319061279
+bp,BP Neural Network,00083.mp3,D:\Project\MusicSort\testing\voices\00083.mp3,1,voices,1,voices,True,0.06761068105697632,0.9323893189430237,0.9323893189430237
+bp,BP Neural Network,00084.mp3,D:\Project\MusicSort\testing\voices\00084.mp3,1,voices,1,voices,True,0.0018180608749389648,0.998181939125061,0.998181939125061
+bp,BP Neural Network,00085.mp3,D:\Project\MusicSort\testing\voices\00085.mp3,1,voices,1,voices,True,0.08533227443695068,0.9146677255630493,0.9146677255630493
+bp,BP Neural Network,00086.mp3,D:\Project\MusicSort\testing\voices\00086.mp3,1,voices,1,voices,True,0.36855047941207886,0.6314495205879211,0.6314495205879211
+bp,BP Neural Network,00087.mp3,D:\Project\MusicSort\testing\voices\00087.mp3,1,voices,1,voices,True,0.06676143407821655,0.9332385659217834,0.9332385659217834
+bp,BP Neural Network,00088.mp3,D:\Project\MusicSort\testing\voices\00088.mp3,1,voices,1,voices,True,0.014541387557983398,0.9854586124420166,0.9854586124420166
+bp,BP Neural Network,00089.mp3,D:\Project\MusicSort\testing\voices\00089.mp3,1,voices,0,un-voices,False,0.5941184163093567,0.4058815836906433,0.5941184163093567
+bp,BP Neural Network,00090.mp3,D:\Project\MusicSort\testing\voices\00090.mp3,1,voices,1,voices,True,0.45192790031433105,0.548072099685669,0.548072099685669
+bp,BP Neural Network,00091.mp3,D:\Project\MusicSort\testing\voices\00091.mp3,1,voices,1,voices,True,0.15179657936096191,0.8482034206390381,0.8482034206390381
+bp,BP Neural Network,00092.mp3,D:\Project\MusicSort\testing\voices\00092.mp3,1,voices,1,voices,True,0.027677536010742188,0.9723224639892578,0.9723224639892578
+bp,BP Neural Network,00093.mp3,D:\Project\MusicSort\testing\voices\00093.mp3,1,voices,0,un-voices,False,0.8775407075881958,0.1224592849612236,0.8775407075881958
+bp,BP Neural Network,00094.mp3,D:\Project\MusicSort\testing\voices\00094.mp3,1,voices,1,voices,True,0.47338253259658813,0.5266174674034119,0.5266174674034119
+bp,BP Neural Network,00095.mp3,D:\Project\MusicSort\testing\voices\00095.mp3,1,voices,1,voices,True,0.05783355236053467,0.9421664476394653,0.9421664476394653
+bp,BP Neural Network,00096.mp3,D:\Project\MusicSort\testing\voices\00096.mp3,1,voices,1,voices,True,0.15131217241287231,0.8486878275871277,0.8486878275871277
+bp,BP Neural Network,00097.mp3,D:\Project\MusicSort\testing\voices\00097.mp3,1,voices,1,voices,True,0.09315985441207886,0.9068401455879211,0.9068401455879211
+bp,BP Neural Network,00098.mp3,D:\Project\MusicSort\testing\voices\00098.mp3,1,voices,0,un-voices,False,0.8683329820632935,0.13166698813438416,0.8683329820632935
+bp,BP Neural Network,00099.mp3,D:\Project\MusicSort\testing\voices\00099.mp3,1,voices,1,voices,True,0.09574764966964722,0.9042523503303528,0.9042523503303528
+bp,BP Neural Network,00100.mp3,D:\Project\MusicSort\testing\voices\00100.mp3,1,voices,1,voices,True,0.3122715353965759,0.6877284646034241,0.6877284646034241
+bp,BP Neural Network,00101.mp3,D:\Project\MusicSort\testing\voices\00101.mp3,1,voices,0,un-voices,False,0.9774500727653503,0.022549912333488464,0.9774500727653503
+bp,BP Neural Network,00102.mp3,D:\Project\MusicSort\testing\voices\00102.mp3,1,voices,1,voices,True,0.06812173128128052,0.9318782687187195,0.9318782687187195
+bp,BP Neural Network,00103.mp3,D:\Project\MusicSort\testing\voices\00103.mp3,1,voices,1,voices,True,0.013800978660583496,0.9861990213394165,0.9861990213394165
+bp,BP Neural Network,00104.mp3,D:\Project\MusicSort\testing\voices\00104.mp3,1,voices,1,voices,True,0.01861262321472168,0.9813873767852783,0.9813873767852783
+bp,BP Neural Network,00105.mp3,D:\Project\MusicSort\testing\voices\00105.mp3,1,voices,1,voices,True,0.25152236223220825,0.7484776377677917,0.7484776377677917
+bp,BP Neural Network,00106.mp3,D:\Project\MusicSort\testing\voices\00106.mp3,1,voices,1,voices,True,0.0020394325256347656,0.9979605674743652,0.9979605674743652
+bp,BP Neural Network,00107.mp3,D:\Project\MusicSort\testing\voices\00107.mp3,1,voices,1,voices,True,0.03813856840133667,0.9618614315986633,0.9618614315986633
+bp,BP Neural Network,00108.mp3,D:\Project\MusicSort\testing\voices\00108.mp3,1,voices,1,voices,True,0.2622761130332947,0.7377238869667053,0.7377238869667053
+bp,BP Neural Network,00109.mp3,D:\Project\MusicSort\testing\voices\00109.mp3,1,voices,1,voices,True,0.18520021438598633,0.8147997856140137,0.8147997856140137
+bp,BP Neural Network,00110.mp3,D:\Project\MusicSort\testing\voices\00110.mp3,1,voices,1,voices,True,0.35531824827194214,0.6446817517280579,0.6446817517280579
+bp,BP Neural Network,00111.mp3,D:\Project\MusicSort\testing\voices\00111.mp3,1,voices,1,voices,True,0.007813453674316406,0.9921865463256836,0.9921865463256836
+bp,BP Neural Network,00112.mp3,D:\Project\MusicSort\testing\voices\00112.mp3,1,voices,1,voices,True,0.24854332208633423,0.7514566779136658,0.7514566779136658
+bp,BP Neural Network,00113.mp3,D:\Project\MusicSort\testing\voices\00113.mp3,1,voices,0,un-voices,False,0.9400421380996704,0.0599578358232975,0.9400421380996704
+bp,BP Neural Network,00114.mp3,D:\Project\MusicSort\testing\voices\00114.mp3,1,voices,0,un-voices,False,0.9369683265686035,0.06303167343139648,0.9369683265686035
+bp,BP Neural Network,00115.mp3,D:\Project\MusicSort\testing\voices\00115.mp3,1,voices,0,un-voices,False,0.9145013689994812,0.08549865335226059,0.9145013689994812
+bp,BP Neural Network,00116.mp3,D:\Project\MusicSort\testing\voices\00116.mp3,1,voices,1,voices,True,0.018276631832122803,0.9817233681678772,0.9817233681678772
+bp,BP Neural Network,00117.mp3,D:\Project\MusicSort\testing\voices\00117.mp3,1,voices,1,voices,True,0.09558296203613281,0.9044170379638672,0.9044170379638672
+bp,BP Neural Network,00118.mp3,D:\Project\MusicSort\testing\voices\00118.mp3,1,voices,1,voices,True,0.057564616203308105,0.9424353837966919,0.9424353837966919
+bp,BP Neural Network,00119.mp3,D:\Project\MusicSort\testing\voices\00119.mp3,1,voices,1,voices,True,0.0037910938262939453,0.996208906173706,0.996208906173706
+bp,BP Neural Network,00120.mp3,D:\Project\MusicSort\testing\voices\00120.mp3,1,voices,1,voices,True,0.02391594648361206,0.9760840535163879,0.9760840535163879
+bp,BP Neural Network,00121.mp3,D:\Project\MusicSort\testing\voices\00121.mp3,1,voices,0,un-voices,False,0.8867798447608948,0.11322013288736343,0.8867798447608948
+bp,BP Neural Network,00122.mp3,D:\Project\MusicSort\testing\voices\00122.mp3,1,voices,0,un-voices,False,0.9175030589103699,0.08249693363904953,0.9175030589103699
+bp,BP Neural Network,00123.mp3,D:\Project\MusicSort\testing\voices\00123.mp3,1,voices,1,voices,True,0.49805814027786255,0.5019418597221375,0.5019418597221375
+bp,BP Neural Network,00124.mp3,D:\Project\MusicSort\testing\voices\00124.mp3,1,voices,0,un-voices,False,0.9147019982337952,0.08529800921678543,0.9147019982337952
+bp,BP Neural Network,00125.mp3,D:\Project\MusicSort\testing\voices\00125.mp3,1,voices,0,un-voices,False,0.6928281784057617,0.3071717917919159,0.6928281784057617
+bp,BP Neural Network,00126.mp3,D:\Project\MusicSort\testing\voices\00126.mp3,1,voices,0,un-voices,False,0.7379657626152039,0.26203423738479614,0.7379657626152039
+bp,BP Neural Network,00127.mp3,D:\Project\MusicSort\testing\voices\00127.mp3,1,voices,1,voices,True,0.14473533630371094,0.8552646636962891,0.8552646636962891
+bp,BP Neural Network,00128.mp3,D:\Project\MusicSort\testing\voices\00128.mp3,1,voices,0,un-voices,False,0.5637964010238647,0.43620356917381287,0.5637964010238647
+bp,BP Neural Network,00129.mp3,D:\Project\MusicSort\testing\voices\00129.mp3,1,voices,1,voices,True,0.002104520797729492,0.9978954792022705,0.9978954792022705
+bp,BP Neural Network,00130.mp3,D:\Project\MusicSort\testing\voices\00130.mp3,1,voices,0,un-voices,False,0.8511912822723389,0.14880870282649994,0.8511912822723389
+bp,BP Neural Network,00131.mp3,D:\Project\MusicSort\testing\voices\00131.mp3,1,voices,1,voices,True,0.02176600694656372,0.9782339930534363,0.9782339930534363
+bp,BP Neural Network,00132.mp3,D:\Project\MusicSort\testing\voices\00132.mp3,1,voices,1,voices,True,0.015446782112121582,0.9845532178878784,0.9845532178878784
+bp,BP Neural Network,00133.mp3,D:\Project\MusicSort\testing\voices\00133.mp3,1,voices,0,un-voices,False,0.5050899982452393,0.49491003155708313,0.5050899982452393
+bp,BP Neural Network,00134.mp3,D:\Project\MusicSort\testing\voices\00134.mp3,1,voices,1,voices,True,0.03034740686416626,0.9696525931358337,0.9696525931358337
+bp,BP Neural Network,00001.mp3,D:\Project\MusicSort\testing\un-voices\00001.mp3,0,un-voices,1,voices,False,0.041131019592285156,0.9588689804077148,0.9588689804077148
+bp,BP Neural Network,00002.mp3,D:\Project\MusicSort\testing\un-voices\00002.mp3,0,un-voices,1,voices,False,0.455757737159729,0.544242262840271,0.544242262840271
+bp,BP Neural Network,00003.mp3,D:\Project\MusicSort\testing\un-voices\00003.mp3,0,un-voices,0,un-voices,True,0.8467295169830322,0.15327045321464539,0.8467295169830322
+bp,BP Neural Network,00004.mp3,D:\Project\MusicSort\testing\un-voices\00004.mp3,0,un-voices,0,un-voices,True,0.6817024350166321,0.3182975649833679,0.6817024350166321
+bp,BP Neural Network,00005.mp3,D:\Project\MusicSort\testing\un-voices\00005.mp3,0,un-voices,0,un-voices,True,0.929068922996521,0.07093104720115662,0.929068922996521
+bp,BP Neural Network,00006.mp3,D:\Project\MusicSort\testing\un-voices\00006.mp3,0,un-voices,0,un-voices,True,0.6877956390380859,0.31220436096191406,0.6877956390380859
+bp,BP Neural Network,00007.mp3,D:\Project\MusicSort\testing\un-voices\00007.mp3,0,un-voices,0,un-voices,True,0.518634021282196,0.48136597871780396,0.518634021282196
+bp,BP Neural Network,00008.mp3,D:\Project\MusicSort\testing\un-voices\00008.mp3,0,un-voices,0,un-voices,True,0.9834775328636169,0.01652245782315731,0.9834775328636169
+bp,BP Neural Network,00009.mp3,D:\Project\MusicSort\testing\un-voices\00009.mp3,0,un-voices,1,voices,False,0.13549840450286865,0.8645015954971313,0.8645015954971313
+bp,BP Neural Network,00010.mp3,D:\Project\MusicSort\testing\un-voices\00010.mp3,0,un-voices,0,un-voices,True,0.8770406246185303,0.12295938283205032,0.8770406246185303
+bp,BP Neural Network,00011.mp3,D:\Project\MusicSort\testing\un-voices\00011.mp3,0,un-voices,1,voices,False,0.26604872941970825,0.7339512705802917,0.7339512705802917
+bp,BP Neural Network,00012.mp3,D:\Project\MusicSort\testing\un-voices\00012.mp3,0,un-voices,0,un-voices,True,0.8878676295280457,0.11213236302137375,0.8878676295280457
+bp,BP Neural Network,00013.mp3,D:\Project\MusicSort\testing\un-voices\00013.mp3,0,un-voices,0,un-voices,True,0.902642548084259,0.09735745191574097,0.902642548084259
+bp,BP Neural Network,00014.mp3,D:\Project\MusicSort\testing\un-voices\00014.mp3,0,un-voices,0,un-voices,True,0.8688360452651978,0.13116392493247986,0.8688360452651978
+bp,BP Neural Network,00015.mp3,D:\Project\MusicSort\testing\un-voices\00015.mp3,0,un-voices,0,un-voices,True,0.8688360452651978,0.13116392493247986,0.8688360452651978
+bp,BP Neural Network,00016.mp3,D:\Project\MusicSort\testing\un-voices\00016.mp3,0,un-voices,1,voices,False,0.4204311966896057,0.5795688033103943,0.5795688033103943
+bp,BP Neural Network,00017.mp3,D:\Project\MusicSort\testing\un-voices\00017.mp3,0,un-voices,1,voices,False,0.4204311966896057,0.5795688033103943,0.5795688033103943
+bp,BP Neural Network,00018.mp3,D:\Project\MusicSort\testing\un-voices\00018.mp3,0,un-voices,0,un-voices,True,0.7632132172584534,0.23678679764270782,0.7632132172584534
+bp,BP Neural Network,00019.mp3,D:\Project\MusicSort\testing\un-voices\00019.mp3,0,un-voices,0,un-voices,True,0.8072103261947632,0.192789688706398,0.8072103261947632
+bp,BP Neural Network,00020.mp3,D:\Project\MusicSort\testing\un-voices\00020.mp3,0,un-voices,0,un-voices,True,0.9476416707038879,0.05235830321907997,0.9476416707038879
+bp,BP Neural Network,00021.mp3,D:\Project\MusicSort\testing\un-voices\00021.mp3,0,un-voices,0,un-voices,True,0.7950313687324524,0.2049686163663864,0.7950313687324524
+bp,BP Neural Network,00022.mp3,D:\Project\MusicSort\testing\un-voices\00022.mp3,0,un-voices,0,un-voices,True,0.982985258102417,0.017014753073453903,0.982985258102417
+bp,BP Neural Network,00023.mp3,D:\Project\MusicSort\testing\un-voices\00023.mp3,0,un-voices,0,un-voices,True,0.5256592631340027,0.4743407368659973,0.5256592631340027
+bp,BP Neural Network,00024.mp3,D:\Project\MusicSort\testing\un-voices\00024.mp3,0,un-voices,0,un-voices,True,0.8942376971244812,0.10576232522726059,0.8942376971244812
+bp,BP Neural Network,00025.mp3,D:\Project\MusicSort\testing\un-voices\00025.mp3,0,un-voices,0,un-voices,True,0.8942376971244812,0.10576232522726059,0.8942376971244812
+bp,BP Neural Network,00026.mp3,D:\Project\MusicSort\testing\un-voices\00026.mp3,0,un-voices,0,un-voices,True,0.9180471897125244,0.0819527879357338,0.9180471897125244
+bp,BP Neural Network,00027.mp3,D:\Project\MusicSort\testing\un-voices\00027.mp3,0,un-voices,0,un-voices,True,0.8481726050376892,0.15182740986347198,0.8481726050376892
+bp,BP Neural Network,00028.mp3,D:\Project\MusicSort\testing\un-voices\00028.mp3,0,un-voices,0,un-voices,True,0.8481726050376892,0.15182740986347198,0.8481726050376892
+bp,BP Neural Network,00029.mp3,D:\Project\MusicSort\testing\un-voices\00029.mp3,0,un-voices,0,un-voices,True,0.8497957587242126,0.15020424127578735,0.8497957587242126
+bp,BP Neural Network,00030.mp3,D:\Project\MusicSort\testing\un-voices\00030.mp3,0,un-voices,0,un-voices,True,0.8979703783988953,0.10202962160110474,0.8979703783988953
+bp,BP Neural Network,00031.mp3,D:\Project\MusicSort\testing\un-voices\00031.mp3,0,un-voices,0,un-voices,True,0.988883376121521,0.011116617359220982,0.988883376121521
+bp,BP Neural Network,00032.mp3,D:\Project\MusicSort\testing\un-voices\00032.mp3,0,un-voices,0,un-voices,True,0.5992233157157898,0.4007766842842102,0.5992233157157898
+bp,BP Neural Network,00033.mp3,D:\Project\MusicSort\testing\un-voices\00033.mp3,0,un-voices,0,un-voices,True,0.7458629608154297,0.2541370689868927,0.7458629608154297
+bp,BP Neural Network,00034.mp3,D:\Project\MusicSort\testing\un-voices\00034.mp3,0,un-voices,1,voices,False,0.0998084545135498,0.9001915454864502,0.9001915454864502
+bp,BP Neural Network,00035.mp3,D:\Project\MusicSort\testing\un-voices\00035.mp3,0,un-voices,1,voices,False,0.2370787262916565,0.7629212737083435,0.7629212737083435
+bp,BP Neural Network,00036.mp3,D:\Project\MusicSort\testing\un-voices\00036.mp3,0,un-voices,1,voices,False,0.45339125394821167,0.5466087460517883,0.5466087460517883
+bp,BP Neural Network,00037.mp3,D:\Project\MusicSort\testing\un-voices\00037.mp3,0,un-voices,1,voices,False,0.33756333589553833,0.6624366641044617,0.6624366641044617
+bp,BP Neural Network,00038.mp3,D:\Project\MusicSort\testing\un-voices\00038.mp3,0,un-voices,0,un-voices,True,0.7789077758789062,0.22109220921993256,0.7789077758789062
+bp,BP Neural Network,00039.mp3,D:\Project\MusicSort\testing\un-voices\00039.mp3,0,un-voices,0,un-voices,True,0.9095088243484497,0.09049118310213089,0.9095088243484497
+bp,BP Neural Network,00040.mp3,D:\Project\MusicSort\testing\un-voices\00040.mp3,0,un-voices,0,un-voices,True,0.8461880683898926,0.15381194651126862,0.8461880683898926
+bp,BP Neural Network,00041.mp3,D:\Project\MusicSort\testing\un-voices\00041.mp3,0,un-voices,0,un-voices,True,0.9599476456642151,0.040052380412817,0.9599476456642151
+bp,BP Neural Network,00042.mp3,D:\Project\MusicSort\testing\un-voices\00042.mp3,0,un-voices,0,un-voices,True,0.7991171479225159,0.20088286697864532,0.7991171479225159
+bp,BP Neural Network,00043.mp3,D:\Project\MusicSort\testing\un-voices\00043.mp3,0,un-voices,0,un-voices,True,0.793665885925293,0.20633412897586823,0.793665885925293
+bp,BP Neural Network,00044.mp3,D:\Project\MusicSort\testing\un-voices\00044.mp3,0,un-voices,0,un-voices,True,0.7095447778701782,0.2904551923274994,0.7095447778701782
+bp,BP Neural Network,00045.mp3,D:\Project\MusicSort\testing\un-voices\00045.mp3,0,un-voices,0,un-voices,True,0.5160346031188965,0.4839653968811035,0.5160346031188965
+bp,BP Neural Network,00046.mp3,D:\Project\MusicSort\testing\un-voices\00046.mp3,0,un-voices,1,voices,False,0.31405019760131836,0.6859498023986816,0.6859498023986816
+bp,BP Neural Network,00047.mp3,D:\Project\MusicSort\testing\un-voices\00047.mp3,0,un-voices,0,un-voices,True,0.9020553231239319,0.09794465452432632,0.9020553231239319
+bp,BP Neural Network,00048.mp3,D:\Project\MusicSort\testing\un-voices\00048.mp3,0,un-voices,0,un-voices,True,0.9713114500045776,0.028688542544841766,0.9713114500045776
+bp,BP Neural Network,00049.mp3,D:\Project\MusicSort\testing\un-voices\00049.mp3,0,un-voices,0,un-voices,True,0.8002874851226807,0.19971251487731934,0.8002874851226807
+bp,BP Neural Network,00050.mp3,D:\Project\MusicSort\testing\un-voices\00050.mp3,0,un-voices,0,un-voices,True,0.9962559938430786,0.003744032932445407,0.9962559938430786
+bp,BP Neural Network,00051.mp3,D:\Project\MusicSort\testing\un-voices\00051.mp3,0,un-voices,1,voices,False,0.4194496273994446,0.5805503726005554,0.5805503726005554
+bp,BP Neural Network,00052.mp3,D:\Project\MusicSort\testing\un-voices\00052.mp3,0,un-voices,1,voices,False,0.0715896487236023,0.9284103512763977,0.9284103512763977
+bp,BP Neural Network,00053.mp3,D:\Project\MusicSort\testing\un-voices\00053.mp3,0,un-voices,0,un-voices,True,0.9806796312332153,0.01932038739323616,0.9806796312332153
+bp,BP Neural Network,00054.mp3,D:\Project\MusicSort\testing\un-voices\00054.mp3,0,un-voices,0,un-voices,True,0.8405000567436218,0.15949995815753937,0.8405000567436218
+bp,BP Neural Network,00055.mp3,D:\Project\MusicSort\testing\un-voices\00055.mp3,0,un-voices,0,un-voices,True,0.9788684248924255,0.021131549030542374,0.9788684248924255
+bp,BP Neural Network,00056.mp3,D:\Project\MusicSort\testing\un-voices\00056.mp3,0,un-voices,0,un-voices,True,0.9583680033683777,0.04163198918104172,0.9583680033683777
+bp,BP Neural Network,00057.mp3,D:\Project\MusicSort\testing\un-voices\00057.mp3,0,un-voices,0,un-voices,True,0.9928105473518372,0.007189423311501741,0.9928105473518372
+bp,BP Neural Network,00058.mp3,D:\Project\MusicSort\testing\un-voices\00058.mp3,0,un-voices,0,un-voices,True,0.9938300251960754,0.006169971544295549,0.9938300251960754
+bp,BP Neural Network,00059.mp3,D:\Project\MusicSort\testing\un-voices\00059.mp3,0,un-voices,0,un-voices,True,0.9775389432907104,0.022461067885160446,0.9775389432907104
+bp,BP Neural Network,00060.mp3,D:\Project\MusicSort\testing\un-voices\00060.mp3,0,un-voices,1,voices,False,0.3457181453704834,0.6542818546295166,0.6542818546295166
+bp,BP Neural Network,00061.mp3,D:\Project\MusicSort\testing\un-voices\00061.mp3,0,un-voices,0,un-voices,True,0.9875953793525696,0.012404615990817547,0.9875953793525696
+bp,BP Neural Network,00062.mp3,D:\Project\MusicSort\testing\un-voices\00062.mp3,0,un-voices,0,un-voices,True,0.9985575675964355,0.0014424585970118642,0.9985575675964355
+bp,BP Neural Network,00063.mp3,D:\Project\MusicSort\testing\un-voices\00063.mp3,0,un-voices,1,voices,False,0.49262213706970215,0.5073778629302979,0.5073778629302979
+bp,BP Neural Network,00064.mp3,D:\Project\MusicSort\testing\un-voices\00064.mp3,0,un-voices,0,un-voices,True,0.9675281643867493,0.03247186169028282,0.9675281643867493
+bp,BP Neural Network,00065.mp3,D:\Project\MusicSort\testing\un-voices\00065.mp3,0,un-voices,0,un-voices,True,0.9989936351776123,0.0010063722729682922,0.9989936351776123
+bp,BP Neural Network,00066.mp3,D:\Project\MusicSort\testing\un-voices\00066.mp3,0,un-voices,0,un-voices,True,0.8932600021362305,0.10673998296260834,0.8932600021362305
+bp,BP Neural Network,00067.mp3,D:\Project\MusicSort\testing\un-voices\00067.mp3,0,un-voices,0,un-voices,True,0.90380859375,0.09619140625,0.90380859375
+bp,BP Neural Network,00068.mp3,D:\Project\MusicSort\testing\un-voices\00068.mp3,0,un-voices,0,un-voices,True,0.6729287505149841,0.32707124948501587,0.6729287505149841
+bp,BP Neural Network,00069.mp3,D:\Project\MusicSort\testing\un-voices\00069.mp3,0,un-voices,0,un-voices,True,0.8468577861785889,0.15314221382141113,0.8468577861785889
+bp,BP Neural Network,00070.mp3,D:\Project\MusicSort\testing\un-voices\00070.mp3,0,un-voices,0,un-voices,True,0.8513465523719788,0.14865346252918243,0.8513465523719788
+bp,BP Neural Network,00071.mp3,D:\Project\MusicSort\testing\un-voices\00071.mp3,0,un-voices,0,un-voices,True,0.9526344537734985,0.04736553877592087,0.9526344537734985
+bp,BP Neural Network,00072.mp3,D:\Project\MusicSort\testing\un-voices\00072.mp3,0,un-voices,0,un-voices,True,0.9651585221290588,0.03484145179390907,0.9651585221290588
+bp,BP Neural Network,00073.mp3,D:\Project\MusicSort\testing\un-voices\00073.mp3,0,un-voices,0,un-voices,True,0.989078938961029,0.010921080596745014,0.989078938961029
+bp,BP Neural Network,00074.mp3,D:\Project\MusicSort\testing\un-voices\00074.mp3,0,un-voices,0,un-voices,True,0.985521137714386,0.014478839933872223,0.985521137714386
+bp,BP Neural Network,00075.mp3,D:\Project\MusicSort\testing\un-voices\00075.mp3,0,un-voices,0,un-voices,True,0.855959415435791,0.1440405547618866,0.855959415435791
+bp,BP Neural Network,00076.mp3,D:\Project\MusicSort\testing\un-voices\00076.mp3,0,un-voices,1,voices,False,0.39215224981307983,0.6078477501869202,0.6078477501869202
+bp,BP Neural Network,00077.mp3,D:\Project\MusicSort\testing\un-voices\00077.mp3,0,un-voices,0,un-voices,True,0.982753336429596,0.0172466728836298,0.982753336429596
+bp,BP Neural Network,00078.mp3,D:\Project\MusicSort\testing\un-voices\00078.mp3,0,un-voices,0,un-voices,True,0.9997721910476685,0.00022783249733038247,0.9997721910476685
+bp,BP Neural Network,00079.mp3,D:\Project\MusicSort\testing\un-voices\00079.mp3,0,un-voices,0,un-voices,True,0.9963853359222412,0.003614673623815179,0.9963853359222412
+bp,BP Neural Network,00080.mp3,D:\Project\MusicSort\testing\un-voices\00080.mp3,0,un-voices,1,voices,False,0.3178233504295349,0.6821766495704651,0.6821766495704651
+bp,BP Neural Network,00081.mp3,D:\Project\MusicSort\testing\un-voices\00081.mp3,0,un-voices,0,un-voices,True,0.6132606267929077,0.3867393732070923,0.6132606267929077
+bp,BP Neural Network,00082.mp3,D:\Project\MusicSort\testing\un-voices\00082.mp3,0,un-voices,0,un-voices,True,0.7444615364074707,0.2555384933948517,0.7444615364074707
+bp,BP Neural Network,00083.mp3,D:\Project\MusicSort\testing\un-voices\00083.mp3,0,un-voices,0,un-voices,True,0.6112971305847168,0.3887028694152832,0.6112971305847168
+bp,BP Neural Network,00084.mp3,D:\Project\MusicSort\testing\un-voices\00084.mp3,0,un-voices,0,un-voices,True,0.9856531620025635,0.014346865005791187,0.9856531620025635
+bp,BP Neural Network,00085.mp3,D:\Project\MusicSort\testing\un-voices\00085.mp3,0,un-voices,0,un-voices,True,0.9420163631439209,0.057983651757240295,0.9420163631439209
+bp,BP Neural Network,00086.mp3,D:\Project\MusicSort\testing\un-voices\00086.mp3,0,un-voices,0,un-voices,True,0.9787680506706238,0.021231967955827713,0.9787680506706238
+bp,BP Neural Network,00087.mp3,D:\Project\MusicSort\testing\un-voices\00087.mp3,0,un-voices,0,un-voices,True,0.964234471321106,0.03576553985476494,0.964234471321106
+bp,BP Neural Network,00088.mp3,D:\Project\MusicSort\testing\un-voices\00088.mp3,0,un-voices,0,un-voices,True,0.9989969730377197,0.001003039302304387,0.9989969730377197
+bp,BP Neural Network,00089.mp3,D:\Project\MusicSort\testing\un-voices\00089.mp3,0,un-voices,0,un-voices,True,0.9536809325218201,0.046319056302309036,0.9536809325218201
+bp,BP Neural Network,00090.mp3,D:\Project\MusicSort\testing\un-voices\00090.mp3,0,un-voices,0,un-voices,True,0.7684168815612793,0.2315831333398819,0.7684168815612793
+bp,BP Neural Network,00091.mp3,D:\Project\MusicSort\testing\un-voices\00091.mp3,0,un-voices,0,un-voices,True,0.9897503852844238,0.010249627754092216,0.9897503852844238
+bp,BP Neural Network,00092.mp3,D:\Project\MusicSort\testing\un-voices\00092.mp3,0,un-voices,0,un-voices,True,0.990303635597229,0.009696358814835548,0.990303635597229
+bp,BP Neural Network,00093.mp3,D:\Project\MusicSort\testing\un-voices\00093.mp3,0,un-voices,0,un-voices,True,0.8334028720855713,0.16659711301326752,0.8334028720855713
+bp,BP Neural Network,00094.mp3,D:\Project\MusicSort\testing\un-voices\00094.mp3,0,un-voices,0,un-voices,True,0.9810552000999451,0.01894480548799038,0.9810552000999451
+bp,BP Neural Network,00095.mp3,D:\Project\MusicSort\testing\un-voices\00095.mp3,0,un-voices,0,un-voices,True,0.9464708566665649,0.053529150784015656,0.9464708566665649
+bp,BP Neural Network,00096.mp3,D:\Project\MusicSort\testing\un-voices\00096.mp3,0,un-voices,0,un-voices,True,0.6567137241363525,0.34328627586364746,0.6567137241363525
+bp,BP Neural Network,00097.mp3,D:\Project\MusicSort\testing\un-voices\00097.mp3,0,un-voices,0,un-voices,True,0.9943331480026245,0.005666846875101328,0.9943331480026245
+bp,BP Neural Network,00098.mp3,D:\Project\MusicSort\testing\un-voices\00098.mp3,0,un-voices,0,un-voices,True,0.9366190433502197,0.06338094919919968,0.9366190433502197

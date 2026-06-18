@@ -1,0 +1,8 @@
+model,display_name,source,train_samples,n_un_voices,n_voices,feature_dim,pca_n_components,pca_explained_variance_sum,best_cv_f1,best_params,train_time_sec,model_size_kb,model_path,info_path,created_at
+svm,SVM,baseline,426,213,213,1000,129,0.9501083493232727,,{},0.167,771.8,models\voice_svm_pipeline.joblib,models\model_info_svm.json,2026-06-09T03:54:51.955190+00:00
+bp,BP Neural Network,baseline,426,213,213,1000,129,0.9501083493232727,,{},0.238,835.0,models\voice_bp_pipeline.joblib,models\model_info_bp.json,2026-06-09T03:54:52.199513+00:00
+bayes,Existing GaussianNB,baseline,426,213,213,1000,129,0.9501083493232727,,{},0.13,538.7,models\voice_bayes_pipeline.joblib,models\model_info_bayes.json,2026-06-09T03:54:52.333480+00:00
+gaussian_nb,GaussianNB retrained,bayes_topic,426,213,213,1000,129,0.9501083493232727,,{},0.144,538.7,models\voice_gaussian_nb_retrained_pipeline.joblib,models\model_info_gaussian_nb_retrained.json,2026-06-09T03:54:52.612780+00:00
+lda,Shrinkage LDA,bayes_topic,426,213,213,1000,129,0.9496816396713257,0.9253503742756575,"{""pca__n_components"": 129}",1.119,666.3,models\voice_lda_pipeline.joblib,models\model_info_lda.json,2026-06-09T03:54:53.736989+00:00
+qda,Regularized QDA,bayes_topic,426,213,213,1000,72,0.9002618193626404,0.8036945590614136,"{""classifier__reg_param"": 0.5, ""pca__n_components"": 72}",7.944,353.1,models\voice_qda_pipeline.joblib,models\model_info_qda.json,2026-06-09T03:55:01.685528+00:00
+logreg,Logistic Regression,bayes_topic,426,213,213,1000,211,0.9813281297683716,0.9012036055885689,"{""pca__n_components"": 211}",1.349,857.7,models\voice_logreg_pipeline.joblib,models\model_info_logreg.json,2026-06-09T03:55:03.038680+00:00

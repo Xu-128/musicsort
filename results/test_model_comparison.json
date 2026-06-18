@@ -1,0 +1,487 @@
+{
+  "generated_at": "2026-06-09T04:03:26.809310+00:00",
+  "test_dir": "testing",
+  "test_samples": 232,
+  "feature_dim": 1000,
+  "positive_label": "voices",
+  "comparison_csv": "results\\test_model_comparison.csv",
+  "all_predictions_csv": "results\\test_predictions_all_models.csv",
+  "models": [
+    {
+      "model": "svm",
+      "display_name": "SVM",
+      "accuracy": 0.8793103448275862,
+      "precision": 0.8785714285714286,
+      "recall": 0.917910447761194,
+      "f1": 0.8978102189781022,
+      "roc_auc": 0.9616204690831557,
+      "balanced_accuracy": 0.872220530003046,
+      "specificity": 0.826530612244898,
+      "false_positive_rate": 0.17346938775510204,
+      "false_negative_rate": 0.08208955223880597,
+      "tn": 81,
+      "fp": 17,
+      "fn": 11,
+      "tp": 123,
+      "n_test_samples": 232,
+      "n_correct": 204,
+      "n_errors": 28,
+      "predict_time_sec": 0.0194,
+      "train_time_sec": 0.167,
+      "best_cv_f1": null,
+      "best_params": {},
+      "pca_n_components": 129,
+      "pca_explained_variance_sum": 0.9501083493232727,
+      "model_size_kb": 771.8,
+      "model_path": "models\\voice_svm_pipeline.joblib",
+      "prediction_csv": "results\\test_predictions_svm.csv",
+      "confusion_matrix": [
+        [
+          81,
+          17
+        ],
+        [
+          11,
+          123
+        ]
+      ],
+      "classification_report": {
+        "un-voices": {
+          "precision": 0.8804347826086957,
+          "recall": 0.826530612244898,
+          "f1-score": 0.8526315789473684,
+          "support": 98.0
+        },
+        "voices": {
+          "precision": 0.8785714285714286,
+          "recall": 0.917910447761194,
+          "f1-score": 0.8978102189781022,
+          "support": 134.0
+        },
+        "accuracy": 0.8793103448275862,
+        "macro avg": {
+          "precision": 0.8795031055900622,
+          "recall": 0.872220530003046,
+          "f1-score": 0.8752208989627352,
+          "support": 232.0
+        },
+        "weighted avg": {
+          "precision": 0.8793585350182052,
+          "recall": 0.8793103448275862,
+          "f1-score": 0.8787261382754646,
+          "support": 232.0
+        }
+      },
+      "classification_report_text": "              precision    recall  f1-score   support\n\n   un-voices       0.88      0.83      0.85        98\n      voices       0.88      0.92      0.90       134\n\n    accuracy                           0.88       232\n   macro avg       0.88      0.87      0.88       232\nweighted avg       0.88      0.88      0.88       232\n"
+    },
+    {
+      "model": "bp",
+      "display_name": "BP Neural Network",
+      "accuracy": 0.853448275862069,
+      "precision": 0.8731343283582089,
+      "recall": 0.8731343283582089,
+      "f1": 0.8731343283582089,
+      "roc_auc": 0.9260584830947304,
+      "balanced_accuracy": 0.8498324703015534,
+      "specificity": 0.826530612244898,
+      "false_positive_rate": 0.17346938775510204,
+      "false_negative_rate": 0.12686567164179105,
+      "tn": 81,
+      "fp": 17,
+      "fn": 17,
+      "tp": 117,
+      "n_test_samples": 232,
+      "n_correct": 198,
+      "n_errors": 34,
+      "predict_time_sec": 0.006,
+      "train_time_sec": 0.238,
+      "best_cv_f1": null,
+      "best_params": {},
+      "pca_n_components": 129,
+      "pca_explained_variance_sum": 0.9501083493232727,
+      "model_size_kb": 835.0,
+      "model_path": "models\\voice_bp_pipeline.joblib",
+      "prediction_csv": "results\\test_predictions_bp.csv",
+      "confusion_matrix": [
+        [
+          81,
+          17
+        ],
+        [
+          17,
+          117
+        ]
+      ],
+      "classification_report": {
+        "un-voices": {
+          "precision": 0.826530612244898,
+          "recall": 0.826530612244898,
+          "f1-score": 0.826530612244898,
+          "support": 98.0
+        },
+        "voices": {
+          "precision": 0.8731343283582089,
+          "recall": 0.8731343283582089,
+          "f1-score": 0.8731343283582089,
+          "support": 134.0
+        },
+        "accuracy": 0.853448275862069,
+        "macro avg": {
+          "precision": 0.8498324703015534,
+          "recall": 0.8498324703015534,
+          "f1-score": 0.8498324703015534,
+          "support": 232.0
+        },
+        "weighted avg": {
+          "precision": 0.853448275862069,
+          "recall": 0.853448275862069,
+          "f1-score": 0.853448275862069,
+          "support": 232.0
+        }
+      },
+      "classification_report_text": "              precision    recall  f1-score   support\n\n   un-voices       0.83      0.83      0.83        98\n      voices       0.87      0.87      0.87       134\n\n    accuracy                           0.85       232\n   macro avg       0.85      0.85      0.85       232\nweighted avg       0.85      0.85      0.85       232\n"
+    },
+    {
+      "model": "bayes",
+      "display_name": "Existing GaussianNB",
+      "accuracy": 0.6681034482758621,
+      "precision": 0.6507936507936508,
+      "recall": 0.917910447761194,
+      "f1": 0.7616099071207431,
+      "roc_auc": 0.8943801401157477,
+      "balanced_accuracy": 0.622220530003046,
+      "specificity": 0.32653061224489793,
+      "false_positive_rate": 0.673469387755102,
+      "false_negative_rate": 0.08208955223880597,
+      "tn": 32,
+      "fp": 66,
+      "fn": 11,
+      "tp": 123,
+      "n_test_samples": 232,
+      "n_correct": 155,
+      "n_errors": 77,
+      "predict_time_sec": 0.007,
+      "train_time_sec": 0.13,
+      "best_cv_f1": null,
+      "best_params": {},
+      "pca_n_components": 129,
+      "pca_explained_variance_sum": 0.9501083493232727,
+      "model_size_kb": 538.7,
+      "model_path": "models\\voice_bayes_pipeline.joblib",
+      "prediction_csv": "results\\test_predictions_bayes.csv",
+      "confusion_matrix": [
+        [
+          32,
+          66
+        ],
+        [
+          11,
+          123
+        ]
+      ],
+      "classification_report": {
+        "un-voices": {
+          "precision": 0.7441860465116279,
+          "recall": 0.32653061224489793,
+          "f1-score": 0.45390070921985815,
+          "support": 98.0
+        },
+        "voices": {
+          "precision": 0.6507936507936508,
+          "recall": 0.917910447761194,
+          "f1-score": 0.7616099071207431,
+          "support": 134.0
+        },
+        "accuracy": 0.6681034482758621,
+        "macro avg": {
+          "precision": 0.6974898486526393,
+          "recall": 0.622220530003046,
+          "f1-score": 0.6077553081703007,
+          "support": 232.0
+        },
+        "weighted avg": {
+          "precision": 0.6902438869158998,
+          "recall": 0.6681034482758621,
+          "f1-score": 0.6316292976626107,
+          "support": 232.0
+        }
+      },
+      "classification_report_text": "              precision    recall  f1-score   support\n\n   un-voices       0.74      0.33      0.45        98\n      voices       0.65      0.92      0.76       134\n\n    accuracy                           0.67       232\n   macro avg       0.70      0.62      0.61       232\nweighted avg       0.69      0.67      0.63       232\n"
+    },
+    {
+      "model": "gaussian_nb",
+      "display_name": "GaussianNB retrained",
+      "accuracy": 0.6681034482758621,
+      "precision": 0.6507936507936508,
+      "recall": 0.917910447761194,
+      "f1": 0.7616099071207431,
+      "roc_auc": 0.8943801401157477,
+      "balanced_accuracy": 0.622220530003046,
+      "specificity": 0.32653061224489793,
+      "false_positive_rate": 0.673469387755102,
+      "false_negative_rate": 0.08208955223880597,
+      "tn": 32,
+      "fp": 66,
+      "fn": 11,
+      "tp": 123,
+      "n_test_samples": 232,
+      "n_correct": 155,
+      "n_errors": 77,
+      "predict_time_sec": 0.0054,
+      "train_time_sec": 0.144,
+      "best_cv_f1": null,
+      "best_params": {},
+      "pca_n_components": 129,
+      "pca_explained_variance_sum": 0.9501083493232727,
+      "model_size_kb": 538.7,
+      "model_path": "models\\voice_gaussian_nb_retrained_pipeline.joblib",
+      "prediction_csv": "results\\test_predictions_gaussian_nb.csv",
+      "confusion_matrix": [
+        [
+          32,
+          66
+        ],
+        [
+          11,
+          123
+        ]
+      ],
+      "classification_report": {
+        "un-voices": {
+          "precision": 0.7441860465116279,
+          "recall": 0.32653061224489793,
+          "f1-score": 0.45390070921985815,
+          "support": 98.0
+        },
+        "voices": {
+          "precision": 0.6507936507936508,
+          "recall": 0.917910447761194,
+          "f1-score": 0.7616099071207431,
+          "support": 134.0
+        },
+        "accuracy": 0.6681034482758621,
+        "macro avg": {
+          "precision": 0.6974898486526393,
+          "recall": 0.622220530003046,
+          "f1-score": 0.6077553081703007,
+          "support": 232.0
+        },
+        "weighted avg": {
+          "precision": 0.6902438869158998,
+          "recall": 0.6681034482758621,
+          "f1-score": 0.6316292976626107,
+          "support": 232.0
+        }
+      },
+      "classification_report_text": "              precision    recall  f1-score   support\n\n   un-voices       0.74      0.33      0.45        98\n      voices       0.65      0.92      0.76       134\n\n    accuracy                           0.67       232\n   macro avg       0.70      0.62      0.61       232\nweighted avg       0.69      0.67      0.63       232\n"
+    },
+    {
+      "model": "lda",
+      "display_name": "Shrinkage LDA",
+      "accuracy": 0.9137931034482759,
+      "precision": 0.9191176470588235,
+      "recall": 0.9328358208955224,
+      "f1": 0.9259259259259259,
+      "roc_auc": 0.9621535181236675,
+      "balanced_accuracy": 0.9102954614681693,
+      "specificity": 0.8877551020408163,
+      "false_positive_rate": 0.11224489795918367,
+      "false_negative_rate": 0.06716417910447761,
+      "tn": 87,
+      "fp": 11,
+      "fn": 9,
+      "tp": 125,
+      "n_test_samples": 232,
+      "n_correct": 212,
+      "n_errors": 20,
+      "predict_time_sec": 0.0058,
+      "train_time_sec": 1.119,
+      "best_cv_f1": 0.9253503742756575,
+      "best_params": {
+        "pca__n_components": 129
+      },
+      "pca_n_components": 129,
+      "pca_explained_variance_sum": 0.9496816396713257,
+      "model_size_kb": 666.3,
+      "model_path": "models\\voice_lda_pipeline.joblib",
+      "prediction_csv": "results\\test_predictions_lda.csv",
+      "confusion_matrix": [
+        [
+          87,
+          11
+        ],
+        [
+          9,
+          125
+        ]
+      ],
+      "classification_report": {
+        "un-voices": {
+          "precision": 0.90625,
+          "recall": 0.8877551020408163,
+          "f1-score": 0.8969072164948454,
+          "support": 98.0
+        },
+        "voices": {
+          "precision": 0.9191176470588235,
+          "recall": 0.9328358208955224,
+          "f1-score": 0.9259259259259259,
+          "support": 134.0
+        },
+        "accuracy": 0.9137931034482759,
+        "macro avg": {
+          "precision": 0.9126838235294117,
+          "recall": 0.9102954614681693,
+          "f1-score": 0.9114165712103857,
+          "support": 232.0
+        },
+        "weighted avg": {
+          "precision": 0.9136821754563894,
+          "recall": 0.9137931034482759,
+          "f1-score": 0.9136680228041765,
+          "support": 232.0
+        }
+      },
+      "classification_report_text": "              precision    recall  f1-score   support\n\n   un-voices       0.91      0.89      0.90        98\n      voices       0.92      0.93      0.93       134\n\n    accuracy                           0.91       232\n   macro avg       0.91      0.91      0.91       232\nweighted avg       0.91      0.91      0.91       232\n"
+    },
+    {
+      "model": "qda",
+      "display_name": "Regularized QDA",
+      "accuracy": 0.9137931034482759,
+      "precision": 0.9384615384615385,
+      "recall": 0.9104477611940298,
+      "f1": 0.9242424242424242,
+      "roc_auc": 0.9644380140115747,
+      "balanced_accuracy": 0.9144075540664027,
+      "specificity": 0.9183673469387755,
+      "false_positive_rate": 0.08163265306122448,
+      "false_negative_rate": 0.08955223880597014,
+      "tn": 90,
+      "fp": 8,
+      "fn": 12,
+      "tp": 122,
+      "n_test_samples": 232,
+      "n_correct": 212,
+      "n_errors": 20,
+      "predict_time_sec": 0.008,
+      "train_time_sec": 7.944,
+      "best_cv_f1": 0.8036945590614136,
+      "best_params": {
+        "classifier__reg_param": 0.5,
+        "pca__n_components": 72
+      },
+      "pca_n_components": 72,
+      "pca_explained_variance_sum": 0.9002618193626404,
+      "model_size_kb": 353.1,
+      "model_path": "models\\voice_qda_pipeline.joblib",
+      "prediction_csv": "results\\test_predictions_qda.csv",
+      "confusion_matrix": [
+        [
+          90,
+          8
+        ],
+        [
+          12,
+          122
+        ]
+      ],
+      "classification_report": {
+        "un-voices": {
+          "precision": 0.8823529411764706,
+          "recall": 0.9183673469387755,
+          "f1-score": 0.9,
+          "support": 98.0
+        },
+        "voices": {
+          "precision": 0.9384615384615385,
+          "recall": 0.9104477611940298,
+          "f1-score": 0.9242424242424242,
+          "support": 134.0
+        },
+        "accuracy": 0.9137931034482759,
+        "macro avg": {
+          "precision": 0.9104072398190045,
+          "recall": 0.9144075540664027,
+          "f1-score": 0.9121212121212121,
+          "support": 232.0
+        },
+        "weighted avg": {
+          "precision": 0.9147604930566391,
+          "recall": 0.9137931034482759,
+          "f1-score": 0.9140020898641589,
+          "support": 232.0
+        }
+      },
+      "classification_report_text": "              precision    recall  f1-score   support\n\n   un-voices       0.88      0.92      0.90        98\n      voices       0.94      0.91      0.92       134\n\n    accuracy                           0.91       232\n   macro avg       0.91      0.91      0.91       232\nweighted avg       0.91      0.91      0.91       232\n"
+    },
+    {
+      "model": "logreg",
+      "display_name": "Logistic Regression",
+      "accuracy": 0.875,
+      "precision": 0.8832116788321168,
+      "recall": 0.9029850746268657,
+      "f1": 0.8929889298892989,
+      "roc_auc": 0.9501218397806883,
+      "balanced_accuracy": 0.8698598842522084,
+      "specificity": 0.8367346938775511,
+      "false_positive_rate": 0.16326530612244897,
+      "false_negative_rate": 0.09701492537313433,
+      "tn": 82,
+      "fp": 16,
+      "fn": 13,
+      "tp": 121,
+      "n_test_samples": 232,
+      "n_correct": 203,
+      "n_errors": 29,
+      "predict_time_sec": 0.0059,
+      "train_time_sec": 1.349,
+      "best_cv_f1": 0.9012036055885689,
+      "best_params": {
+        "pca__n_components": 211
+      },
+      "pca_n_components": 211,
+      "pca_explained_variance_sum": 0.9813281297683716,
+      "model_size_kb": 857.7,
+      "model_path": "models\\voice_logreg_pipeline.joblib",
+      "prediction_csv": "results\\test_predictions_logreg.csv",
+      "confusion_matrix": [
+        [
+          82,
+          16
+        ],
+        [
+          13,
+          121
+        ]
+      ],
+      "classification_report": {
+        "un-voices": {
+          "precision": 0.8631578947368421,
+          "recall": 0.8367346938775511,
+          "f1-score": 0.8497409326424871,
+          "support": 98.0
+        },
+        "voices": {
+          "precision": 0.8832116788321168,
+          "recall": 0.9029850746268657,
+          "f1-score": 0.8929889298892989,
+          "support": 134.0
+        },
+        "accuracy": 0.875,
+        "macro avg": {
+          "precision": 0.8731847867844795,
+          "recall": 0.8698598842522084,
+          "f1-score": 0.871364931265893,
+          "support": 232.0
+        },
+        "weighted avg": {
+          "precision": 0.8747406838263542,
+          "recall": 0.875,
+          "f1-score": 0.8747203793281456,
+          "support": 232.0
+        }
+      },
+      "classification_report_text": "              precision    recall  f1-score   support\n\n   un-voices       0.86      0.84      0.85        98\n      voices       0.88      0.90      0.89       134\n\n    accuracy                           0.88       232\n   macro avg       0.87      0.87      0.87       232\nweighted avg       0.87      0.88      0.87       232\n"
+    }
+  ]
+}

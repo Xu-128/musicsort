@@ -1,101 +1,233 @@
-filename,file_path,true_label,predicted_label,correct,prob_un_voice,prob_voice,confidence,model
-Al James - Schoolboy Facination.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Al James - Schoolboy Facination.stem_vocals.mp3,voices,voices,True,2.044871760111994e-24,1.0,1.0,qda
-AM Contra - Heart Peripheral.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\AM Contra - Heart Peripheral.stem_vocals.mp3,voices,voices,True,2.418130783159912e-24,1.0,1.0,qda
-Angels In Amplifiers - I'm Alright.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Angels In Amplifiers - I'm Alright.stem_vocals.mp3,voices,voices,True,2.8935525157477816e-22,1.0,1.0,qda
-Arise - Run Run Run.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Arise - Run Run Run.stem_vocals.mp3,voices,voices,True,1.1173236483976853e-13,0.9999999999998883,0.9999999999998883,qda
-Ben Carrigan - We'll Talk About It All Tonight.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Ben Carrigan - We'll Talk About It All Tonight.stem_vocals.mp3,voices,voices,True,9.936360566322503e-13,0.9999999999990064,0.9999999999990064,qda
-BKS - Bulldozer.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\BKS - Bulldozer.stem_vocals.mp3,voices,voices,True,3.2213105874157905e-07,0.9999996778689414,0.9999996778689414,qda
-BKS - Too Much.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\BKS - Too Much.stem_vocals.mp3,voices,voices,True,2.82051760728377e-19,1.0,1.0,qda
-Bobby Nobody - Stitch Up.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Bobby Nobody - Stitch Up.stem_vocals.mp3,voices,voices,True,1.6498868850222411e-28,1.0,1.0,qda
-Buitraker - Revo X.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Buitraker - Revo X.stem_vocals.mp3,voices,voices,True,3.4659880359668562e-12,0.9999999999965341,0.9999999999965341,qda
-Carlos Gonzalez - A Place For Us.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Carlos Gonzalez - A Place For Us.stem_vocals.mp3,voices,voices,True,1.6208329150687265e-16,0.9999999999999998,0.9999999999999998,qda
-Cristina Vane - So Easy.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Cristina Vane - So Easy.stem_vocals.mp3,voices,voices,True,1.6252023333566432e-18,1.0,1.0,qda
-Detsky Sad - Walkie Talkie.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Detsky Sad - Walkie Talkie.stem_vocals.mp3,voices,voices,True,2.3370154329446266e-27,1.0,1.0,qda
-Enda Reilly - Cur An Long Ag Seol.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Enda Reilly - Cur An Long Ag Seol.stem_vocals.mp3,voices,voices,True,3.1278051186653934e-22,1.0,1.0,qda
-Forkupines - Semantics.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Forkupines - Semantics.stem_vocals.mp3,voices,voices,True,5.032672131495315e-06,0.9999949673278685,0.9999949673278685,qda
-Georgia Wonder - Siren.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Georgia Wonder - Siren.stem_vocals.mp3,voices,voices,True,3.9448265466683113e-17,1.0,1.0,qda
-Girls Under Glass - We Feel Alright.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Girls Under Glass - We Feel Alright.stem_vocals.mp3,voices,voices,True,2.3517811571213317e-19,1.0,1.0,qda
-Hollow Ground - Ill Fate.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Hollow Ground - Ill Fate.stem_vocals.mp3,voices,voices,True,0.28078119996829226,0.7192188000317078,0.7192188000317078,qda
-James Elder & Mark M Thompson - The English Actor.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\James Elder & Mark M Thompson - The English Actor.stem_vocals.mp3,voices,voices,True,1.6305274458356246e-29,1.0,1.0,qda
-Juliet's Rescue - Heartbeats.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Juliet's Rescue - Heartbeats.stem_vocals.mp3,voices,voices,True,8.55015183405277e-25,1.0,1.0,qda
-Little Chicago's Finest - My Own.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Little Chicago's Finest - My Own.stem_vocals.mp3,voices,voices,True,5.460284310970165e-25,1.0,1.0,qda
-Louis Cressy Band - Good Time.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Louis Cressy Band - Good Time.stem_vocals.mp3,voices,voices,True,1.7239825330436757e-20,1.0,1.0,qda
-Lyndsey Ollard - Catching Up.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Lyndsey Ollard - Catching Up.stem_vocals.mp3,voices,voices,True,1.4394595412548234e-33,1.0,1.0,qda
-M.E.R.C. Music - Knockout.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\M.E.R.C. Music - Knockout.stem_vocals.mp3,voices,voices,True,1.9844088087832356e-24,1.0,1.0,qda
-Moosmusic - Big Dummy Shake.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Moosmusic - Big Dummy Shake.stem_vocals.mp3,voices,voices,True,4.934111336330716e-22,1.0,1.0,qda
-Motor Tapes - Shore.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Motor Tapes - Shore.stem_vocals.mp3,voices,voices,True,5.95252959269696e-17,1.0,1.0,qda
-Mu - Too Bright.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Mu - Too Bright.stem_vocals.mp3,voices,voices,True,5.315705487519017e-15,0.9999999999999947,0.9999999999999947,qda
-Nerve 9 - Pray For The Rain.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Nerve 9 - Pray For The Rain.stem_vocals.mp3,voices,voices,True,4.747412035139294e-27,1.0,1.0,qda
-PR - Happy Daze.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\PR - Happy Daze.stem_vocals.mp3,voices,un-voices,False,0.9999593066639257,4.069333607419388e-05,0.9999593066639257,qda
-PR - Oh No.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\PR - Oh No.stem_vocals.mp3,voices,un-voices,False,0.999999889243339,1.1075666086956523e-07,0.999999889243339,qda
-Punkdisco - Oral Hygiene.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Punkdisco - Oral Hygiene.stem_vocals.mp3,voices,voices,True,3.553228387312503e-15,0.9999999999999964,0.9999999999999964,qda
-Raft Monk - Tiring.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Raft Monk - Tiring.stem_vocals.mp3,voices,voices,True,9.410339870372717e-09,0.9999999905896599,0.9999999905896599,qda
-Sambasevam Shanmugam - Kaathaadi.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Sambasevam Shanmugam - Kaathaadi.stem_vocals.mp3,voices,voices,True,1.6594614479169188e-14,0.9999999999999833,0.9999999999999833,qda
-Secretariat - Borderline.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Secretariat - Borderline.stem_vocals.mp3,voices,voices,True,1.3126165316076251e-22,1.0,1.0,qda
-Secretariat - Over The Top.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Secretariat - Over The Top.stem_vocals.mp3,voices,voices,True,8.467151084545976e-19,1.0,1.0,qda
-Side Effects Project - Sing With Me.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Side Effects Project - Sing With Me.stem_vocals.mp3,voices,voices,True,4.146491538623452e-48,1.0,1.0,qda
-Signe Jakobsen - What Have You Done To Me.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Signe Jakobsen - What Have You Done To Me.stem_vocals.mp3,voices,voices,True,9.195807798718925e-27,1.0,1.0,qda
-Skelpolu - Resurrection.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Skelpolu - Resurrection.stem_vocals.mp3,voices,voices,True,1.3549085255068875e-07,0.9999998645091474,0.9999998645091474,qda
-Speak Softly - Broken Man.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Speak Softly - Broken Man.stem_vocals.mp3,voices,voices,True,0.00144203007232903,0.998557969927671,0.998557969927671,qda
-Speak Softly - Like Horses.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Speak Softly - Like Horses.stem_vocals.mp3,voices,voices,True,2.607991860558448e-14,0.999999999999974,0.999999999999974,qda
-The Doppler Shift - Atrophy.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\The Doppler Shift - Atrophy.stem_vocals.mp3,voices,voices,True,1.230510965414354e-12,0.9999999999987694,0.9999999999987694,qda
-The Easton Ellises (Baumi) - SDRNR.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\The Easton Ellises (Baumi) - SDRNR.stem_vocals.mp3,voices,voices,True,1.3241397278679547e-20,1.0,1.0,qda
-The Easton Ellises - Falcon 69.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\The Easton Ellises - Falcon 69.stem_vocals.mp3,voices,voices,True,5.552489391296419e-12,0.9999999999944476,0.9999999999944476,qda
-The Long Wait - Dark Horses.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\The Long Wait - Dark Horses.stem_vocals.mp3,voices,voices,True,1.78796041570503e-19,1.0,1.0,qda
-The Mountaineering Club - Mallory.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\The Mountaineering Club - Mallory.stem_vocals.mp3,voices,voices,True,5.015680822616318e-20,1.0,1.0,qda
-The Sunshine Garcia Band - For I Am The Moon.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\The Sunshine Garcia Band - For I Am The Moon.stem_vocals.mp3,voices,voices,True,3.94096401511778e-38,1.0,1.0,qda
-Timboz - Pony.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Timboz - Pony.stem_vocals.mp3,voices,voices,True,0.31555963331082776,0.6844403666891723,0.6844403666891723,qda
-Tom McKenzie - Directions.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Tom McKenzie - Directions.stem_vocals.mp3,voices,voices,True,3.836564385717884e-31,1.0,1.0,qda
-Triviul feat. The Fiend - Widow.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Triviul feat. The Fiend - Widow.stem_vocals.mp3,voices,voices,True,3.3804864112218655e-26,1.0,1.0,qda
-We Fell From The Sky - Not You.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\We Fell From The Sky - Not You.stem_vocals.mp3,voices,voices,True,2.9569364383411584e-12,0.999999999997043,0.999999999997043,qda
-Zeno - Signs.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Zeno - Signs.stem_vocals.mp3,voices,voices,True,3.246598141923124e-24,1.0,1.0,qda
-Al James - Schoolboy Facination.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Al James - Schoolboy Facination.stem_unvoice.mp3,un-voices,un-voices,True,0.9999999999941958,5.8043490958327734e-12,0.9999999999941958,qda
-AM Contra - Heart Peripheral.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\AM Contra - Heart Peripheral.stem_unvoice.mp3,un-voices,un-voices,True,0.9999999999999996,5.514840469859546e-16,0.9999999999999996,qda
-Angels In Amplifiers - I'm Alright.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Angels In Amplifiers - I'm Alright.stem_unvoice.mp3,un-voices,un-voices,True,0.9999999996696347,3.3036533723648774e-10,0.9999999996696347,qda
-Arise - Run Run Run.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Arise - Run Run Run.stem_unvoice.mp3,un-voices,un-voices,True,1.0,3.1016480225132546e-18,1.0,qda
-Ben Carrigan - We'll Talk About It All Tonight.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Ben Carrigan - We'll Talk About It All Tonight.stem_unvoice.mp3,un-voices,un-voices,True,1.0,4.9876411916026106e-17,1.0,qda
-BKS - Bulldozer.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\BKS - Bulldozer.stem_unvoice.mp3,un-voices,un-voices,True,0.9999999999999352,6.49406226921984e-14,0.9999999999999352,qda
-BKS - Too Much.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\BKS - Too Much.stem_unvoice.mp3,un-voices,un-voices,True,1.0,7.672641707470026e-18,1.0,qda
-Bobby Nobody - Stitch Up.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Bobby Nobody - Stitch Up.stem_unvoice.mp3,un-voices,un-voices,True,1.0,2.947333382407485e-25,1.0,qda
-Buitraker - Revo X.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Buitraker - Revo X.stem_unvoice.mp3,un-voices,un-voices,True,0.9999999928234642,7.176535847396312e-09,0.9999999928234642,qda
-Carlos Gonzalez - A Place For Us.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Carlos Gonzalez - A Place For Us.stem_unvoice.mp3,un-voices,un-voices,True,1.0,4.9388128406450303e-17,1.0,qda
-Cristina Vane - So Easy.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Cristina Vane - So Easy.stem_unvoice.mp3,un-voices,un-voices,True,1.0,4.643764050760752e-17,1.0,qda
-Detsky Sad - Walkie Talkie.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Detsky Sad - Walkie Talkie.stem_unvoice.mp3,un-voices,voices,False,4.278842169361111e-14,0.9999999999999571,0.9999999999999571,qda
-Enda Reilly - Cur An Long Ag Seol.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Enda Reilly - Cur An Long Ag Seol.stem_unvoice.mp3,un-voices,un-voices,True,0.999999999999982,1.8002773242862834e-14,0.999999999999982,qda
-Forkupines - Semantics.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Forkupines - Semantics.stem_unvoice.mp3,un-voices,un-voices,True,1.0,2.8636071064299705e-30,1.0,qda
-Georgia Wonder - Siren.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Georgia Wonder - Siren.stem_unvoice.mp3,un-voices,un-voices,True,0.8261799609118881,0.17382003908811203,0.8261799609118881,qda
-Girls Under Glass - We Feel Alright.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Girls Under Glass - We Feel Alright.stem_unvoice.mp3,un-voices,un-voices,True,0.9999999984119656,1.5880342728281257e-09,0.9999999984119656,qda
-Hollow Ground - Ill Fate.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Hollow Ground - Ill Fate.stem_unvoice.mp3,un-voices,un-voices,True,1.0,2.3860088573424556e-21,1.0,qda
-James Elder & Mark M Thompson - The English Actor.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\James Elder & Mark M Thompson - The English Actor.stem_unvoice.mp3,un-voices,un-voices,True,1.0,1.1853602532780803e-17,1.0,qda
-Juliet's Rescue - Heartbeats.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Juliet's Rescue - Heartbeats.stem_unvoice.mp3,un-voices,un-voices,True,1.0,1.5102557363866232e-19,1.0,qda
-Little Chicago's Finest - My Own.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Little Chicago's Finest - My Own.stem_unvoice.mp3,un-voices,un-voices,True,1.0,2.7546717323354447e-37,1.0,qda
-Louis Cressy Band - Good Time.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Louis Cressy Band - Good Time.stem_unvoice.mp3,un-voices,un-voices,True,1.0,4.249966533220656e-22,1.0,qda
-Lyndsey Ollard - Catching Up.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Lyndsey Ollard - Catching Up.stem_unvoice.mp3,un-voices,un-voices,True,1.0,6.0006547480855934e-18,1.0,qda
-M.E.R.C. Music - Knockout.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\M.E.R.C. Music - Knockout.stem_unvoice.mp3,un-voices,un-voices,True,0.9999999999999207,7.937925465685158e-14,0.9999999999999207,qda
-Moosmusic - Big Dummy Shake.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Moosmusic - Big Dummy Shake.stem_unvoice.mp3,un-voices,un-voices,True,0.9999999999990978,9.020761511673004e-13,0.9999999999990978,qda
-Motor Tapes - Shore.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Motor Tapes - Shore.stem_unvoice.mp3,un-voices,un-voices,True,1.0,2.0781886592647476e-34,1.0,qda
-Mu - Too Bright.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Mu - Too Bright.stem_unvoice.mp3,un-voices,un-voices,True,1.0,6.623373988792664e-17,1.0,qda
-Nerve 9 - Pray For The Rain.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Nerve 9 - Pray For The Rain.stem_unvoice.mp3,un-voices,un-voices,True,1.0,3.4813954749752093e-29,1.0,qda
-PR - Happy Daze.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\PR - Happy Daze.stem_unvoice.mp3,un-voices,un-voices,True,1.0,2.3224611311605159e-32,1.0,qda
-PR - Oh No.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\PR - Oh No.stem_unvoice.mp3,un-voices,un-voices,True,1.0,1.0382069748967151e-29,1.0,qda
-Punkdisco - Oral Hygiene.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Punkdisco - Oral Hygiene.stem_unvoice.mp3,un-voices,un-voices,True,1.0,2.0347074844602837e-26,1.0,qda
-Raft Monk - Tiring.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Raft Monk - Tiring.stem_unvoice.mp3,un-voices,un-voices,True,0.9999999999996874,3.126495305303015e-13,0.9999999999996874,qda
-Sambasevam Shanmugam - Kaathaadi.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Sambasevam Shanmugam - Kaathaadi.stem_unvoice.mp3,un-voices,un-voices,True,0.999999993182701,6.8172989150568396e-09,0.999999993182701,qda
-Secretariat - Borderline.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Secretariat - Borderline.stem_unvoice.mp3,un-voices,un-voices,True,0.9999235972829691,7.640271703104709e-05,0.9999235972829691,qda
-Secretariat - Over The Top.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Secretariat - Over The Top.stem_unvoice.mp3,un-voices,un-voices,True,0.999999999945492,5.450791633508239e-11,0.999999999945492,qda
-Side Effects Project - Sing With Me.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Side Effects Project - Sing With Me.stem_unvoice.mp3,un-voices,un-voices,True,1.0,7.851457664432517e-23,1.0,qda
-Signe Jakobsen - What Have You Done To Me.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Signe Jakobsen - What Have You Done To Me.stem_unvoice.mp3,un-voices,un-voices,True,1.0,3.496955011336553e-29,1.0,qda
-Skelpolu - Resurrection.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Skelpolu - Resurrection.stem_unvoice.mp3,un-voices,un-voices,True,0.9999980430904861,1.9569095138562948e-06,0.9999980430904861,qda
-Speak Softly - Broken Man.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Speak Softly - Broken Man.stem_unvoice.mp3,un-voices,un-voices,True,1.0,1.66142036328545e-27,1.0,qda
-Speak Softly - Like Horses.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Speak Softly - Like Horses.stem_unvoice.mp3,un-voices,un-voices,True,1.0,9.743105941882204e-26,1.0,qda
-The Doppler Shift - Atrophy.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\The Doppler Shift - Atrophy.stem_unvoice.mp3,un-voices,un-voices,True,1.0,2.342896620771529e-28,1.0,qda
-The Easton Ellises (Baumi) - SDRNR.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\The Easton Ellises (Baumi) - SDRNR.stem_unvoice.mp3,un-voices,voices,False,0.4699269370655701,0.5300730629344299,0.5300730629344299,qda
-The Easton Ellises - Falcon 69.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\The Easton Ellises - Falcon 69.stem_unvoice.mp3,un-voices,un-voices,True,0.999999999997786,2.2139673110918427e-12,0.999999999997786,qda
-The Long Wait - Dark Horses.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\The Long Wait - Dark Horses.stem_unvoice.mp3,un-voices,un-voices,True,0.9999999999999605,3.9447422791862605e-14,0.9999999999999605,qda
-The Mountaineering Club - Mallory.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\The Mountaineering Club - Mallory.stem_unvoice.mp3,un-voices,un-voices,True,0.9999999999999984,1.5909580667464014e-15,0.9999999999999984,qda
-The Sunshine Garcia Band - For I Am The Moon.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\The Sunshine Garcia Band - For I Am The Moon.stem_unvoice.mp3,un-voices,un-voices,True,0.9999944162372096,5.583762790475992e-06,0.9999944162372096,qda
-Timboz - Pony.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Timboz - Pony.stem_unvoice.mp3,un-voices,un-voices,True,0.9999999999999971,2.9526824964961974e-15,0.9999999999999971,qda
-Tom McKenzie - Directions.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Tom McKenzie - Directions.stem_unvoice.mp3,un-voices,un-voices,True,1.0,2.275644550442976e-27,1.0,qda
-Triviul feat. The Fiend - Widow.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Triviul feat. The Fiend - Widow.stem_unvoice.mp3,un-voices,un-voices,True,0.9999965106916334,3.489308366607595e-06,0.9999965106916334,qda
-We Fell From The Sky - Not You.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\We Fell From The Sky - Not You.stem_unvoice.mp3,un-voices,un-voices,True,1.0,2.313596161502683e-36,1.0,qda
-Zeno - Signs.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Zeno - Signs.stem_unvoice.mp3,un-voices,un-voices,True,1.0,6.694440537457837e-19,1.0,qda
+model,display_name,filename,file_path,true_label_id,true_label,predicted_label_id,predicted_label,correct,prob_un_voice,prob_voice,confidence
+qda,Regularized QDA,00001.mp3,D:\Project\MusicSort\testing\voices\00001.mp3,1,voices,1,voices,True,8.575700178895522e-24,1.0,1.0
+qda,Regularized QDA,00002.mp3,D:\Project\MusicSort\testing\voices\00002.mp3,1,voices,1,voices,True,9.904554634495934e-07,0.9999990095445366,0.9999990095445366
+qda,Regularized QDA,00003.mp3,D:\Project\MusicSort\testing\voices\00003.mp3,1,voices,1,voices,True,0.00013309776498673101,0.9998669022350134,0.9998669022350134
+qda,Regularized QDA,00004.mp3,D:\Project\MusicSort\testing\voices\00004.mp3,1,voices,1,voices,True,3.6849321496904003e-16,0.9999999999999996,0.9999999999999996
+qda,Regularized QDA,00005.mp3,D:\Project\MusicSort\testing\voices\00005.mp3,1,voices,1,voices,True,6.103637680737803e-05,0.9999389636231926,0.9999389636231926
+qda,Regularized QDA,00006.mp3,D:\Project\MusicSort\testing\voices\00006.mp3,1,voices,1,voices,True,1.8823639932535886e-11,0.9999999999811764,0.9999999999811764
+qda,Regularized QDA,00007.mp3,D:\Project\MusicSort\testing\voices\00007.mp3,1,voices,1,voices,True,2.7262571682738967e-07,0.9999997273742832,0.9999997273742832
+qda,Regularized QDA,00008.mp3,D:\Project\MusicSort\testing\voices\00008.mp3,1,voices,1,voices,True,0.0001199018639633918,0.9998800981360366,0.9998800981360366
+qda,Regularized QDA,00009.mp3,D:\Project\MusicSort\testing\voices\00009.mp3,1,voices,1,voices,True,8.847179554696531e-09,0.9999999911528203,0.9999999911528203
+qda,Regularized QDA,00010.mp3,D:\Project\MusicSort\testing\voices\00010.mp3,1,voices,1,voices,True,6.230721802629398e-12,0.9999999999937692,0.9999999999937692
+qda,Regularized QDA,00011.mp3,D:\Project\MusicSort\testing\voices\00011.mp3,1,voices,1,voices,True,2.6949732947178316e-06,0.9999973050267053,0.9999973050267053
+qda,Regularized QDA,00012.mp3,D:\Project\MusicSort\testing\voices\00012.mp3,1,voices,1,voices,True,6.396189749055583e-13,0.9999999999993603,0.9999999999993603
+qda,Regularized QDA,00013.mp3,D:\Project\MusicSort\testing\voices\00013.mp3,1,voices,1,voices,True,1.999866895904373e-08,0.9999999800013311,0.9999999800013311
+qda,Regularized QDA,00014.mp3,D:\Project\MusicSort\testing\voices\00014.mp3,1,voices,0,un-voices,False,0.7533419195598501,0.24665808044014984,0.7533419195598501
+qda,Regularized QDA,00015.mp3,D:\Project\MusicSort\testing\voices\00015.mp3,1,voices,1,voices,True,2.6643540499446555e-22,1.0,1.0
+qda,Regularized QDA,00016.mp3,D:\Project\MusicSort\testing\voices\00016.mp3,1,voices,1,voices,True,1.9094570234412073e-06,0.9999980905429765,0.9999980905429765
+qda,Regularized QDA,00017.mp3,D:\Project\MusicSort\testing\voices\00017.mp3,1,voices,1,voices,True,1.9094570234412073e-06,0.9999980905429765,0.9999980905429765
+qda,Regularized QDA,00018.mp3,D:\Project\MusicSort\testing\voices\00018.mp3,1,voices,1,voices,True,5.1829086291578897e-23,1.0,1.0
+qda,Regularized QDA,00019.mp3,D:\Project\MusicSort\testing\voices\00019.mp3,1,voices,1,voices,True,5.791749320622466e-17,1.0,1.0
+qda,Regularized QDA,00020.mp3,D:\Project\MusicSort\testing\voices\00020.mp3,1,voices,1,voices,True,1.017860098391017e-18,1.0,1.0
+qda,Regularized QDA,00021.mp3,D:\Project\MusicSort\testing\voices\00021.mp3,1,voices,1,voices,True,2.6635904623980188e-08,0.9999999733640954,0.9999999733640954
+qda,Regularized QDA,00022.mp3,D:\Project\MusicSort\testing\voices\00022.mp3,1,voices,1,voices,True,1.9477216522918075e-15,0.999999999999998,0.999999999999998
+qda,Regularized QDA,00023.mp3,D:\Project\MusicSort\testing\voices\00023.mp3,1,voices,1,voices,True,9.366570404758834e-10,0.999999999063343,0.999999999063343
+qda,Regularized QDA,00024.mp3,D:\Project\MusicSort\testing\voices\00024.mp3,1,voices,1,voices,True,4.916719876444909e-05,0.9999508328012355,0.9999508328012355
+qda,Regularized QDA,00025.mp3,D:\Project\MusicSort\testing\voices\00025.mp3,1,voices,1,voices,True,9.367320778054132e-10,0.999999999063268,0.999999999063268
+qda,Regularized QDA,00026.mp3,D:\Project\MusicSort\testing\voices\00026.mp3,1,voices,1,voices,True,1.9337206591508336e-09,0.9999999980662793,0.9999999980662793
+qda,Regularized QDA,00027.mp3,D:\Project\MusicSort\testing\voices\00027.mp3,1,voices,1,voices,True,1.0069695691883834e-05,0.999989930304308,0.999989930304308
+qda,Regularized QDA,00028.mp3,D:\Project\MusicSort\testing\voices\00028.mp3,1,voices,0,un-voices,False,0.99986124365112,0.00013875634887994614,0.99986124365112
+qda,Regularized QDA,00029.mp3,D:\Project\MusicSort\testing\voices\00029.mp3,1,voices,1,voices,True,6.088576337232235e-10,0.9999999993911424,0.9999999993911424
+qda,Regularized QDA,00030.mp3,D:\Project\MusicSort\testing\voices\00030.mp3,1,voices,1,voices,True,6.667078068897095e-09,0.9999999933329218,0.9999999933329218
+qda,Regularized QDA,00031.mp3,D:\Project\MusicSort\testing\voices\00031.mp3,1,voices,1,voices,True,3.325736588156678e-14,0.9999999999999667,0.9999999999999667
+qda,Regularized QDA,00032.mp3,D:\Project\MusicSort\testing\voices\00032.mp3,1,voices,1,voices,True,1.061035207939186e-17,1.0,1.0
+qda,Regularized QDA,00033.mp3,D:\Project\MusicSort\testing\voices\00033.mp3,1,voices,1,voices,True,1.5421933643792738e-13,0.9999999999998457,0.9999999999998457
+qda,Regularized QDA,00034.mp3,D:\Project\MusicSort\testing\voices\00034.mp3,1,voices,1,voices,True,2.6692343811684133e-09,0.9999999973307656,0.9999999973307656
+qda,Regularized QDA,00035.mp3,D:\Project\MusicSort\testing\voices\00035.mp3,1,voices,1,voices,True,1.4253235670047481e-11,0.9999999999857467,0.9999999999857467
+qda,Regularized QDA,00036.mp3,D:\Project\MusicSort\testing\voices\00036.mp3,1,voices,1,voices,True,2.3525000257205924e-06,0.9999976474999743,0.9999976474999743
+qda,Regularized QDA,00037.mp3,D:\Project\MusicSort\testing\voices\00037.mp3,1,voices,1,voices,True,1.0457663305822199e-08,0.9999999895423366,0.9999999895423366
+qda,Regularized QDA,00038.mp3,D:\Project\MusicSort\testing\voices\00038.mp3,1,voices,1,voices,True,1.7474242549143452e-09,0.9999999982525758,0.9999999982525758
+qda,Regularized QDA,00039.mp3,D:\Project\MusicSort\testing\voices\00039.mp3,1,voices,1,voices,True,3.3447377914814184e-18,1.0,1.0
+qda,Regularized QDA,00040.mp3,D:\Project\MusicSort\testing\voices\00040.mp3,1,voices,1,voices,True,4.578465179544103e-12,0.9999999999954214,0.9999999999954214
+qda,Regularized QDA,00041.mp3,D:\Project\MusicSort\testing\voices\00041.mp3,1,voices,1,voices,True,8.666222353664004e-12,0.9999999999913338,0.9999999999913338
+qda,Regularized QDA,00042.mp3,D:\Project\MusicSort\testing\voices\00042.mp3,1,voices,1,voices,True,8.666222353664004e-12,0.9999999999913338,0.9999999999913338
+qda,Regularized QDA,00043.mp3,D:\Project\MusicSort\testing\voices\00043.mp3,1,voices,1,voices,True,1.9497883977397602e-07,0.9999998050211603,0.9999998050211603
+qda,Regularized QDA,00044.mp3,D:\Project\MusicSort\testing\voices\00044.mp3,1,voices,1,voices,True,9.60967186476152e-18,1.0,1.0
+qda,Regularized QDA,00045.mp3,D:\Project\MusicSort\testing\voices\00045.mp3,1,voices,1,voices,True,9.60967186476152e-18,1.0,1.0
+qda,Regularized QDA,00046.mp3,D:\Project\MusicSort\testing\voices\00046.mp3,1,voices,1,voices,True,1.5052847489574545e-21,1.0,1.0
+qda,Regularized QDA,00047.mp3,D:\Project\MusicSort\testing\voices\00047.mp3,1,voices,1,voices,True,1.5052847489574545e-21,1.0,1.0
+qda,Regularized QDA,00048.mp3,D:\Project\MusicSort\testing\voices\00048.mp3,1,voices,1,voices,True,5.404761212944576e-12,0.9999999999945952,0.9999999999945952
+qda,Regularized QDA,00049.mp3,D:\Project\MusicSort\testing\voices\00049.mp3,1,voices,1,voices,True,5.404761212944576e-12,0.9999999999945952,0.9999999999945952
+qda,Regularized QDA,00050.mp3,D:\Project\MusicSort\testing\voices\00050.mp3,1,voices,1,voices,True,1.142306141308236e-07,0.9999998857693859,0.9999998857693859
+qda,Regularized QDA,00051.mp3,D:\Project\MusicSort\testing\voices\00051.mp3,1,voices,1,voices,True,1.142306141308236e-07,0.9999998857693859,0.9999998857693859
+qda,Regularized QDA,00052.mp3,D:\Project\MusicSort\testing\voices\00052.mp3,1,voices,1,voices,True,5.767508830391686e-13,0.9999999999994234,0.9999999999994234
+qda,Regularized QDA,00053.mp3,D:\Project\MusicSort\testing\voices\00053.mp3,1,voices,1,voices,True,6.582361432804273e-19,1.0,1.0
+qda,Regularized QDA,00054.mp3,D:\Project\MusicSort\testing\voices\00054.mp3,1,voices,1,voices,True,1.030846692841935e-37,1.0,1.0
+qda,Regularized QDA,00055.mp3,D:\Project\MusicSort\testing\voices\00055.mp3,1,voices,1,voices,True,1.030846692841935e-37,1.0,1.0
+qda,Regularized QDA,00056.mp3,D:\Project\MusicSort\testing\voices\00056.mp3,1,voices,1,voices,True,3.2774823393313067e-17,1.0,1.0
+qda,Regularized QDA,00057.mp3,D:\Project\MusicSort\testing\voices\00057.mp3,1,voices,1,voices,True,1.2344844458246594e-11,0.9999999999876552,0.9999999999876552
+qda,Regularized QDA,00058.mp3,D:\Project\MusicSort\testing\voices\00058.mp3,1,voices,1,voices,True,2.872049790719098e-17,1.0,1.0
+qda,Regularized QDA,00059.mp3,D:\Project\MusicSort\testing\voices\00059.mp3,1,voices,1,voices,True,3.3262001084731965e-10,0.9999999996673801,0.9999999996673801
+qda,Regularized QDA,00060.mp3,D:\Project\MusicSort\testing\voices\00060.mp3,1,voices,1,voices,True,8.154573170790988e-16,0.9999999999999991,0.9999999999999991
+qda,Regularized QDA,00061.mp3,D:\Project\MusicSort\testing\voices\00061.mp3,1,voices,1,voices,True,5.195115242642173e-18,1.0,1.0
+qda,Regularized QDA,00062.mp3,D:\Project\MusicSort\testing\voices\00062.mp3,1,voices,1,voices,True,1.3185370449199929e-24,1.0,1.0
+qda,Regularized QDA,00063.mp3,D:\Project\MusicSort\testing\voices\00063.mp3,1,voices,0,un-voices,False,0.9999950227332954,4.977266704590837e-06,0.9999950227332954
+qda,Regularized QDA,00064.mp3,D:\Project\MusicSort\testing\voices\00064.mp3,1,voices,1,voices,True,8.948827047657106e-19,1.0,1.0
+qda,Regularized QDA,00065.mp3,D:\Project\MusicSort\testing\voices\00065.mp3,1,voices,1,voices,True,1.6180415883649708e-07,0.9999998381958413,0.9999998381958413
+qda,Regularized QDA,00066.mp3,D:\Project\MusicSort\testing\voices\00066.mp3,1,voices,1,voices,True,2.0882137776662285e-15,0.999999999999998,0.999999999999998
+qda,Regularized QDA,00067.mp3,D:\Project\MusicSort\testing\voices\00067.mp3,1,voices,1,voices,True,4.940717294362506e-09,0.9999999950592826,0.9999999950592826
+qda,Regularized QDA,00068.mp3,D:\Project\MusicSort\testing\voices\00068.mp3,1,voices,1,voices,True,6.984152786773561e-11,0.9999999999301585,0.9999999999301585
+qda,Regularized QDA,00069.mp3,D:\Project\MusicSort\testing\voices\00069.mp3,1,voices,1,voices,True,0.00020844399131763767,0.9997915560086824,0.9997915560086824
+qda,Regularized QDA,00070.mp3,D:\Project\MusicSort\testing\voices\00070.mp3,1,voices,1,voices,True,0.003259354518833144,0.9967406454811669,0.9967406454811669
+qda,Regularized QDA,00071.mp3,D:\Project\MusicSort\testing\voices\00071.mp3,1,voices,1,voices,True,4.677007515390116e-10,0.9999999995322992,0.9999999995322992
+qda,Regularized QDA,00072.mp3,D:\Project\MusicSort\testing\voices\00072.mp3,1,voices,1,voices,True,0.001547994426223275,0.9984520055737767,0.9984520055737767
+qda,Regularized QDA,00073.mp3,D:\Project\MusicSort\testing\voices\00073.mp3,1,voices,1,voices,True,7.824042640690322e-15,0.9999999999999922,0.9999999999999922
+qda,Regularized QDA,00074.mp3,D:\Project\MusicSort\testing\voices\00074.mp3,1,voices,1,voices,True,5.8392873559022175e-18,1.0,1.0
+qda,Regularized QDA,00075.mp3,D:\Project\MusicSort\testing\voices\00075.mp3,1,voices,1,voices,True,8.090071006834978e-06,0.9999919099289932,0.9999919099289932
+qda,Regularized QDA,00076.mp3,D:\Project\MusicSort\testing\voices\00076.mp3,1,voices,1,voices,True,1.2936233093413807e-21,1.0,1.0
+qda,Regularized QDA,00077.mp3,D:\Project\MusicSort\testing\voices\00077.mp3,1,voices,1,voices,True,0.00020685060158130461,0.9997931493984186,0.9997931493984186
+qda,Regularized QDA,00078.mp3,D:\Project\MusicSort\testing\voices\00078.mp3,1,voices,1,voices,True,8.220060364494612e-10,0.999999999177994,0.999999999177994
+qda,Regularized QDA,00079.mp3,D:\Project\MusicSort\testing\voices\00079.mp3,1,voices,1,voices,True,1.1456006732090347e-15,0.9999999999999989,0.9999999999999989
+qda,Regularized QDA,00080.mp3,D:\Project\MusicSort\testing\voices\00080.mp3,1,voices,1,voices,True,2.065491522054435e-08,0.9999999793450849,0.9999999793450849
+qda,Regularized QDA,00081.mp3,D:\Project\MusicSort\testing\voices\00081.mp3,1,voices,1,voices,True,0.0002811883272824732,0.9997188116727176,0.9997188116727176
+qda,Regularized QDA,00082.mp3,D:\Project\MusicSort\testing\voices\00082.mp3,1,voices,1,voices,True,2.704390541351793e-08,0.9999999729560946,0.9999999729560946
+qda,Regularized QDA,00083.mp3,D:\Project\MusicSort\testing\voices\00083.mp3,1,voices,1,voices,True,3.742620185628332e-07,0.9999996257379815,0.9999996257379815
+qda,Regularized QDA,00084.mp3,D:\Project\MusicSort\testing\voices\00084.mp3,1,voices,1,voices,True,4.5414167787431725e-26,1.0,1.0
+qda,Regularized QDA,00085.mp3,D:\Project\MusicSort\testing\voices\00085.mp3,1,voices,1,voices,True,3.663225943257743e-14,0.9999999999999634,0.9999999999999634
+qda,Regularized QDA,00086.mp3,D:\Project\MusicSort\testing\voices\00086.mp3,1,voices,1,voices,True,2.942915458343608e-06,0.9999970570845417,0.9999970570845417
+qda,Regularized QDA,00087.mp3,D:\Project\MusicSort\testing\voices\00087.mp3,1,voices,1,voices,True,5.503652903562689e-11,0.9999999999449636,0.9999999999449636
+qda,Regularized QDA,00088.mp3,D:\Project\MusicSort\testing\voices\00088.mp3,1,voices,0,un-voices,False,0.9998529704483556,0.00014702955164439715,0.9998529704483556
+qda,Regularized QDA,00089.mp3,D:\Project\MusicSort\testing\voices\00089.mp3,1,voices,1,voices,True,0.00024273082927273276,0.9997572691707274,0.9997572691707274
+qda,Regularized QDA,00090.mp3,D:\Project\MusicSort\testing\voices\00090.mp3,1,voices,1,voices,True,0.0011593898693392866,0.9988406101306607,0.9988406101306607
+qda,Regularized QDA,00091.mp3,D:\Project\MusicSort\testing\voices\00091.mp3,1,voices,1,voices,True,5.138985939191648e-08,0.9999999486101405,0.9999999486101405
+qda,Regularized QDA,00092.mp3,D:\Project\MusicSort\testing\voices\00092.mp3,1,voices,1,voices,True,4.3858151166099854e-13,0.9999999999995615,0.9999999999995615
+qda,Regularized QDA,00093.mp3,D:\Project\MusicSort\testing\voices\00093.mp3,1,voices,1,voices,True,6.701806939157282e-05,0.9999329819306085,0.9999329819306085
+qda,Regularized QDA,00094.mp3,D:\Project\MusicSort\testing\voices\00094.mp3,1,voices,1,voices,True,3.049269976618444e-08,0.9999999695073003,0.9999999695073003
+qda,Regularized QDA,00095.mp3,D:\Project\MusicSort\testing\voices\00095.mp3,1,voices,1,voices,True,1.5261427556342577e-10,0.9999999998473856,0.9999999998473856
+qda,Regularized QDA,00096.mp3,D:\Project\MusicSort\testing\voices\00096.mp3,1,voices,1,voices,True,2.8396860818984486e-07,0.9999997160313918,0.9999997160313918
+qda,Regularized QDA,00097.mp3,D:\Project\MusicSort\testing\voices\00097.mp3,1,voices,1,voices,True,8.548879911858834e-10,0.9999999991451121,0.9999999991451121
+qda,Regularized QDA,00098.mp3,D:\Project\MusicSort\testing\voices\00098.mp3,1,voices,0,un-voices,False,0.8855827803523248,0.11441721964767516,0.8855827803523248
+qda,Regularized QDA,00099.mp3,D:\Project\MusicSort\testing\voices\00099.mp3,1,voices,1,voices,True,9.057398975122188e-09,0.999999990942601,0.999999990942601
+qda,Regularized QDA,00100.mp3,D:\Project\MusicSort\testing\voices\00100.mp3,1,voices,1,voices,True,5.9141242758838564e-08,0.9999999408587572,0.9999999408587572
+qda,Regularized QDA,00101.mp3,D:\Project\MusicSort\testing\voices\00101.mp3,1,voices,1,voices,True,0.025078104064771043,0.9749218959352289,0.9749218959352289
+qda,Regularized QDA,00102.mp3,D:\Project\MusicSort\testing\voices\00102.mp3,1,voices,1,voices,True,2.1213675497541145e-13,0.999999999999788,0.999999999999788
+qda,Regularized QDA,00103.mp3,D:\Project\MusicSort\testing\voices\00103.mp3,1,voices,1,voices,True,6.0034068129028255e-09,0.9999999939965931,0.9999999939965931
+qda,Regularized QDA,00104.mp3,D:\Project\MusicSort\testing\voices\00104.mp3,1,voices,1,voices,True,1.9875811238692096e-11,0.9999999999801241,0.9999999999801241
+qda,Regularized QDA,00105.mp3,D:\Project\MusicSort\testing\voices\00105.mp3,1,voices,1,voices,True,1.2338750665073407e-05,0.999987661249335,0.999987661249335
+qda,Regularized QDA,00106.mp3,D:\Project\MusicSort\testing\voices\00106.mp3,1,voices,1,voices,True,3.037761377361047e-25,1.0,1.0
+qda,Regularized QDA,00107.mp3,D:\Project\MusicSort\testing\voices\00107.mp3,1,voices,1,voices,True,1.6210939667636445e-05,0.9999837890603324,0.9999837890603324
+qda,Regularized QDA,00108.mp3,D:\Project\MusicSort\testing\voices\00108.mp3,1,voices,1,voices,True,9.183342030350772e-09,0.9999999908166579,0.9999999908166579
+qda,Regularized QDA,00109.mp3,D:\Project\MusicSort\testing\voices\00109.mp3,1,voices,1,voices,True,0.0006247744947347032,0.9993752255052653,0.9993752255052653
+qda,Regularized QDA,00110.mp3,D:\Project\MusicSort\testing\voices\00110.mp3,1,voices,1,voices,True,0.0005691145624296307,0.9994308854375703,0.9994308854375703
+qda,Regularized QDA,00111.mp3,D:\Project\MusicSort\testing\voices\00111.mp3,1,voices,1,voices,True,1.2138949710555548e-19,1.0,1.0
+qda,Regularized QDA,00112.mp3,D:\Project\MusicSort\testing\voices\00112.mp3,1,voices,0,un-voices,False,1.0,2.9218286561750616e-20,1.0
+qda,Regularized QDA,00113.mp3,D:\Project\MusicSort\testing\voices\00113.mp3,1,voices,0,un-voices,False,0.9999999883754808,1.1624519233554633e-08,0.9999999883754808
+qda,Regularized QDA,00114.mp3,D:\Project\MusicSort\testing\voices\00114.mp3,1,voices,0,un-voices,False,0.9995272537297275,0.0004727462702723792,0.9995272537297275
+qda,Regularized QDA,00115.mp3,D:\Project\MusicSort\testing\voices\00115.mp3,1,voices,0,un-voices,False,0.9921210273561953,0.007878972643804643,0.9921210273561953
+qda,Regularized QDA,00116.mp3,D:\Project\MusicSort\testing\voices\00116.mp3,1,voices,1,voices,True,0.13239006535265074,0.8676099346473493,0.8676099346473493
+qda,Regularized QDA,00117.mp3,D:\Project\MusicSort\testing\voices\00117.mp3,1,voices,1,voices,True,6.869820708232113e-10,0.999999999313018,0.999999999313018
+qda,Regularized QDA,00118.mp3,D:\Project\MusicSort\testing\voices\00118.mp3,1,voices,1,voices,True,1.0412001000216458e-09,0.9999999989588,0.9999999989588
+qda,Regularized QDA,00119.mp3,D:\Project\MusicSort\testing\voices\00119.mp3,1,voices,1,voices,True,1.7861302700012922e-15,0.9999999999999982,0.9999999999999982
+qda,Regularized QDA,00120.mp3,D:\Project\MusicSort\testing\voices\00120.mp3,1,voices,1,voices,True,2.623187829679415e-14,0.9999999999999738,0.9999999999999738
+qda,Regularized QDA,00121.mp3,D:\Project\MusicSort\testing\voices\00121.mp3,1,voices,0,un-voices,False,0.9985659729073761,0.0014340270926239034,0.9985659729073761
+qda,Regularized QDA,00122.mp3,D:\Project\MusicSort\testing\voices\00122.mp3,1,voices,1,voices,True,0.2712969430025787,0.7287030569974213,0.7287030569974213
+qda,Regularized QDA,00123.mp3,D:\Project\MusicSort\testing\voices\00123.mp3,1,voices,1,voices,True,0.0002461812059404612,0.9997538187940597,0.9997538187940597
+qda,Regularized QDA,00124.mp3,D:\Project\MusicSort\testing\voices\00124.mp3,1,voices,1,voices,True,0.2632515153082055,0.7367484846917945,0.7367484846917945
+qda,Regularized QDA,00125.mp3,D:\Project\MusicSort\testing\voices\00125.mp3,1,voices,0,un-voices,False,0.9964889104720914,0.003511089527908595,0.9964889104720914
+qda,Regularized QDA,00126.mp3,D:\Project\MusicSort\testing\voices\00126.mp3,1,voices,1,voices,True,0.09311726293881148,0.9068827370611886,0.9068827370611886
+qda,Regularized QDA,00127.mp3,D:\Project\MusicSort\testing\voices\00127.mp3,1,voices,1,voices,True,5.385487745044305e-08,0.9999999461451226,0.9999999461451226
+qda,Regularized QDA,00128.mp3,D:\Project\MusicSort\testing\voices\00128.mp3,1,voices,1,voices,True,5.807790926556227e-09,0.9999999941922091,0.9999999941922091
+qda,Regularized QDA,00129.mp3,D:\Project\MusicSort\testing\voices\00129.mp3,1,voices,1,voices,True,1.9550444906178783e-17,1.0,1.0
+qda,Regularized QDA,00130.mp3,D:\Project\MusicSort\testing\voices\00130.mp3,1,voices,0,un-voices,False,0.9999999592853516,4.0714648422092305e-08,0.9999999592853516
+qda,Regularized QDA,00131.mp3,D:\Project\MusicSort\testing\voices\00131.mp3,1,voices,1,voices,True,4.048482541407405e-15,0.999999999999996,0.999999999999996
+qda,Regularized QDA,00132.mp3,D:\Project\MusicSort\testing\voices\00132.mp3,1,voices,1,voices,True,4.6945510428284064e-14,0.9999999999999531,0.9999999999999531
+qda,Regularized QDA,00133.mp3,D:\Project\MusicSort\testing\voices\00133.mp3,1,voices,1,voices,True,0.00019454751068911566,0.999805452489311,0.999805452489311
+qda,Regularized QDA,00134.mp3,D:\Project\MusicSort\testing\voices\00134.mp3,1,voices,1,voices,True,4.172765255011585e-12,0.9999999999958273,0.9999999999958273
+qda,Regularized QDA,00001.mp3,D:\Project\MusicSort\testing\un-voices\00001.mp3,0,un-voices,1,voices,False,8.73550514631344e-09,0.9999999912644948,0.9999999912644948
+qda,Regularized QDA,00002.mp3,D:\Project\MusicSort\testing\un-voices\00002.mp3,0,un-voices,0,un-voices,True,0.9999999999999436,5.6373629807846535e-14,0.9999999999999436
+qda,Regularized QDA,00003.mp3,D:\Project\MusicSort\testing\un-voices\00003.mp3,0,un-voices,0,un-voices,True,0.9999992282114437,7.717885563705813e-07,0.9999992282114437
+qda,Regularized QDA,00004.mp3,D:\Project\MusicSort\testing\un-voices\00004.mp3,0,un-voices,0,un-voices,True,0.9968491029943359,0.0031508970056641464,0.9968491029943359
+qda,Regularized QDA,00005.mp3,D:\Project\MusicSort\testing\un-voices\00005.mp3,0,un-voices,0,un-voices,True,0.999998734463659,1.265536340971097e-06,0.999998734463659
+qda,Regularized QDA,00006.mp3,D:\Project\MusicSort\testing\un-voices\00006.mp3,0,un-voices,0,un-voices,True,0.9977046710524918,0.0022953289475080674,0.9977046710524918
+qda,Regularized QDA,00007.mp3,D:\Project\MusicSort\testing\un-voices\00007.mp3,0,un-voices,0,un-voices,True,0.9999999999980052,1.9949102419403586e-12,0.9999999999980052
+qda,Regularized QDA,00008.mp3,D:\Project\MusicSort\testing\un-voices\00008.mp3,0,un-voices,0,un-voices,True,0.9999999623344745,3.766552539860901e-08,0.9999999623344745
+qda,Regularized QDA,00009.mp3,D:\Project\MusicSort\testing\un-voices\00009.mp3,0,un-voices,0,un-voices,True,0.9625102000545682,0.037489799945431855,0.9625102000545682
+qda,Regularized QDA,00010.mp3,D:\Project\MusicSort\testing\un-voices\00010.mp3,0,un-voices,0,un-voices,True,0.9904538106540234,0.00954618934597667,0.9904538106540234
+qda,Regularized QDA,00011.mp3,D:\Project\MusicSort\testing\un-voices\00011.mp3,0,un-voices,0,un-voices,True,0.9999967673227302,3.2326772698090338e-06,0.9999967673227302
+qda,Regularized QDA,00012.mp3,D:\Project\MusicSort\testing\un-voices\00012.mp3,0,un-voices,0,un-voices,True,0.9998067289682498,0.00019327103175011953,0.9998067289682498
+qda,Regularized QDA,00013.mp3,D:\Project\MusicSort\testing\un-voices\00013.mp3,0,un-voices,0,un-voices,True,0.9999999962661381,3.73386197220456e-09,0.9999999962661381
+qda,Regularized QDA,00014.mp3,D:\Project\MusicSort\testing\un-voices\00014.mp3,0,un-voices,0,un-voices,True,0.9589292191472748,0.04107078085272521,0.9589292191472748
+qda,Regularized QDA,00015.mp3,D:\Project\MusicSort\testing\un-voices\00015.mp3,0,un-voices,0,un-voices,True,0.9589292191472748,0.04107078085272521,0.9589292191472748
+qda,Regularized QDA,00016.mp3,D:\Project\MusicSort\testing\un-voices\00016.mp3,0,un-voices,1,voices,False,0.3447570452860728,0.6552429547139272,0.6552429547139272
+qda,Regularized QDA,00017.mp3,D:\Project\MusicSort\testing\un-voices\00017.mp3,0,un-voices,1,voices,False,0.3447570452860728,0.6552429547139272,0.6552429547139272
+qda,Regularized QDA,00018.mp3,D:\Project\MusicSort\testing\un-voices\00018.mp3,0,un-voices,1,voices,False,0.00020261086853245,0.9997973891314675,0.9997973891314675
+qda,Regularized QDA,00019.mp3,D:\Project\MusicSort\testing\un-voices\00019.mp3,0,un-voices,0,un-voices,True,0.999839933536453,0.00016006646354709643,0.999839933536453
+qda,Regularized QDA,00020.mp3,D:\Project\MusicSort\testing\un-voices\00020.mp3,0,un-voices,0,un-voices,True,0.9998941495584586,0.00010585044154152778,0.9998941495584586
+qda,Regularized QDA,00021.mp3,D:\Project\MusicSort\testing\un-voices\00021.mp3,0,un-voices,0,un-voices,True,0.9999972484326102,2.7515673897583e-06,0.9999972484326102
+qda,Regularized QDA,00022.mp3,D:\Project\MusicSort\testing\un-voices\00022.mp3,0,un-voices,0,un-voices,True,0.9999984777462636,1.5222537364678533e-06,0.9999984777462636
+qda,Regularized QDA,00023.mp3,D:\Project\MusicSort\testing\un-voices\00023.mp3,0,un-voices,0,un-voices,True,0.999735584480506,0.000264415519493856,0.999735584480506
+qda,Regularized QDA,00024.mp3,D:\Project\MusicSort\testing\un-voices\00024.mp3,0,un-voices,0,un-voices,True,0.9999999996189837,3.810162783089131e-10,0.9999999996189837
+qda,Regularized QDA,00025.mp3,D:\Project\MusicSort\testing\un-voices\00025.mp3,0,un-voices,0,un-voices,True,0.9999999996189837,3.810162783089131e-10,0.9999999996189837
+qda,Regularized QDA,00026.mp3,D:\Project\MusicSort\testing\un-voices\00026.mp3,0,un-voices,0,un-voices,True,0.999999990210277,9.78972287243632e-09,0.999999990210277
+qda,Regularized QDA,00027.mp3,D:\Project\MusicSort\testing\un-voices\00027.mp3,0,un-voices,0,un-voices,True,0.9995853917180856,0.00041460828191443707,0.9995853917180856
+qda,Regularized QDA,00028.mp3,D:\Project\MusicSort\testing\un-voices\00028.mp3,0,un-voices,0,un-voices,True,0.9995853917180856,0.00041460828191443707,0.9995853917180856
+qda,Regularized QDA,00029.mp3,D:\Project\MusicSort\testing\un-voices\00029.mp3,0,un-voices,0,un-voices,True,0.999869106818939,0.00013089318106090925,0.999869106818939
+qda,Regularized QDA,00030.mp3,D:\Project\MusicSort\testing\un-voices\00030.mp3,0,un-voices,0,un-voices,True,0.9993401700415893,0.0006598299584107446,0.9993401700415893
+qda,Regularized QDA,00031.mp3,D:\Project\MusicSort\testing\un-voices\00031.mp3,0,un-voices,0,un-voices,True,0.9999999999999925,7.531602358663853e-15,0.9999999999999925
+qda,Regularized QDA,00032.mp3,D:\Project\MusicSort\testing\un-voices\00032.mp3,0,un-voices,0,un-voices,True,0.9991196962014663,0.0008803037985336803,0.9991196962014663
+qda,Regularized QDA,00033.mp3,D:\Project\MusicSort\testing\un-voices\00033.mp3,0,un-voices,1,voices,False,0.09350066872373064,0.9064993312762694,0.9064993312762694
+qda,Regularized QDA,00034.mp3,D:\Project\MusicSort\testing\un-voices\00034.mp3,0,un-voices,0,un-voices,True,0.9890057595313592,0.010994240468640802,0.9890057595313592
+qda,Regularized QDA,00035.mp3,D:\Project\MusicSort\testing\un-voices\00035.mp3,0,un-voices,0,un-voices,True,0.9999985187950995,1.4812049004972353e-06,0.9999985187950995
+qda,Regularized QDA,00036.mp3,D:\Project\MusicSort\testing\un-voices\00036.mp3,0,un-voices,0,un-voices,True,0.999942459845371,5.754015462903901e-05,0.999942459845371
+qda,Regularized QDA,00037.mp3,D:\Project\MusicSort\testing\un-voices\00037.mp3,0,un-voices,0,un-voices,True,0.9999268283098618,7.317169013832552e-05,0.9999268283098618
+qda,Regularized QDA,00038.mp3,D:\Project\MusicSort\testing\un-voices\00038.mp3,0,un-voices,0,un-voices,True,0.9999994904350203,5.095649796293012e-07,0.9999994904350203
+qda,Regularized QDA,00039.mp3,D:\Project\MusicSort\testing\un-voices\00039.mp3,0,un-voices,0,un-voices,True,0.9999943487366992,5.651263300804979e-06,0.9999943487366992
+qda,Regularized QDA,00040.mp3,D:\Project\MusicSort\testing\un-voices\00040.mp3,0,un-voices,0,un-voices,True,0.9997371729607227,0.00026282703927736715,0.9997371729607227
+qda,Regularized QDA,00041.mp3,D:\Project\MusicSort\testing\un-voices\00041.mp3,0,un-voices,0,un-voices,True,0.9999073907824662,9.260921753388104e-05,0.9999073907824662
+qda,Regularized QDA,00042.mp3,D:\Project\MusicSort\testing\un-voices\00042.mp3,0,un-voices,0,un-voices,True,0.9999999999693197,3.068038897765885e-11,0.9999999999693197
+qda,Regularized QDA,00043.mp3,D:\Project\MusicSort\testing\un-voices\00043.mp3,0,un-voices,0,un-voices,True,0.9999649253068628,3.507469313713783e-05,0.9999649253068628
+qda,Regularized QDA,00044.mp3,D:\Project\MusicSort\testing\un-voices\00044.mp3,0,un-voices,0,un-voices,True,0.9999999998911397,1.0886025550462386e-10,0.9999999998911397
+qda,Regularized QDA,00045.mp3,D:\Project\MusicSort\testing\un-voices\00045.mp3,0,un-voices,0,un-voices,True,0.5908013383943808,0.4091986616056192,0.5908013383943808
+qda,Regularized QDA,00046.mp3,D:\Project\MusicSort\testing\un-voices\00046.mp3,0,un-voices,0,un-voices,True,0.9999999999999523,4.763861364656454e-14,0.9999999999999523
+qda,Regularized QDA,00047.mp3,D:\Project\MusicSort\testing\un-voices\00047.mp3,0,un-voices,0,un-voices,True,0.9999999823684632,1.7631536746234713e-08,0.9999999823684632
+qda,Regularized QDA,00048.mp3,D:\Project\MusicSort\testing\un-voices\00048.mp3,0,un-voices,0,un-voices,True,0.9999999999999953,4.666890521456476e-15,0.9999999999999953
+qda,Regularized QDA,00049.mp3,D:\Project\MusicSort\testing\un-voices\00049.mp3,0,un-voices,0,un-voices,True,0.9999999997573692,2.426306977211075e-10,0.9999999997573692
+qda,Regularized QDA,00050.mp3,D:\Project\MusicSort\testing\un-voices\00050.mp3,0,un-voices,0,un-voices,True,0.9999999999999987,1.2837952198291311e-15,0.9999999999999987
+qda,Regularized QDA,00051.mp3,D:\Project\MusicSort\testing\un-voices\00051.mp3,0,un-voices,0,un-voices,True,0.9951001773837372,0.004899822616262735,0.9951001773837372
+qda,Regularized QDA,00052.mp3,D:\Project\MusicSort\testing\un-voices\00052.mp3,0,un-voices,0,un-voices,True,0.9999999999999214,7.861533641488663e-14,0.9999999999999214
+qda,Regularized QDA,00053.mp3,D:\Project\MusicSort\testing\un-voices\00053.mp3,0,un-voices,0,un-voices,True,1.0,2.274084264475805e-18,1.0
+qda,Regularized QDA,00054.mp3,D:\Project\MusicSort\testing\un-voices\00054.mp3,0,un-voices,0,un-voices,True,0.9999293089772919,7.069102270822247e-05,0.9999293089772919
+qda,Regularized QDA,00055.mp3,D:\Project\MusicSort\testing\un-voices\00055.mp3,0,un-voices,0,un-voices,True,0.9999999999851763,1.4823620993629404e-11,0.9999999999851763
+qda,Regularized QDA,00056.mp3,D:\Project\MusicSort\testing\un-voices\00056.mp3,0,un-voices,0,un-voices,True,0.9999999999368074,6.319267245058938e-11,0.9999999999368074
+qda,Regularized QDA,00057.mp3,D:\Project\MusicSort\testing\un-voices\00057.mp3,0,un-voices,0,un-voices,True,0.9978355184611709,0.0021644815388290627,0.9978355184611709
+qda,Regularized QDA,00058.mp3,D:\Project\MusicSort\testing\un-voices\00058.mp3,0,un-voices,0,un-voices,True,0.9999999999892921,1.0707971478756796e-11,0.9999999999892921
+qda,Regularized QDA,00059.mp3,D:\Project\MusicSort\testing\un-voices\00059.mp3,0,un-voices,0,un-voices,True,0.9999766899602277,2.3310039772167742e-05,0.9999766899602277
+qda,Regularized QDA,00060.mp3,D:\Project\MusicSort\testing\un-voices\00060.mp3,0,un-voices,1,voices,False,0.0001708475296990146,0.999829152470301,0.999829152470301
+qda,Regularized QDA,00061.mp3,D:\Project\MusicSort\testing\un-voices\00061.mp3,0,un-voices,0,un-voices,True,0.9999999966493598,3.350640272563165e-09,0.9999999966493598
+qda,Regularized QDA,00062.mp3,D:\Project\MusicSort\testing\un-voices\00062.mp3,0,un-voices,0,un-voices,True,1.0,4.833368892455284e-20,1.0
+qda,Regularized QDA,00063.mp3,D:\Project\MusicSort\testing\un-voices\00063.mp3,0,un-voices,1,voices,False,0.0011161503483029282,0.9988838496516971,0.9988838496516971
+qda,Regularized QDA,00064.mp3,D:\Project\MusicSort\testing\un-voices\00064.mp3,0,un-voices,0,un-voices,True,0.9999210885580517,7.89114419482985e-05,0.9999210885580517
+qda,Regularized QDA,00065.mp3,D:\Project\MusicSort\testing\un-voices\00065.mp3,0,un-voices,0,un-voices,True,0.9999999999242168,7.578305762991282e-11,0.9999999999242168
+qda,Regularized QDA,00066.mp3,D:\Project\MusicSort\testing\un-voices\00066.mp3,0,un-voices,0,un-voices,True,0.9999999975883913,2.411608694180649e-09,0.9999999975883913
+qda,Regularized QDA,00067.mp3,D:\Project\MusicSort\testing\un-voices\00067.mp3,0,un-voices,0,un-voices,True,0.9999999999986751,1.3249586128283491e-12,0.9999999999986751
+qda,Regularized QDA,00068.mp3,D:\Project\MusicSort\testing\un-voices\00068.mp3,0,un-voices,0,un-voices,True,1.0,9.79865242507276e-24,1.0
+qda,Regularized QDA,00069.mp3,D:\Project\MusicSort\testing\un-voices\00069.mp3,0,un-voices,0,un-voices,True,0.9999999997904232,2.0957684670971165e-10,0.9999999997904232
+qda,Regularized QDA,00070.mp3,D:\Project\MusicSort\testing\un-voices\00070.mp3,0,un-voices,0,un-voices,True,0.9999999944311686,5.56883125811771e-09,0.9999999944311686
+qda,Regularized QDA,00071.mp3,D:\Project\MusicSort\testing\un-voices\00071.mp3,0,un-voices,0,un-voices,True,1.0,1.0959768475032507e-19,1.0
+qda,Regularized QDA,00072.mp3,D:\Project\MusicSort\testing\un-voices\00072.mp3,0,un-voices,0,un-voices,True,0.9999999999307951,6.920476369958868e-11,0.9999999999307951
+qda,Regularized QDA,00073.mp3,D:\Project\MusicSort\testing\un-voices\00073.mp3,0,un-voices,0,un-voices,True,1.0,7.58902891008421e-21,1.0
+qda,Regularized QDA,00074.mp3,D:\Project\MusicSort\testing\un-voices\00074.mp3,0,un-voices,0,un-voices,True,0.9999999999966067,3.3933789644104666e-12,0.9999999999966067
+qda,Regularized QDA,00075.mp3,D:\Project\MusicSort\testing\un-voices\00075.mp3,0,un-voices,0,un-voices,True,0.9999999999998541,1.4599355350933735e-13,0.9999999999998541
+qda,Regularized QDA,00076.mp3,D:\Project\MusicSort\testing\un-voices\00076.mp3,0,un-voices,0,un-voices,True,1.0,1.3206687261943262e-28,1.0
+qda,Regularized QDA,00077.mp3,D:\Project\MusicSort\testing\un-voices\00077.mp3,0,un-voices,0,un-voices,True,1.0,1.825731242247671e-18,1.0
+qda,Regularized QDA,00078.mp3,D:\Project\MusicSort\testing\un-voices\00078.mp3,0,un-voices,0,un-voices,True,1.0,1.484098748809219e-19,1.0
+qda,Regularized QDA,00079.mp3,D:\Project\MusicSort\testing\un-voices\00079.mp3,0,un-voices,0,un-voices,True,0.9999999999945801,5.419791634026067e-12,0.9999999999945801
+qda,Regularized QDA,00080.mp3,D:\Project\MusicSort\testing\un-voices\00080.mp3,0,un-voices,0,un-voices,True,0.9999999454568517,5.454314832211181e-08,0.9999999454568517
+qda,Regularized QDA,00081.mp3,D:\Project\MusicSort\testing\un-voices\00081.mp3,0,un-voices,0,un-voices,True,0.9791018950221225,0.02089810497787741,0.9791018950221225
+qda,Regularized QDA,00082.mp3,D:\Project\MusicSort\testing\un-voices\00082.mp3,0,un-voices,0,un-voices,True,0.9999999997698994,2.3010051446842355e-10,0.9999999997698994
+qda,Regularized QDA,00083.mp3,D:\Project\MusicSort\testing\un-voices\00083.mp3,0,un-voices,0,un-voices,True,0.9999999999790548,2.0945205961232217e-11,0.9999999999790548
+qda,Regularized QDA,00084.mp3,D:\Project\MusicSort\testing\un-voices\00084.mp3,0,un-voices,0,un-voices,True,0.9999999999999978,2.2172940007701206e-15,0.9999999999999978
+qda,Regularized QDA,00085.mp3,D:\Project\MusicSort\testing\un-voices\00085.mp3,0,un-voices,0,un-voices,True,0.9999995208073837,4.791926161723284e-07,0.9999995208073837
+qda,Regularized QDA,00086.mp3,D:\Project\MusicSort\testing\un-voices\00086.mp3,0,un-voices,0,un-voices,True,0.999999999999986,1.397076179451792e-14,0.999999999999986
+qda,Regularized QDA,00087.mp3,D:\Project\MusicSort\testing\un-voices\00087.mp3,0,un-voices,0,un-voices,True,0.9999999999990825,9.174919688105307e-13,0.9999999999990825
+qda,Regularized QDA,00088.mp3,D:\Project\MusicSort\testing\un-voices\00088.mp3,0,un-voices,0,un-voices,True,1.0,7.866249375604395e-20,1.0
+qda,Regularized QDA,00089.mp3,D:\Project\MusicSort\testing\un-voices\00089.mp3,0,un-voices,0,un-voices,True,0.999999999997454,2.5459288200805945e-12,0.999999999997454
+qda,Regularized QDA,00090.mp3,D:\Project\MusicSort\testing\un-voices\00090.mp3,0,un-voices,0,un-voices,True,0.9999999982629304,1.7370695921637325e-09,0.9999999982629304
+qda,Regularized QDA,00091.mp3,D:\Project\MusicSort\testing\un-voices\00091.mp3,0,un-voices,0,un-voices,True,0.9999999999959248,4.075217049644798e-12,0.9999999999959248
+qda,Regularized QDA,00092.mp3,D:\Project\MusicSort\testing\un-voices\00092.mp3,0,un-voices,0,un-voices,True,0.9999999991967476,8.032522669413368e-10,0.9999999991967476
+qda,Regularized QDA,00093.mp3,D:\Project\MusicSort\testing\un-voices\00093.mp3,0,un-voices,1,voices,False,0.10703939502590676,0.8929606049740931,0.8929606049740931
+qda,Regularized QDA,00094.mp3,D:\Project\MusicSort\testing\un-voices\00094.mp3,0,un-voices,0,un-voices,True,0.9999999999999996,3.621829060935911e-16,0.9999999999999996
+qda,Regularized QDA,00095.mp3,D:\Project\MusicSort\testing\un-voices\00095.mp3,0,un-voices,0,un-voices,True,1.0,2.294204350252176e-17,1.0
+qda,Regularized QDA,00096.mp3,D:\Project\MusicSort\testing\un-voices\00096.mp3,0,un-voices,0,un-voices,True,0.9999949015516638,5.098448336210951e-06,0.9999949015516638
+qda,Regularized QDA,00097.mp3,D:\Project\MusicSort\testing\un-voices\00097.mp3,0,un-voices,0,un-voices,True,0.9999999999999869,1.3068262910640792e-14,0.9999999999999869
+qda,Regularized QDA,00098.mp3,D:\Project\MusicSort\testing\un-voices\00098.mp3,0,un-voices,0,un-voices,True,0.999999998806149,1.1938510909955214e-09,0.999999998806149

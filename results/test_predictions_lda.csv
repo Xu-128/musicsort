@@ -1,101 +1,233 @@
-filename,file_path,true_label,predicted_label,correct,prob_un_voice,prob_voice,confidence,model
-Al James - Schoolboy Facination.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Al James - Schoolboy Facination.stem_vocals.mp3,voices,voices,True,0.021483779,0.9785162,0.9785162,lda
-AM Contra - Heart Peripheral.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\AM Contra - Heart Peripheral.stem_vocals.mp3,voices,voices,True,0.09119344,0.90880656,0.90880656,lda
-Angels In Amplifiers - I'm Alright.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Angels In Amplifiers - I'm Alright.stem_vocals.mp3,voices,voices,True,0.06986648,0.9301335,0.9301335,lda
-Arise - Run Run Run.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Arise - Run Run Run.stem_vocals.mp3,voices,voices,True,0.13154376,0.86845624,0.86845624,lda
-Ben Carrigan - We'll Talk About It All Tonight.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Ben Carrigan - We'll Talk About It All Tonight.stem_vocals.mp3,voices,voices,True,0.13006997,0.86993,0.86993,lda
-BKS - Bulldozer.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\BKS - Bulldozer.stem_vocals.mp3,voices,voices,True,0.19784838,0.8021516,0.8021516,lda
-BKS - Too Much.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\BKS - Too Much.stem_vocals.mp3,voices,voices,True,0.073798716,0.9262013,0.9262013,lda
-Bobby Nobody - Stitch Up.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Bobby Nobody - Stitch Up.stem_vocals.mp3,voices,voices,True,0.031110883,0.9688891,0.9688891,lda
-Buitraker - Revo X.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Buitraker - Revo X.stem_vocals.mp3,voices,voices,True,0.10777968,0.8922203,0.8922203,lda
-Carlos Gonzalez - A Place For Us.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Carlos Gonzalez - A Place For Us.stem_vocals.mp3,voices,voices,True,0.04942602,0.950574,0.950574,lda
-Cristina Vane - So Easy.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Cristina Vane - So Easy.stem_vocals.mp3,voices,voices,True,0.13991332,0.8600867,0.8600867,lda
-Detsky Sad - Walkie Talkie.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Detsky Sad - Walkie Talkie.stem_vocals.mp3,voices,voices,True,0.020873427,0.9791266,0.9791266,lda
-Enda Reilly - Cur An Long Ag Seol.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Enda Reilly - Cur An Long Ag Seol.stem_vocals.mp3,voices,voices,True,0.13263088,0.8673691,0.8673691,lda
-Forkupines - Semantics.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Forkupines - Semantics.stem_vocals.mp3,voices,voices,True,0.24056524,0.75943476,0.75943476,lda
-Georgia Wonder - Siren.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Georgia Wonder - Siren.stem_vocals.mp3,voices,voices,True,0.06985754,0.93014246,0.93014246,lda
-Girls Under Glass - We Feel Alright.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Girls Under Glass - We Feel Alright.stem_vocals.mp3,voices,voices,True,0.080033064,0.91996694,0.91996694,lda
-Hollow Ground - Ill Fate.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Hollow Ground - Ill Fate.stem_vocals.mp3,voices,voices,True,0.4212814,0.5787186,0.5787186,lda
-James Elder & Mark M Thompson - The English Actor.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\James Elder & Mark M Thompson - The English Actor.stem_vocals.mp3,voices,voices,True,0.04094553,0.95905447,0.95905447,lda
-Juliet's Rescue - Heartbeats.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Juliet's Rescue - Heartbeats.stem_vocals.mp3,voices,voices,True,0.039518714,0.9604813,0.9604813,lda
-Little Chicago's Finest - My Own.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Little Chicago's Finest - My Own.stem_vocals.mp3,voices,voices,True,0.0558303,0.9441697,0.9441697,lda
-Louis Cressy Band - Good Time.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Louis Cressy Band - Good Time.stem_vocals.mp3,voices,voices,True,0.035076022,0.964924,0.964924,lda
-Lyndsey Ollard - Catching Up.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Lyndsey Ollard - Catching Up.stem_vocals.mp3,voices,voices,True,0.056550443,0.94344956,0.94344956,lda
-M.E.R.C. Music - Knockout.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\M.E.R.C. Music - Knockout.stem_vocals.mp3,voices,voices,True,0.035295725,0.9647043,0.9647043,lda
-Moosmusic - Big Dummy Shake.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Moosmusic - Big Dummy Shake.stem_vocals.mp3,voices,voices,True,0.095932424,0.9040676,0.9040676,lda
-Motor Tapes - Shore.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Motor Tapes - Shore.stem_vocals.mp3,voices,voices,True,0.13986373,0.8601363,0.8601363,lda
-Mu - Too Bright.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Mu - Too Bright.stem_vocals.mp3,voices,voices,True,0.19064504,0.80935496,0.80935496,lda
-Nerve 9 - Pray For The Rain.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Nerve 9 - Pray For The Rain.stem_vocals.mp3,voices,voices,True,0.03658408,0.9634159,0.9634159,lda
-PR - Happy Daze.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\PR - Happy Daze.stem_vocals.mp3,voices,voices,True,0.2029571,0.7970429,0.7970429,lda
-PR - Oh No.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\PR - Oh No.stem_vocals.mp3,voices,voices,True,0.39805925,0.60194075,0.60194075,lda
-Punkdisco - Oral Hygiene.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Punkdisco - Oral Hygiene.stem_vocals.mp3,voices,voices,True,0.13781488,0.8621851,0.8621851,lda
-Raft Monk - Tiring.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Raft Monk - Tiring.stem_vocals.mp3,voices,voices,True,0.11156827,0.8884317,0.8884317,lda
-Sambasevam Shanmugam - Kaathaadi.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Sambasevam Shanmugam - Kaathaadi.stem_vocals.mp3,voices,voices,True,0.1152994,0.8847006,0.8847006,lda
-Secretariat - Borderline.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Secretariat - Borderline.stem_vocals.mp3,voices,voices,True,0.12365341,0.8763466,0.8763466,lda
-Secretariat - Over The Top.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Secretariat - Over The Top.stem_vocals.mp3,voices,voices,True,0.07462311,0.9253769,0.9253769,lda
-Side Effects Project - Sing With Me.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Side Effects Project - Sing With Me.stem_vocals.mp3,voices,voices,True,0.0041331053,0.9958669,0.9958669,lda
-Signe Jakobsen - What Have You Done To Me.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Signe Jakobsen - What Have You Done To Me.stem_vocals.mp3,voices,voices,True,0.024526954,0.97547305,0.97547305,lda
-Skelpolu - Resurrection.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Skelpolu - Resurrection.stem_vocals.mp3,voices,voices,True,0.24620211,0.7537979,0.7537979,lda
-Speak Softly - Broken Man.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Speak Softly - Broken Man.stem_vocals.mp3,voices,voices,True,0.30047065,0.69952935,0.69952935,lda
-Speak Softly - Like Horses.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Speak Softly - Like Horses.stem_vocals.mp3,voices,voices,True,0.20901304,0.79098696,0.79098696,lda
-The Doppler Shift - Atrophy.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\The Doppler Shift - Atrophy.stem_vocals.mp3,voices,voices,True,0.13497621,0.8650238,0.8650238,lda
-The Easton Ellises (Baumi) - SDRNR.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\The Easton Ellises (Baumi) - SDRNR.stem_vocals.mp3,voices,voices,True,0.0676595,0.9323405,0.9323405,lda
-The Easton Ellises - Falcon 69.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\The Easton Ellises - Falcon 69.stem_vocals.mp3,voices,voices,True,0.12883788,0.8711621,0.8711621,lda
-The Long Wait - Dark Horses.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\The Long Wait - Dark Horses.stem_vocals.mp3,voices,voices,True,0.12115252,0.8788475,0.8788475,lda
-The Mountaineering Club - Mallory.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\The Mountaineering Club - Mallory.stem_vocals.mp3,voices,voices,True,0.1380673,0.8619327,0.8619327,lda
-The Sunshine Garcia Band - For I Am The Moon.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\The Sunshine Garcia Band - For I Am The Moon.stem_vocals.mp3,voices,voices,True,0.03427589,0.9657241,0.9657241,lda
-Timboz - Pony.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Timboz - Pony.stem_vocals.mp3,voices,voices,True,0.43969566,0.56030434,0.56030434,lda
-Tom McKenzie - Directions.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Tom McKenzie - Directions.stem_vocals.mp3,voices,voices,True,0.1079247,0.8920753,0.8920753,lda
-Triviul feat. The Fiend - Widow.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Triviul feat. The Fiend - Widow.stem_vocals.mp3,voices,voices,True,0.043469727,0.9565303,0.9565303,lda
-We Fell From The Sky - Not You.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\We Fell From The Sky - Not You.stem_vocals.mp3,voices,voices,True,0.18583393,0.81416607,0.81416607,lda
-Zeno - Signs.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Zeno - Signs.stem_vocals.mp3,voices,voices,True,0.032267094,0.9677329,0.9677329,lda
-Al James - Schoolboy Facination.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Al James - Schoolboy Facination.stem_unvoice.mp3,un-voices,un-voices,True,0.7876675,0.21233252,0.7876675,lda
-AM Contra - Heart Peripheral.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\AM Contra - Heart Peripheral.stem_unvoice.mp3,un-voices,un-voices,True,0.85103834,0.14896166,0.85103834,lda
-Angels In Amplifiers - I'm Alright.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Angels In Amplifiers - I'm Alright.stem_unvoice.mp3,un-voices,un-voices,True,0.72261125,0.27738875,0.72261125,lda
-Arise - Run Run Run.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Arise - Run Run Run.stem_unvoice.mp3,un-voices,un-voices,True,0.7393663,0.26063374,0.7393663,lda
-Ben Carrigan - We'll Talk About It All Tonight.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Ben Carrigan - We'll Talk About It All Tonight.stem_unvoice.mp3,un-voices,un-voices,True,0.9015791,0.0984209,0.9015791,lda
-BKS - Bulldozer.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\BKS - Bulldozer.stem_unvoice.mp3,un-voices,un-voices,True,0.72437555,0.27562445,0.72437555,lda
-BKS - Too Much.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\BKS - Too Much.stem_unvoice.mp3,un-voices,un-voices,True,0.9313893,0.06861073,0.9313893,lda
-Bobby Nobody - Stitch Up.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Bobby Nobody - Stitch Up.stem_unvoice.mp3,un-voices,un-voices,True,0.95270234,0.047297683,0.95270234,lda
-Buitraker - Revo X.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Buitraker - Revo X.stem_unvoice.mp3,un-voices,un-voices,True,0.77149254,0.22850747,0.77149254,lda
-Carlos Gonzalez - A Place For Us.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Carlos Gonzalez - A Place For Us.stem_unvoice.mp3,un-voices,un-voices,True,0.86255157,0.13744844,0.86255157,lda
-Cristina Vane - So Easy.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Cristina Vane - So Easy.stem_unvoice.mp3,un-voices,un-voices,True,0.8847876,0.11521238,0.8847876,lda
-Detsky Sad - Walkie Talkie.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Detsky Sad - Walkie Talkie.stem_unvoice.mp3,un-voices,voices,False,0.13766629,0.8623337,0.8623337,lda
-Enda Reilly - Cur An Long Ag Seol.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Enda Reilly - Cur An Long Ag Seol.stem_unvoice.mp3,un-voices,un-voices,True,0.9369521,0.06304788,0.9369521,lda
-Forkupines - Semantics.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Forkupines - Semantics.stem_unvoice.mp3,un-voices,un-voices,True,0.9606706,0.039329402,0.9606706,lda
-Georgia Wonder - Siren.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Georgia Wonder - Siren.stem_unvoice.mp3,un-voices,un-voices,True,0.61897904,0.38102096,0.61897904,lda
-Girls Under Glass - We Feel Alright.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Girls Under Glass - We Feel Alright.stem_unvoice.mp3,un-voices,un-voices,True,0.83119017,0.16880982,0.83119017,lda
-Hollow Ground - Ill Fate.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Hollow Ground - Ill Fate.stem_unvoice.mp3,un-voices,un-voices,True,0.9621977,0.037802264,0.9621977,lda
-James Elder & Mark M Thompson - The English Actor.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\James Elder & Mark M Thompson - The English Actor.stem_unvoice.mp3,un-voices,un-voices,True,0.84978366,0.15021637,0.84978366,lda
-Juliet's Rescue - Heartbeats.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Juliet's Rescue - Heartbeats.stem_unvoice.mp3,un-voices,un-voices,True,0.8176603,0.18233971,0.8176603,lda
-Little Chicago's Finest - My Own.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Little Chicago's Finest - My Own.stem_unvoice.mp3,un-voices,un-voices,True,0.98101497,0.018985007,0.98101497,lda
-Louis Cressy Band - Good Time.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Louis Cressy Band - Good Time.stem_unvoice.mp3,un-voices,un-voices,True,0.83675504,0.16324498,0.83675504,lda
-Lyndsey Ollard - Catching Up.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Lyndsey Ollard - Catching Up.stem_unvoice.mp3,un-voices,un-voices,True,0.92560464,0.07439538,0.92560464,lda
-M.E.R.C. Music - Knockout.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\M.E.R.C. Music - Knockout.stem_unvoice.mp3,un-voices,un-voices,True,0.7894524,0.21054763,0.7894524,lda
-Moosmusic - Big Dummy Shake.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Moosmusic - Big Dummy Shake.stem_unvoice.mp3,un-voices,un-voices,True,0.8732914,0.12670861,0.8732914,lda
-Motor Tapes - Shore.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Motor Tapes - Shore.stem_unvoice.mp3,un-voices,un-voices,True,0.9406175,0.059382517,0.9406175,lda
-Mu - Too Bright.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Mu - Too Bright.stem_unvoice.mp3,un-voices,un-voices,True,0.86966664,0.13033335,0.86966664,lda
-Nerve 9 - Pray For The Rain.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Nerve 9 - Pray For The Rain.stem_unvoice.mp3,un-voices,un-voices,True,0.90095186,0.09904811,0.90095186,lda
-PR - Happy Daze.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\PR - Happy Daze.stem_unvoice.mp3,un-voices,un-voices,True,0.708651,0.291349,0.708651,lda
-PR - Oh No.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\PR - Oh No.stem_unvoice.mp3,un-voices,un-voices,True,0.8515606,0.1484394,0.8515606,lda
-Punkdisco - Oral Hygiene.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Punkdisco - Oral Hygiene.stem_unvoice.mp3,un-voices,un-voices,True,0.95156085,0.048439134,0.95156085,lda
-Raft Monk - Tiring.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Raft Monk - Tiring.stem_unvoice.mp3,un-voices,un-voices,True,0.8519572,0.14804283,0.8519572,lda
-Sambasevam Shanmugam - Kaathaadi.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Sambasevam Shanmugam - Kaathaadi.stem_unvoice.mp3,un-voices,un-voices,True,0.7487349,0.2512651,0.7487349,lda
-Secretariat - Borderline.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Secretariat - Borderline.stem_unvoice.mp3,un-voices,un-voices,True,0.77015895,0.22984105,0.77015895,lda
-Secretariat - Over The Top.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Secretariat - Over The Top.stem_unvoice.mp3,un-voices,un-voices,True,0.9011613,0.0988387,0.9011613,lda
-Side Effects Project - Sing With Me.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Side Effects Project - Sing With Me.stem_unvoice.mp3,un-voices,un-voices,True,0.9292498,0.070750184,0.9292498,lda
-Signe Jakobsen - What Have You Done To Me.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Signe Jakobsen - What Have You Done To Me.stem_unvoice.mp3,un-voices,un-voices,True,0.9187741,0.08122589,0.9187741,lda
-Skelpolu - Resurrection.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Skelpolu - Resurrection.stem_unvoice.mp3,un-voices,un-voices,True,0.7852748,0.2147252,0.7852748,lda
-Speak Softly - Broken Man.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Speak Softly - Broken Man.stem_unvoice.mp3,un-voices,un-voices,True,0.93966454,0.060335476,0.93966454,lda
-Speak Softly - Like Horses.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Speak Softly - Like Horses.stem_unvoice.mp3,un-voices,un-voices,True,0.94290036,0.057099666,0.94290036,lda
-The Doppler Shift - Atrophy.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\The Doppler Shift - Atrophy.stem_unvoice.mp3,un-voices,un-voices,True,0.9684806,0.03151944,0.9684806,lda
-The Easton Ellises (Baumi) - SDRNR.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\The Easton Ellises (Baumi) - SDRNR.stem_unvoice.mp3,un-voices,un-voices,True,0.59254265,0.40745735,0.59254265,lda
-The Easton Ellises - Falcon 69.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\The Easton Ellises - Falcon 69.stem_unvoice.mp3,un-voices,un-voices,True,0.82415354,0.17584643,0.82415354,lda
-The Long Wait - Dark Horses.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\The Long Wait - Dark Horses.stem_unvoice.mp3,un-voices,un-voices,True,0.91917664,0.08082337,0.91917664,lda
-The Mountaineering Club - Mallory.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\The Mountaineering Club - Mallory.stem_unvoice.mp3,un-voices,un-voices,True,0.87539506,0.12460491,0.87539506,lda
-The Sunshine Garcia Band - For I Am The Moon.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\The Sunshine Garcia Band - For I Am The Moon.stem_unvoice.mp3,un-voices,un-voices,True,0.70014966,0.2998503,0.70014966,lda
-Timboz - Pony.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Timboz - Pony.stem_unvoice.mp3,un-voices,un-voices,True,0.94313383,0.056866188,0.94313383,lda
-Tom McKenzie - Directions.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Tom McKenzie - Directions.stem_unvoice.mp3,un-voices,un-voices,True,0.97342277,0.026577251,0.97342277,lda
-Triviul feat. The Fiend - Widow.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Triviul feat. The Fiend - Widow.stem_unvoice.mp3,un-voices,un-voices,True,0.77545184,0.22454818,0.77545184,lda
-We Fell From The Sky - Not You.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\We Fell From The Sky - Not You.stem_unvoice.mp3,un-voices,un-voices,True,0.97494423,0.025055759,0.97494423,lda
-Zeno - Signs.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Zeno - Signs.stem_unvoice.mp3,un-voices,un-voices,True,0.86985815,0.13014184,0.86985815,lda
+model,display_name,filename,file_path,true_label_id,true_label,predicted_label_id,predicted_label,correct,prob_un_voice,prob_voice,confidence
+lda,Shrinkage LDA,00001.mp3,D:\Project\MusicSort\testing\voices\00001.mp3,1,voices,1,voices,True,0.009633779525756836,0.9903662204742432,0.9903662204742432
+lda,Shrinkage LDA,00002.mp3,D:\Project\MusicSort\testing\voices\00002.mp3,1,voices,1,voices,True,0.2618539333343506,0.7381460666656494,0.7381460666656494
+lda,Shrinkage LDA,00003.mp3,D:\Project\MusicSort\testing\voices\00003.mp3,1,voices,1,voices,True,0.0816720724105835,0.9183279275894165,0.9183279275894165
+lda,Shrinkage LDA,00004.mp3,D:\Project\MusicSort\testing\voices\00004.mp3,1,voices,1,voices,True,0.03495556116104126,0.9650444388389587,0.9650444388389587
+lda,Shrinkage LDA,00005.mp3,D:\Project\MusicSort\testing\voices\00005.mp3,1,voices,1,voices,True,0.17256557941436768,0.8274344205856323,0.8274344205856323
+lda,Shrinkage LDA,00006.mp3,D:\Project\MusicSort\testing\voices\00006.mp3,1,voices,1,voices,True,0.05415654182434082,0.9458434581756592,0.9458434581756592
+lda,Shrinkage LDA,00007.mp3,D:\Project\MusicSort\testing\voices\00007.mp3,1,voices,1,voices,True,0.28001803159713745,0.7199819684028625,0.7199819684028625
+lda,Shrinkage LDA,00008.mp3,D:\Project\MusicSort\testing\voices\00008.mp3,1,voices,1,voices,True,0.36422908306121826,0.6357709169387817,0.6357709169387817
+lda,Shrinkage LDA,00009.mp3,D:\Project\MusicSort\testing\voices\00009.mp3,1,voices,1,voices,True,0.10790711641311646,0.8920928835868835,0.8920928835868835
+lda,Shrinkage LDA,00010.mp3,D:\Project\MusicSort\testing\voices\00010.mp3,1,voices,1,voices,True,0.1480557918548584,0.8519442081451416,0.8519442081451416
+lda,Shrinkage LDA,00011.mp3,D:\Project\MusicSort\testing\voices\00011.mp3,1,voices,1,voices,True,0.20502203702926636,0.7949779629707336,0.7949779629707336
+lda,Shrinkage LDA,00012.mp3,D:\Project\MusicSort\testing\voices\00012.mp3,1,voices,1,voices,True,0.15967637300491333,0.8403236269950867,0.8403236269950867
+lda,Shrinkage LDA,00013.mp3,D:\Project\MusicSort\testing\voices\00013.mp3,1,voices,1,voices,True,0.06480413675308228,0.9351958632469177,0.9351958632469177
+lda,Shrinkage LDA,00014.mp3,D:\Project\MusicSort\testing\voices\00014.mp3,1,voices,1,voices,True,0.13654595613479614,0.8634540438652039,0.8634540438652039
+lda,Shrinkage LDA,00015.mp3,D:\Project\MusicSort\testing\voices\00015.mp3,1,voices,1,voices,True,0.040909767150878906,0.9590902328491211,0.9590902328491211
+lda,Shrinkage LDA,00016.mp3,D:\Project\MusicSort\testing\voices\00016.mp3,1,voices,1,voices,True,0.1640121340751648,0.8359878659248352,0.8359878659248352
+lda,Shrinkage LDA,00017.mp3,D:\Project\MusicSort\testing\voices\00017.mp3,1,voices,1,voices,True,0.1640121340751648,0.8359878659248352,0.8359878659248352
+lda,Shrinkage LDA,00018.mp3,D:\Project\MusicSort\testing\voices\00018.mp3,1,voices,1,voices,True,0.01461338996887207,0.9853866100311279,0.9853866100311279
+lda,Shrinkage LDA,00019.mp3,D:\Project\MusicSort\testing\voices\00019.mp3,1,voices,1,voices,True,0.16220611333847046,0.8377938866615295,0.8377938866615295
+lda,Shrinkage LDA,00020.mp3,D:\Project\MusicSort\testing\voices\00020.mp3,1,voices,1,voices,True,0.06263142824172974,0.9373685717582703,0.9373685717582703
+lda,Shrinkage LDA,00021.mp3,D:\Project\MusicSort\testing\voices\00021.mp3,1,voices,1,voices,True,0.11888587474822998,0.88111412525177,0.88111412525177
+lda,Shrinkage LDA,00022.mp3,D:\Project\MusicSort\testing\voices\00022.mp3,1,voices,1,voices,True,0.009580552577972412,0.9904194474220276,0.9904194474220276
+lda,Shrinkage LDA,00023.mp3,D:\Project\MusicSort\testing\voices\00023.mp3,1,voices,1,voices,True,0.01817268133163452,0.9818273186683655,0.9818273186683655
+lda,Shrinkage LDA,00024.mp3,D:\Project\MusicSort\testing\voices\00024.mp3,1,voices,1,voices,True,0.09718203544616699,0.902817964553833,0.902817964553833
+lda,Shrinkage LDA,00025.mp3,D:\Project\MusicSort\testing\voices\00025.mp3,1,voices,1,voices,True,0.06306159496307373,0.9369384050369263,0.9369384050369263
+lda,Shrinkage LDA,00026.mp3,D:\Project\MusicSort\testing\voices\00026.mp3,1,voices,1,voices,True,0.2614445090293884,0.7385554909706116,0.7385554909706116
+lda,Shrinkage LDA,00027.mp3,D:\Project\MusicSort\testing\voices\00027.mp3,1,voices,1,voices,True,0.10882800817489624,0.8911719918251038,0.8911719918251038
+lda,Shrinkage LDA,00028.mp3,D:\Project\MusicSort\testing\voices\00028.mp3,1,voices,1,voices,True,0.30224865674972534,0.6977513432502747,0.6977513432502747
+lda,Shrinkage LDA,00029.mp3,D:\Project\MusicSort\testing\voices\00029.mp3,1,voices,1,voices,True,0.047507643699645996,0.952492356300354,0.952492356300354
+lda,Shrinkage LDA,00030.mp3,D:\Project\MusicSort\testing\voices\00030.mp3,1,voices,1,voices,True,0.07602149248123169,0.9239785075187683,0.9239785075187683
+lda,Shrinkage LDA,00031.mp3,D:\Project\MusicSort\testing\voices\00031.mp3,1,voices,1,voices,True,0.07601076364517212,0.9239892363548279,0.9239892363548279
+lda,Shrinkage LDA,00032.mp3,D:\Project\MusicSort\testing\voices\00032.mp3,1,voices,1,voices,True,0.10470479726791382,0.8952952027320862,0.8952952027320862
+lda,Shrinkage LDA,00033.mp3,D:\Project\MusicSort\testing\voices\00033.mp3,1,voices,1,voices,True,0.14129823446273804,0.858701765537262,0.858701765537262
+lda,Shrinkage LDA,00034.mp3,D:\Project\MusicSort\testing\voices\00034.mp3,1,voices,1,voices,True,0.13722079992294312,0.8627792000770569,0.8627792000770569
+lda,Shrinkage LDA,00035.mp3,D:\Project\MusicSort\testing\voices\00035.mp3,1,voices,1,voices,True,0.21133190393447876,0.7886680960655212,0.7886680960655212
+lda,Shrinkage LDA,00036.mp3,D:\Project\MusicSort\testing\voices\00036.mp3,1,voices,1,voices,True,0.42213910818099976,0.5778608918190002,0.5778608918190002
+lda,Shrinkage LDA,00037.mp3,D:\Project\MusicSort\testing\voices\00037.mp3,1,voices,1,voices,True,0.08556342124938965,0.9144365787506104,0.9144365787506104
+lda,Shrinkage LDA,00038.mp3,D:\Project\MusicSort\testing\voices\00038.mp3,1,voices,1,voices,True,0.10079634189605713,0.8992036581039429,0.8992036581039429
+lda,Shrinkage LDA,00039.mp3,D:\Project\MusicSort\testing\voices\00039.mp3,1,voices,1,voices,True,0.009650468826293945,0.990349531173706,0.990349531173706
+lda,Shrinkage LDA,00040.mp3,D:\Project\MusicSort\testing\voices\00040.mp3,1,voices,1,voices,True,0.03971356153488159,0.9602864384651184,0.9602864384651184
+lda,Shrinkage LDA,00041.mp3,D:\Project\MusicSort\testing\voices\00041.mp3,1,voices,1,voices,True,0.11092042922973633,0.8890795707702637,0.8890795707702637
+lda,Shrinkage LDA,00042.mp3,D:\Project\MusicSort\testing\voices\00042.mp3,1,voices,1,voices,True,0.11092042922973633,0.8890795707702637,0.8890795707702637
+lda,Shrinkage LDA,00043.mp3,D:\Project\MusicSort\testing\voices\00043.mp3,1,voices,1,voices,True,0.14582502841949463,0.8541749715805054,0.8541749715805054
+lda,Shrinkage LDA,00044.mp3,D:\Project\MusicSort\testing\voices\00044.mp3,1,voices,1,voices,True,0.057991206645965576,0.9420087933540344,0.9420087933540344
+lda,Shrinkage LDA,00045.mp3,D:\Project\MusicSort\testing\voices\00045.mp3,1,voices,1,voices,True,0.057991206645965576,0.9420087933540344,0.9420087933540344
+lda,Shrinkage LDA,00046.mp3,D:\Project\MusicSort\testing\voices\00046.mp3,1,voices,1,voices,True,0.02569425106048584,0.9743057489395142,0.9743057489395142
+lda,Shrinkage LDA,00047.mp3,D:\Project\MusicSort\testing\voices\00047.mp3,1,voices,1,voices,True,0.02569425106048584,0.9743057489395142,0.9743057489395142
+lda,Shrinkage LDA,00048.mp3,D:\Project\MusicSort\testing\voices\00048.mp3,1,voices,1,voices,True,0.06987941265106201,0.930120587348938,0.930120587348938
+lda,Shrinkage LDA,00049.mp3,D:\Project\MusicSort\testing\voices\00049.mp3,1,voices,1,voices,True,0.06987941265106201,0.930120587348938,0.930120587348938
+lda,Shrinkage LDA,00050.mp3,D:\Project\MusicSort\testing\voices\00050.mp3,1,voices,1,voices,True,0.39656388759613037,0.6034361124038696,0.6034361124038696
+lda,Shrinkage LDA,00051.mp3,D:\Project\MusicSort\testing\voices\00051.mp3,1,voices,1,voices,True,0.39656388759613037,0.6034361124038696,0.6034361124038696
+lda,Shrinkage LDA,00052.mp3,D:\Project\MusicSort\testing\voices\00052.mp3,1,voices,1,voices,True,0.2641195058822632,0.7358804941177368,0.7358804941177368
+lda,Shrinkage LDA,00053.mp3,D:\Project\MusicSort\testing\voices\00053.mp3,1,voices,1,voices,True,0.13970255851745605,0.860297441482544,0.860297441482544
+lda,Shrinkage LDA,00054.mp3,D:\Project\MusicSort\testing\voices\00054.mp3,1,voices,1,voices,True,0.05480504035949707,0.9451949596405029,0.9451949596405029
+lda,Shrinkage LDA,00055.mp3,D:\Project\MusicSort\testing\voices\00055.mp3,1,voices,1,voices,True,0.05480504035949707,0.9451949596405029,0.9451949596405029
+lda,Shrinkage LDA,00056.mp3,D:\Project\MusicSort\testing\voices\00056.mp3,1,voices,1,voices,True,0.01563715934753418,0.9843628406524658,0.9843628406524658
+lda,Shrinkage LDA,00057.mp3,D:\Project\MusicSort\testing\voices\00057.mp3,1,voices,1,voices,True,0.05614674091339111,0.9438532590866089,0.9438532590866089
+lda,Shrinkage LDA,00058.mp3,D:\Project\MusicSort\testing\voices\00058.mp3,1,voices,1,voices,True,0.07072758674621582,0.9292724132537842,0.9292724132537842
+lda,Shrinkage LDA,00059.mp3,D:\Project\MusicSort\testing\voices\00059.mp3,1,voices,1,voices,True,0.06382113695144653,0.9361788630485535,0.9361788630485535
+lda,Shrinkage LDA,00060.mp3,D:\Project\MusicSort\testing\voices\00060.mp3,1,voices,1,voices,True,0.061410486698150635,0.9385895133018494,0.9385895133018494
+lda,Shrinkage LDA,00061.mp3,D:\Project\MusicSort\testing\voices\00061.mp3,1,voices,1,voices,True,0.11605799198150635,0.8839420080184937,0.8839420080184937
+lda,Shrinkage LDA,00062.mp3,D:\Project\MusicSort\testing\voices\00062.mp3,1,voices,1,voices,True,0.021645963191986084,0.9783540368080139,0.9783540368080139
+lda,Shrinkage LDA,00063.mp3,D:\Project\MusicSort\testing\voices\00063.mp3,1,voices,1,voices,True,0.3639272451400757,0.6360727548599243,0.6360727548599243
+lda,Shrinkage LDA,00064.mp3,D:\Project\MusicSort\testing\voices\00064.mp3,1,voices,1,voices,True,0.0037941932678222656,0.9962058067321777,0.9962058067321777
+lda,Shrinkage LDA,00065.mp3,D:\Project\MusicSort\testing\voices\00065.mp3,1,voices,1,voices,True,0.08409202098846436,0.9159079790115356,0.9159079790115356
+lda,Shrinkage LDA,00066.mp3,D:\Project\MusicSort\testing\voices\00066.mp3,1,voices,1,voices,True,0.026820480823516846,0.9731795191764832,0.9731795191764832
+lda,Shrinkage LDA,00067.mp3,D:\Project\MusicSort\testing\voices\00067.mp3,1,voices,1,voices,True,0.046383023262023926,0.9536169767379761,0.9536169767379761
+lda,Shrinkage LDA,00068.mp3,D:\Project\MusicSort\testing\voices\00068.mp3,1,voices,1,voices,True,0.08208596706390381,0.9179140329360962,0.9179140329360962
+lda,Shrinkage LDA,00069.mp3,D:\Project\MusicSort\testing\voices\00069.mp3,1,voices,1,voices,True,0.4098129868507385,0.5901870131492615,0.5901870131492615
+lda,Shrinkage LDA,00070.mp3,D:\Project\MusicSort\testing\voices\00070.mp3,1,voices,0,un-voices,False,0.5241910219192505,0.4758090078830719,0.5241910219192505
+lda,Shrinkage LDA,00071.mp3,D:\Project\MusicSort\testing\voices\00071.mp3,1,voices,1,voices,True,0.03783559799194336,0.9621644020080566,0.9621644020080566
+lda,Shrinkage LDA,00072.mp3,D:\Project\MusicSort\testing\voices\00072.mp3,1,voices,1,voices,True,0.13828468322753906,0.8617153167724609,0.8617153167724609
+lda,Shrinkage LDA,00073.mp3,D:\Project\MusicSort\testing\voices\00073.mp3,1,voices,1,voices,True,0.47149693965911865,0.5285030603408813,0.5285030603408813
+lda,Shrinkage LDA,00074.mp3,D:\Project\MusicSort\testing\voices\00074.mp3,1,voices,1,voices,True,0.10069060325622559,0.8993093967437744,0.8993093967437744
+lda,Shrinkage LDA,00075.mp3,D:\Project\MusicSort\testing\voices\00075.mp3,1,voices,1,voices,True,0.07263481616973877,0.9273651838302612,0.9273651838302612
+lda,Shrinkage LDA,00076.mp3,D:\Project\MusicSort\testing\voices\00076.mp3,1,voices,1,voices,True,0.04268878698348999,0.95731121301651,0.95731121301651
+lda,Shrinkage LDA,00077.mp3,D:\Project\MusicSort\testing\voices\00077.mp3,1,voices,1,voices,True,0.16919219493865967,0.8308078050613403,0.8308078050613403
+lda,Shrinkage LDA,00078.mp3,D:\Project\MusicSort\testing\voices\00078.mp3,1,voices,1,voices,True,0.08256751298904419,0.9174324870109558,0.9174324870109558
+lda,Shrinkage LDA,00079.mp3,D:\Project\MusicSort\testing\voices\00079.mp3,1,voices,1,voices,True,0.08506470918655396,0.914935290813446,0.914935290813446
+lda,Shrinkage LDA,00080.mp3,D:\Project\MusicSort\testing\voices\00080.mp3,1,voices,1,voices,True,0.14402711391448975,0.8559728860855103,0.8559728860855103
+lda,Shrinkage LDA,00081.mp3,D:\Project\MusicSort\testing\voices\00081.mp3,1,voices,1,voices,True,0.3420620560646057,0.6579379439353943,0.6579379439353943
+lda,Shrinkage LDA,00082.mp3,D:\Project\MusicSort\testing\voices\00082.mp3,1,voices,1,voices,True,0.2747969627380371,0.7252030372619629,0.7252030372619629
+lda,Shrinkage LDA,00083.mp3,D:\Project\MusicSort\testing\voices\00083.mp3,1,voices,1,voices,True,0.0284653902053833,0.9715346097946167,0.9715346097946167
+lda,Shrinkage LDA,00084.mp3,D:\Project\MusicSort\testing\voices\00084.mp3,1,voices,1,voices,True,0.04135167598724365,0.9586483240127563,0.9586483240127563
+lda,Shrinkage LDA,00085.mp3,D:\Project\MusicSort\testing\voices\00085.mp3,1,voices,1,voices,True,0.11232948303222656,0.8876705169677734,0.8876705169677734
+lda,Shrinkage LDA,00086.mp3,D:\Project\MusicSort\testing\voices\00086.mp3,1,voices,1,voices,True,0.27482444047927856,0.7251755595207214,0.7251755595207214
+lda,Shrinkage LDA,00087.mp3,D:\Project\MusicSort\testing\voices\00087.mp3,1,voices,1,voices,True,0.14095968008041382,0.8590403199195862,0.8590403199195862
+lda,Shrinkage LDA,00088.mp3,D:\Project\MusicSort\testing\voices\00088.mp3,1,voices,1,voices,True,0.1977187991142273,0.8022812008857727,0.8022812008857727
+lda,Shrinkage LDA,00089.mp3,D:\Project\MusicSort\testing\voices\00089.mp3,1,voices,1,voices,True,0.40715909004211426,0.5928409099578857,0.5928409099578857
+lda,Shrinkage LDA,00090.mp3,D:\Project\MusicSort\testing\voices\00090.mp3,1,voices,1,voices,True,0.2997967600822449,0.7002032399177551,0.7002032399177551
+lda,Shrinkage LDA,00091.mp3,D:\Project\MusicSort\testing\voices\00091.mp3,1,voices,1,voices,True,0.1006661057472229,0.8993338942527771,0.8993338942527771
+lda,Shrinkage LDA,00092.mp3,D:\Project\MusicSort\testing\voices\00092.mp3,1,voices,1,voices,True,0.03606975078582764,0.9639302492141724,0.9639302492141724
+lda,Shrinkage LDA,00093.mp3,D:\Project\MusicSort\testing\voices\00093.mp3,1,voices,1,voices,True,0.3204006552696228,0.6795993447303772,0.6795993447303772
+lda,Shrinkage LDA,00094.mp3,D:\Project\MusicSort\testing\voices\00094.mp3,1,voices,1,voices,True,0.10845285654067993,0.8915471434593201,0.8915471434593201
+lda,Shrinkage LDA,00095.mp3,D:\Project\MusicSort\testing\voices\00095.mp3,1,voices,1,voices,True,0.13290351629257202,0.867096483707428,0.867096483707428
+lda,Shrinkage LDA,00096.mp3,D:\Project\MusicSort\testing\voices\00096.mp3,1,voices,1,voices,True,0.13089889287948608,0.8691011071205139,0.8691011071205139
+lda,Shrinkage LDA,00097.mp3,D:\Project\MusicSort\testing\voices\00097.mp3,1,voices,1,voices,True,0.09709388017654419,0.9029061198234558,0.9029061198234558
+lda,Shrinkage LDA,00098.mp3,D:\Project\MusicSort\testing\voices\00098.mp3,1,voices,0,un-voices,False,0.5960204601287842,0.4039795696735382,0.5960204601287842
+lda,Shrinkage LDA,00099.mp3,D:\Project\MusicSort\testing\voices\00099.mp3,1,voices,1,voices,True,0.22731560468673706,0.7726843953132629,0.7726843953132629
+lda,Shrinkage LDA,00100.mp3,D:\Project\MusicSort\testing\voices\00100.mp3,1,voices,1,voices,True,0.17364126443862915,0.8263587355613708,0.8263587355613708
+lda,Shrinkage LDA,00101.mp3,D:\Project\MusicSort\testing\voices\00101.mp3,1,voices,1,voices,True,0.4780814051628113,0.5219185948371887,0.5219185948371887
+lda,Shrinkage LDA,00102.mp3,D:\Project\MusicSort\testing\voices\00102.mp3,1,voices,1,voices,True,0.06806302070617676,0.9319369792938232,0.9319369792938232
+lda,Shrinkage LDA,00103.mp3,D:\Project\MusicSort\testing\voices\00103.mp3,1,voices,1,voices,True,0.10317593812942505,0.896824061870575,0.896824061870575
+lda,Shrinkage LDA,00104.mp3,D:\Project\MusicSort\testing\voices\00104.mp3,1,voices,1,voices,True,0.017829060554504395,0.9821709394454956,0.9821709394454956
+lda,Shrinkage LDA,00105.mp3,D:\Project\MusicSort\testing\voices\00105.mp3,1,voices,1,voices,True,0.2233831286430359,0.7766168713569641,0.7766168713569641
+lda,Shrinkage LDA,00106.mp3,D:\Project\MusicSort\testing\voices\00106.mp3,1,voices,1,voices,True,0.005377054214477539,0.9946229457855225,0.9946229457855225
+lda,Shrinkage LDA,00107.mp3,D:\Project\MusicSort\testing\voices\00107.mp3,1,voices,1,voices,True,0.3039540648460388,0.6960459351539612,0.6960459351539612
+lda,Shrinkage LDA,00108.mp3,D:\Project\MusicSort\testing\voices\00108.mp3,1,voices,1,voices,True,0.13541251420974731,0.8645874857902527,0.8645874857902527
+lda,Shrinkage LDA,00109.mp3,D:\Project\MusicSort\testing\voices\00109.mp3,1,voices,1,voices,True,0.38390469551086426,0.6160953044891357,0.6160953044891357
+lda,Shrinkage LDA,00110.mp3,D:\Project\MusicSort\testing\voices\00110.mp3,1,voices,1,voices,True,0.3033105134963989,0.6966894865036011,0.6966894865036011
+lda,Shrinkage LDA,00111.mp3,D:\Project\MusicSort\testing\voices\00111.mp3,1,voices,1,voices,True,0.06330525875091553,0.9366947412490845,0.9366947412490845
+lda,Shrinkage LDA,00112.mp3,D:\Project\MusicSort\testing\voices\00112.mp3,1,voices,0,un-voices,False,0.9473017454147339,0.052698224782943726,0.9473017454147339
+lda,Shrinkage LDA,00113.mp3,D:\Project\MusicSort\testing\voices\00113.mp3,1,voices,0,un-voices,False,0.8186957240104675,0.18130427598953247,0.8186957240104675
+lda,Shrinkage LDA,00114.mp3,D:\Project\MusicSort\testing\voices\00114.mp3,1,voices,0,un-voices,False,0.6888371706008911,0.3111628592014313,0.6888371706008911
+lda,Shrinkage LDA,00115.mp3,D:\Project\MusicSort\testing\voices\00115.mp3,1,voices,1,voices,True,0.47838616371154785,0.5216138362884521,0.5216138362884521
+lda,Shrinkage LDA,00116.mp3,D:\Project\MusicSort\testing\voices\00116.mp3,1,voices,1,voices,True,0.2154441475868225,0.7845558524131775,0.7845558524131775
+lda,Shrinkage LDA,00117.mp3,D:\Project\MusicSort\testing\voices\00117.mp3,1,voices,1,voices,True,0.23191463947296143,0.7680853605270386,0.7680853605270386
+lda,Shrinkage LDA,00118.mp3,D:\Project\MusicSort\testing\voices\00118.mp3,1,voices,1,voices,True,0.0755910873413086,0.9244089126586914,0.9244089126586914
+lda,Shrinkage LDA,00119.mp3,D:\Project\MusicSort\testing\voices\00119.mp3,1,voices,1,voices,True,0.01233816146850586,0.9876618385314941,0.9876618385314941
+lda,Shrinkage LDA,00120.mp3,D:\Project\MusicSort\testing\voices\00120.mp3,1,voices,1,voices,True,0.04436039924621582,0.9556396007537842,0.9556396007537842
+lda,Shrinkage LDA,00121.mp3,D:\Project\MusicSort\testing\voices\00121.mp3,1,voices,0,un-voices,False,0.7768909335136414,0.22310906648635864,0.7768909335136414
+lda,Shrinkage LDA,00122.mp3,D:\Project\MusicSort\testing\voices\00122.mp3,1,voices,0,un-voices,False,0.6968976259231567,0.30310237407684326,0.6968976259231567
+lda,Shrinkage LDA,00123.mp3,D:\Project\MusicSort\testing\voices\00123.mp3,1,voices,1,voices,True,0.35666394233703613,0.6433360576629639,0.6433360576629639
+lda,Shrinkage LDA,00124.mp3,D:\Project\MusicSort\testing\voices\00124.mp3,1,voices,1,voices,True,0.30106765031814575,0.6989323496818542,0.6989323496818542
+lda,Shrinkage LDA,00125.mp3,D:\Project\MusicSort\testing\voices\00125.mp3,1,voices,0,un-voices,False,0.6048581600189209,0.3951418697834015,0.6048581600189209
+lda,Shrinkage LDA,00126.mp3,D:\Project\MusicSort\testing\voices\00126.mp3,1,voices,1,voices,True,0.12174874544143677,0.8782512545585632,0.8782512545585632
+lda,Shrinkage LDA,00127.mp3,D:\Project\MusicSort\testing\voices\00127.mp3,1,voices,1,voices,True,0.2996402978897095,0.7003597021102905,0.7003597021102905
+lda,Shrinkage LDA,00128.mp3,D:\Project\MusicSort\testing\voices\00128.mp3,1,voices,1,voices,True,0.20907467603683472,0.7909253239631653,0.7909253239631653
+lda,Shrinkage LDA,00129.mp3,D:\Project\MusicSort\testing\voices\00129.mp3,1,voices,1,voices,True,0.09426742792129517,0.9057325720787048,0.9057325720787048
+lda,Shrinkage LDA,00130.mp3,D:\Project\MusicSort\testing\voices\00130.mp3,1,voices,0,un-voices,False,0.711281418800354,0.2887185513973236,0.711281418800354
+lda,Shrinkage LDA,00131.mp3,D:\Project\MusicSort\testing\voices\00131.mp3,1,voices,1,voices,True,0.23413336277008057,0.7658666372299194,0.7658666372299194
+lda,Shrinkage LDA,00132.mp3,D:\Project\MusicSort\testing\voices\00132.mp3,1,voices,1,voices,True,0.13140511512756348,0.8685948848724365,0.8685948848724365
+lda,Shrinkage LDA,00133.mp3,D:\Project\MusicSort\testing\voices\00133.mp3,1,voices,1,voices,True,0.37523871660232544,0.6247612833976746,0.6247612833976746
+lda,Shrinkage LDA,00134.mp3,D:\Project\MusicSort\testing\voices\00134.mp3,1,voices,1,voices,True,0.1706356406211853,0.8293643593788147,0.8293643593788147
+lda,Shrinkage LDA,00001.mp3,D:\Project\MusicSort\testing\un-voices\00001.mp3,0,un-voices,1,voices,False,0.32119786739349365,0.6788021326065063,0.6788021326065063
+lda,Shrinkage LDA,00002.mp3,D:\Project\MusicSort\testing\un-voices\00002.mp3,0,un-voices,1,voices,False,0.2094300389289856,0.7905699610710144,0.7905699610710144
+lda,Shrinkage LDA,00003.mp3,D:\Project\MusicSort\testing\un-voices\00003.mp3,0,un-voices,0,un-voices,True,0.7706723213195801,0.22932766377925873,0.7706723213195801
+lda,Shrinkage LDA,00004.mp3,D:\Project\MusicSort\testing\un-voices\00004.mp3,0,un-voices,0,un-voices,True,0.7324544191360474,0.26754555106163025,0.7324544191360474
+lda,Shrinkage LDA,00005.mp3,D:\Project\MusicSort\testing\un-voices\00005.mp3,0,un-voices,0,un-voices,True,0.857810914516449,0.14218907058238983,0.857810914516449
+lda,Shrinkage LDA,00006.mp3,D:\Project\MusicSort\testing\un-voices\00006.mp3,0,un-voices,0,un-voices,True,0.6655944585800171,0.3344055116176605,0.6655944585800171
+lda,Shrinkage LDA,00007.mp3,D:\Project\MusicSort\testing\un-voices\00007.mp3,0,un-voices,0,un-voices,True,0.5130277872085571,0.4869721829891205,0.5130277872085571
+lda,Shrinkage LDA,00008.mp3,D:\Project\MusicSort\testing\un-voices\00008.mp3,0,un-voices,0,un-voices,True,0.708620548248291,0.29137948155403137,0.708620548248291
+lda,Shrinkage LDA,00009.mp3,D:\Project\MusicSort\testing\un-voices\00009.mp3,0,un-voices,1,voices,False,0.17332178354263306,0.8266782164573669,0.8266782164573669
+lda,Shrinkage LDA,00010.mp3,D:\Project\MusicSort\testing\un-voices\00010.mp3,0,un-voices,0,un-voices,True,0.794037401676178,0.20596258342266083,0.794037401676178
+lda,Shrinkage LDA,00011.mp3,D:\Project\MusicSort\testing\un-voices\00011.mp3,0,un-voices,0,un-voices,True,0.5682721734046936,0.4317278265953064,0.5682721734046936
+lda,Shrinkage LDA,00012.mp3,D:\Project\MusicSort\testing\un-voices\00012.mp3,0,un-voices,0,un-voices,True,0.6060488224029541,0.3939512073993683,0.6060488224029541
+lda,Shrinkage LDA,00013.mp3,D:\Project\MusicSort\testing\un-voices\00013.mp3,0,un-voices,0,un-voices,True,0.7415627241134644,0.25843727588653564,0.7415627241134644
+lda,Shrinkage LDA,00014.mp3,D:\Project\MusicSort\testing\un-voices\00014.mp3,0,un-voices,1,voices,False,0.4883601665496826,0.5116398334503174,0.5116398334503174
+lda,Shrinkage LDA,00015.mp3,D:\Project\MusicSort\testing\un-voices\00015.mp3,0,un-voices,1,voices,False,0.4883601665496826,0.5116398334503174,0.5116398334503174
+lda,Shrinkage LDA,00016.mp3,D:\Project\MusicSort\testing\un-voices\00016.mp3,0,un-voices,0,un-voices,True,0.7205196619033813,0.27948033809661865,0.7205196619033813
+lda,Shrinkage LDA,00017.mp3,D:\Project\MusicSort\testing\un-voices\00017.mp3,0,un-voices,0,un-voices,True,0.7205196619033813,0.27948033809661865,0.7205196619033813
+lda,Shrinkage LDA,00018.mp3,D:\Project\MusicSort\testing\un-voices\00018.mp3,0,un-voices,1,voices,False,0.26802682876586914,0.7319731712341309,0.7319731712341309
+lda,Shrinkage LDA,00019.mp3,D:\Project\MusicSort\testing\un-voices\00019.mp3,0,un-voices,0,un-voices,True,0.6669321060180664,0.333067923784256,0.6669321060180664
+lda,Shrinkage LDA,00020.mp3,D:\Project\MusicSort\testing\un-voices\00020.mp3,0,un-voices,0,un-voices,True,0.8904483914375305,0.10955162346363068,0.8904483914375305
+lda,Shrinkage LDA,00021.mp3,D:\Project\MusicSort\testing\un-voices\00021.mp3,0,un-voices,0,un-voices,True,0.90931636095047,0.09068361669778824,0.90931636095047
+lda,Shrinkage LDA,00022.mp3,D:\Project\MusicSort\testing\un-voices\00022.mp3,0,un-voices,0,un-voices,True,0.9628515839576721,0.03714842349290848,0.9628515839576721
+lda,Shrinkage LDA,00023.mp3,D:\Project\MusicSort\testing\un-voices\00023.mp3,0,un-voices,0,un-voices,True,0.5449889302253723,0.4550110697746277,0.5449889302253723
+lda,Shrinkage LDA,00024.mp3,D:\Project\MusicSort\testing\un-voices\00024.mp3,0,un-voices,0,un-voices,True,0.5418900847434998,0.45810991525650024,0.5418900847434998
+lda,Shrinkage LDA,00025.mp3,D:\Project\MusicSort\testing\un-voices\00025.mp3,0,un-voices,0,un-voices,True,0.5418900847434998,0.45810991525650024,0.5418900847434998
+lda,Shrinkage LDA,00026.mp3,D:\Project\MusicSort\testing\un-voices\00026.mp3,0,un-voices,0,un-voices,True,0.7223321199417114,0.2776678502559662,0.7223321199417114
+lda,Shrinkage LDA,00027.mp3,D:\Project\MusicSort\testing\un-voices\00027.mp3,0,un-voices,0,un-voices,True,0.8102719187736511,0.18972806632518768,0.8102719187736511
+lda,Shrinkage LDA,00028.mp3,D:\Project\MusicSort\testing\un-voices\00028.mp3,0,un-voices,0,un-voices,True,0.8102719187736511,0.18972806632518768,0.8102719187736511
+lda,Shrinkage LDA,00029.mp3,D:\Project\MusicSort\testing\un-voices\00029.mp3,0,un-voices,0,un-voices,True,0.8491902351379395,0.15080974996089935,0.8491902351379395
+lda,Shrinkage LDA,00030.mp3,D:\Project\MusicSort\testing\un-voices\00030.mp3,0,un-voices,1,voices,False,0.46821045875549316,0.5317895412445068,0.5317895412445068
+lda,Shrinkage LDA,00031.mp3,D:\Project\MusicSort\testing\un-voices\00031.mp3,0,un-voices,0,un-voices,True,0.9692326784133911,0.030767302960157394,0.9692326784133911
+lda,Shrinkage LDA,00032.mp3,D:\Project\MusicSort\testing\un-voices\00032.mp3,0,un-voices,0,un-voices,True,0.5155556201934814,0.48444437980651855,0.5155556201934814
+lda,Shrinkage LDA,00033.mp3,D:\Project\MusicSort\testing\un-voices\00033.mp3,0,un-voices,0,un-voices,True,0.6604347825050354,0.3395652174949646,0.6604347825050354
+lda,Shrinkage LDA,00034.mp3,D:\Project\MusicSort\testing\un-voices\00034.mp3,0,un-voices,0,un-voices,True,0.56047523021698,0.43952476978302,0.56047523021698
+lda,Shrinkage LDA,00035.mp3,D:\Project\MusicSort\testing\un-voices\00035.mp3,0,un-voices,0,un-voices,True,0.5794292688369751,0.4205707311630249,0.5794292688369751
+lda,Shrinkage LDA,00036.mp3,D:\Project\MusicSort\testing\un-voices\00036.mp3,0,un-voices,1,voices,False,0.3951573371887207,0.6048426628112793,0.6048426628112793
+lda,Shrinkage LDA,00037.mp3,D:\Project\MusicSort\testing\un-voices\00037.mp3,0,un-voices,0,un-voices,True,0.6717783808708191,0.3282216191291809,0.6717783808708191
+lda,Shrinkage LDA,00038.mp3,D:\Project\MusicSort\testing\un-voices\00038.mp3,0,un-voices,0,un-voices,True,0.663515031337738,0.33648496866226196,0.663515031337738
+lda,Shrinkage LDA,00039.mp3,D:\Project\MusicSort\testing\un-voices\00039.mp3,0,un-voices,0,un-voices,True,0.7951077818870544,0.20489220321178436,0.7951077818870544
+lda,Shrinkage LDA,00040.mp3,D:\Project\MusicSort\testing\un-voices\00040.mp3,0,un-voices,0,un-voices,True,0.7363523244857788,0.2636476457118988,0.7363523244857788
+lda,Shrinkage LDA,00041.mp3,D:\Project\MusicSort\testing\un-voices\00041.mp3,0,un-voices,0,un-voices,True,0.6859002113342285,0.3140997886657715,0.6859002113342285
+lda,Shrinkage LDA,00042.mp3,D:\Project\MusicSort\testing\un-voices\00042.mp3,0,un-voices,0,un-voices,True,0.9262762069702148,0.07372381538152695,0.9262762069702148
+lda,Shrinkage LDA,00043.mp3,D:\Project\MusicSort\testing\un-voices\00043.mp3,0,un-voices,0,un-voices,True,0.553803563117981,0.44619646668434143,0.553803563117981
+lda,Shrinkage LDA,00044.mp3,D:\Project\MusicSort\testing\un-voices\00044.mp3,0,un-voices,0,un-voices,True,0.5581952333450317,0.44180479645729065,0.5581952333450317
+lda,Shrinkage LDA,00045.mp3,D:\Project\MusicSort\testing\un-voices\00045.mp3,0,un-voices,1,voices,False,0.4827743172645569,0.5172256827354431,0.5172256827354431
+lda,Shrinkage LDA,00046.mp3,D:\Project\MusicSort\testing\un-voices\00046.mp3,0,un-voices,0,un-voices,True,0.7074007987976074,0.29259923100471497,0.7074007987976074
+lda,Shrinkage LDA,00047.mp3,D:\Project\MusicSort\testing\un-voices\00047.mp3,0,un-voices,0,un-voices,True,0.8208533525466919,0.1791466474533081,0.8208533525466919
+lda,Shrinkage LDA,00048.mp3,D:\Project\MusicSort\testing\un-voices\00048.mp3,0,un-voices,0,un-voices,True,0.8692306280136108,0.13076934218406677,0.8692306280136108
+lda,Shrinkage LDA,00049.mp3,D:\Project\MusicSort\testing\un-voices\00049.mp3,0,un-voices,0,un-voices,True,0.9422467947006226,0.05775318667292595,0.9422467947006226
+lda,Shrinkage LDA,00050.mp3,D:\Project\MusicSort\testing\un-voices\00050.mp3,0,un-voices,0,un-voices,True,0.921428918838501,0.07857109606266022,0.921428918838501
+lda,Shrinkage LDA,00051.mp3,D:\Project\MusicSort\testing\un-voices\00051.mp3,0,un-voices,0,un-voices,True,0.8073433041572571,0.19265669584274292,0.8073433041572571
+lda,Shrinkage LDA,00052.mp3,D:\Project\MusicSort\testing\un-voices\00052.mp3,0,un-voices,0,un-voices,True,0.5594669580459595,0.4405330717563629,0.5594669580459595
+lda,Shrinkage LDA,00053.mp3,D:\Project\MusicSort\testing\un-voices\00053.mp3,0,un-voices,0,un-voices,True,0.9423638582229614,0.057636164128780365,0.9423638582229614
+lda,Shrinkage LDA,00054.mp3,D:\Project\MusicSort\testing\un-voices\00054.mp3,0,un-voices,0,un-voices,True,0.6264587640762329,0.3735412359237671,0.6264587640762329
+lda,Shrinkage LDA,00055.mp3,D:\Project\MusicSort\testing\un-voices\00055.mp3,0,un-voices,0,un-voices,True,0.9229451417922974,0.07705487310886383,0.9229451417922974
+lda,Shrinkage LDA,00056.mp3,D:\Project\MusicSort\testing\un-voices\00056.mp3,0,un-voices,0,un-voices,True,0.8830868005752563,0.11691322177648544,0.8830868005752563
+lda,Shrinkage LDA,00057.mp3,D:\Project\MusicSort\testing\un-voices\00057.mp3,0,un-voices,0,un-voices,True,0.8277362585067749,0.1722637563943863,0.8277362585067749
+lda,Shrinkage LDA,00058.mp3,D:\Project\MusicSort\testing\un-voices\00058.mp3,0,un-voices,0,un-voices,True,0.8167849779129028,0.18321500718593597,0.8167849779129028
+lda,Shrinkage LDA,00059.mp3,D:\Project\MusicSort\testing\un-voices\00059.mp3,0,un-voices,0,un-voices,True,0.8390659093856812,0.16093412041664124,0.8390659093856812
+lda,Shrinkage LDA,00060.mp3,D:\Project\MusicSort\testing\un-voices\00060.mp3,0,un-voices,1,voices,False,0.325628399848938,0.674371600151062,0.674371600151062
+lda,Shrinkage LDA,00061.mp3,D:\Project\MusicSort\testing\un-voices\00061.mp3,0,un-voices,0,un-voices,True,0.9060881733894348,0.09391181915998459,0.9060881733894348
+lda,Shrinkage LDA,00062.mp3,D:\Project\MusicSort\testing\un-voices\00062.mp3,0,un-voices,0,un-voices,True,0.9851795434951782,0.014820456504821777,0.9851795434951782
+lda,Shrinkage LDA,00063.mp3,D:\Project\MusicSort\testing\un-voices\00063.mp3,0,un-voices,0,un-voices,True,0.6345229148864746,0.365477055311203,0.6345229148864746
+lda,Shrinkage LDA,00064.mp3,D:\Project\MusicSort\testing\un-voices\00064.mp3,0,un-voices,0,un-voices,True,0.8547490835189819,0.14525091648101807,0.8547490835189819
+lda,Shrinkage LDA,00065.mp3,D:\Project\MusicSort\testing\un-voices\00065.mp3,0,un-voices,0,un-voices,True,0.8807166218757629,0.11928340047597885,0.8807166218757629
+lda,Shrinkage LDA,00066.mp3,D:\Project\MusicSort\testing\un-voices\00066.mp3,0,un-voices,0,un-voices,True,0.929574728012085,0.07042524963617325,0.929574728012085
+lda,Shrinkage LDA,00067.mp3,D:\Project\MusicSort\testing\un-voices\00067.mp3,0,un-voices,0,un-voices,True,0.9162704348564148,0.08372955769300461,0.9162704348564148
+lda,Shrinkage LDA,00068.mp3,D:\Project\MusicSort\testing\un-voices\00068.mp3,0,un-voices,0,un-voices,True,0.8863807916641235,0.11361923068761826,0.8863807916641235
+lda,Shrinkage LDA,00069.mp3,D:\Project\MusicSort\testing\un-voices\00069.mp3,0,un-voices,0,un-voices,True,0.9180265069007874,0.08197347074747086,0.9180265069007874
+lda,Shrinkage LDA,00070.mp3,D:\Project\MusicSort\testing\un-voices\00070.mp3,0,un-voices,0,un-voices,True,0.6103987693786621,0.3896012008190155,0.6103987693786621
+lda,Shrinkage LDA,00071.mp3,D:\Project\MusicSort\testing\un-voices\00071.mp3,0,un-voices,0,un-voices,True,0.9741133451461792,0.025886647403240204,0.9741133451461792
+lda,Shrinkage LDA,00072.mp3,D:\Project\MusicSort\testing\un-voices\00072.mp3,0,un-voices,0,un-voices,True,0.732176661491394,0.26782336831092834,0.732176661491394
+lda,Shrinkage LDA,00073.mp3,D:\Project\MusicSort\testing\un-voices\00073.mp3,0,un-voices,0,un-voices,True,0.9833212494850159,0.01667872816324234,0.9833212494850159
+lda,Shrinkage LDA,00074.mp3,D:\Project\MusicSort\testing\un-voices\00074.mp3,0,un-voices,0,un-voices,True,0.9596133232116699,0.04038667678833008,0.9596133232116699
+lda,Shrinkage LDA,00075.mp3,D:\Project\MusicSort\testing\un-voices\00075.mp3,0,un-voices,0,un-voices,True,0.8126906752586365,0.18730933964252472,0.8126906752586365
+lda,Shrinkage LDA,00076.mp3,D:\Project\MusicSort\testing\un-voices\00076.mp3,0,un-voices,0,un-voices,True,0.9771661758422852,0.022833798080682755,0.9771661758422852
+lda,Shrinkage LDA,00077.mp3,D:\Project\MusicSort\testing\un-voices\00077.mp3,0,un-voices,0,un-voices,True,0.9532811641693115,0.04671882092952728,0.9532811641693115
+lda,Shrinkage LDA,00078.mp3,D:\Project\MusicSort\testing\un-voices\00078.mp3,0,un-voices,0,un-voices,True,0.974510133266449,0.025489863008260727,0.974510133266449
+lda,Shrinkage LDA,00079.mp3,D:\Project\MusicSort\testing\un-voices\00079.mp3,0,un-voices,0,un-voices,True,0.9343624711036682,0.06563754379749298,0.9343624711036682
+lda,Shrinkage LDA,00080.mp3,D:\Project\MusicSort\testing\un-voices\00080.mp3,0,un-voices,0,un-voices,True,0.7207083702087402,0.27929165959358215,0.7207083702087402
+lda,Shrinkage LDA,00081.mp3,D:\Project\MusicSort\testing\un-voices\00081.mp3,0,un-voices,0,un-voices,True,0.7570933699607849,0.24290664494037628,0.7570933699607849
+lda,Shrinkage LDA,00082.mp3,D:\Project\MusicSort\testing\un-voices\00082.mp3,0,un-voices,0,un-voices,True,0.691852331161499,0.3081476390361786,0.691852331161499
+lda,Shrinkage LDA,00083.mp3,D:\Project\MusicSort\testing\un-voices\00083.mp3,0,un-voices,0,un-voices,True,0.9701359272003174,0.029864097014069557,0.9701359272003174
+lda,Shrinkage LDA,00084.mp3,D:\Project\MusicSort\testing\un-voices\00084.mp3,0,un-voices,0,un-voices,True,0.9420198202133179,0.05798018351197243,0.9420198202133179
+lda,Shrinkage LDA,00085.mp3,D:\Project\MusicSort\testing\un-voices\00085.mp3,0,un-voices,0,un-voices,True,0.894661009311676,0.10533899068832397,0.894661009311676
+lda,Shrinkage LDA,00086.mp3,D:\Project\MusicSort\testing\un-voices\00086.mp3,0,un-voices,0,un-voices,True,0.9277558922767639,0.07224409282207489,0.9277558922767639
+lda,Shrinkage LDA,00087.mp3,D:\Project\MusicSort\testing\un-voices\00087.mp3,0,un-voices,0,un-voices,True,0.9282093048095703,0.0717906802892685,0.9282093048095703
+lda,Shrinkage LDA,00088.mp3,D:\Project\MusicSort\testing\un-voices\00088.mp3,0,un-voices,0,un-voices,True,0.9859824776649475,0.014017532579600811,0.9859824776649475
+lda,Shrinkage LDA,00089.mp3,D:\Project\MusicSort\testing\un-voices\00089.mp3,0,un-voices,0,un-voices,True,0.8788849115371704,0.12111509591341019,0.8788849115371704
+lda,Shrinkage LDA,00090.mp3,D:\Project\MusicSort\testing\un-voices\00090.mp3,0,un-voices,1,voices,False,0.2757570147514343,0.7242429852485657,0.7242429852485657
+lda,Shrinkage LDA,00091.mp3,D:\Project\MusicSort\testing\un-voices\00091.mp3,0,un-voices,0,un-voices,True,0.9441118836402893,0.05588814243674278,0.9441118836402893
+lda,Shrinkage LDA,00092.mp3,D:\Project\MusicSort\testing\un-voices\00092.mp3,0,un-voices,0,un-voices,True,0.9021130204200745,0.09788700193166733,0.9021130204200745
+lda,Shrinkage LDA,00093.mp3,D:\Project\MusicSort\testing\un-voices\00093.mp3,0,un-voices,0,un-voices,True,0.6388759613037109,0.36112403869628906,0.6388759613037109
+lda,Shrinkage LDA,00094.mp3,D:\Project\MusicSort\testing\un-voices\00094.mp3,0,un-voices,0,un-voices,True,0.9522417783737183,0.04775819927453995,0.9522417783737183
+lda,Shrinkage LDA,00095.mp3,D:\Project\MusicSort\testing\un-voices\00095.mp3,0,un-voices,0,un-voices,True,0.9808267951011658,0.01917319931089878,0.9808267951011658
+lda,Shrinkage LDA,00096.mp3,D:\Project\MusicSort\testing\un-voices\00096.mp3,0,un-voices,0,un-voices,True,0.8204670548439026,0.1795329600572586,0.8204670548439026
+lda,Shrinkage LDA,00097.mp3,D:\Project\MusicSort\testing\un-voices\00097.mp3,0,un-voices,0,un-voices,True,0.9865822792053223,0.013417740352451801,0.9865822792053223
+lda,Shrinkage LDA,00098.mp3,D:\Project\MusicSort\testing\un-voices\00098.mp3,0,un-voices,0,un-voices,True,0.9539458155632019,0.046054188162088394,0.9539458155632019

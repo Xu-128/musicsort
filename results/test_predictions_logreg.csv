@@ -1,101 +1,233 @@
-filename,file_path,true_label,predicted_label,correct,prob_un_voice,prob_voice,confidence,model
-Al James - Schoolboy Facination.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Al James - Schoolboy Facination.stem_vocals.mp3,voices,voices,True,1.1166646046723017e-06,0.9999988833353953,0.9999988833353953,logreg
-AM Contra - Heart Peripheral.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\AM Contra - Heart Peripheral.stem_vocals.mp3,voices,voices,True,0.0007345984479140144,0.999265401552086,0.999265401552086,logreg
-Angels In Amplifiers - I'm Alright.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Angels In Amplifiers - I'm Alright.stem_vocals.mp3,voices,voices,True,0.00010106214866512087,0.9998989378513349,0.9998989378513349,logreg
-Arise - Run Run Run.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Arise - Run Run Run.stem_vocals.mp3,voices,voices,True,0.0016605494718577862,0.9983394505281422,0.9983394505281422,logreg
-Ben Carrigan - We'll Talk About It All Tonight.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Ben Carrigan - We'll Talk About It All Tonight.stem_vocals.mp3,voices,voices,True,0.0017295800970809072,0.9982704199029191,0.9982704199029191,logreg
-BKS - Bulldozer.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\BKS - Bulldozer.stem_vocals.mp3,voices,voices,True,0.014462860788145515,0.9855371392118545,0.9855371392118545,logreg
-BKS - Too Much.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\BKS - Too Much.stem_vocals.mp3,voices,voices,True,8.943498172220288e-05,0.9999105650182778,0.9999105650182778,logreg
-Bobby Nobody - Stitch Up.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Bobby Nobody - Stitch Up.stem_vocals.mp3,voices,voices,True,4.9325899529328865e-06,0.9999950674100471,0.9999950674100471,logreg
-Buitraker - Revo X.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Buitraker - Revo X.stem_vocals.mp3,voices,voices,True,0.0007772837109525366,0.9992227162890475,0.9992227162890475,logreg
-Carlos Gonzalez - A Place For Us.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Carlos Gonzalez - A Place For Us.stem_vocals.mp3,voices,voices,True,0.0003548425541907152,0.9996451574458093,0.9996451574458093,logreg
-Cristina Vane - So Easy.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Cristina Vane - So Easy.stem_vocals.mp3,voices,voices,True,0.0009096360207507814,0.9990903639792492,0.9990903639792492,logreg
-Detsky Sad - Walkie Talkie.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Detsky Sad - Walkie Talkie.stem_vocals.mp3,voices,voices,True,1.8382036793829215e-06,0.9999981617963206,0.9999981617963206,logreg
-Enda Reilly - Cur An Long Ag Seol.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Enda Reilly - Cur An Long Ag Seol.stem_vocals.mp3,voices,voices,True,0.0006595835247528159,0.9993404164752472,0.9993404164752472,logreg
-Forkupines - Semantics.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Forkupines - Semantics.stem_vocals.mp3,voices,voices,True,0.06780131535548861,0.9321986846445114,0.9321986846445114,logreg
-Georgia Wonder - Siren.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Georgia Wonder - Siren.stem_vocals.mp3,voices,voices,True,7.214477204897651e-05,0.999927855227951,0.999927855227951,logreg
-Girls Under Glass - We Feel Alright.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Girls Under Glass - We Feel Alright.stem_vocals.mp3,voices,voices,True,0.0001428813465907952,0.9998571186534092,0.9998571186534092,logreg
-Hollow Ground - Ill Fate.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Hollow Ground - Ill Fate.stem_vocals.mp3,voices,voices,True,0.4948231283597484,0.5051768716402516,0.5051768716402516,logreg
-James Elder & Mark M Thompson - The English Actor.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\James Elder & Mark M Thompson - The English Actor.stem_vocals.mp3,voices,voices,True,4.4529449446994995e-05,0.999955470550553,0.999955470550553,logreg
-Juliet's Rescue - Heartbeats.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Juliet's Rescue - Heartbeats.stem_vocals.mp3,voices,voices,True,1.2734222765820036e-05,0.9999872657772342,0.9999872657772342,logreg
-Little Chicago's Finest - My Own.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Little Chicago's Finest - My Own.stem_vocals.mp3,voices,voices,True,3.046943363038679e-05,0.9999695305663696,0.9999695305663696,logreg
-Louis Cressy Band - Good Time.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Louis Cressy Band - Good Time.stem_vocals.mp3,voices,voices,True,2.3865260235234054e-05,0.9999761347397648,0.9999761347397648,logreg
-Lyndsey Ollard - Catching Up.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Lyndsey Ollard - Catching Up.stem_vocals.mp3,voices,voices,True,3.59210721410097e-05,0.999964078927859,0.999964078927859,logreg
-M.E.R.C. Music - Knockout.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\M.E.R.C. Music - Knockout.stem_vocals.mp3,voices,voices,True,1.397868986019457e-05,0.9999860213101398,0.9999860213101398,logreg
-Moosmusic - Big Dummy Shake.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Moosmusic - Big Dummy Shake.stem_vocals.mp3,voices,voices,True,0.0002350838916321818,0.9997649161083678,0.9997649161083678,logreg
-Motor Tapes - Shore.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Motor Tapes - Shore.stem_vocals.mp3,voices,voices,True,0.006164472936431964,0.993835527063568,0.993835527063568,logreg
-Mu - Too Bright.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Mu - Too Bright.stem_vocals.mp3,voices,voices,True,0.008319465941196036,0.991680534058804,0.991680534058804,logreg
-Nerve 9 - Pray For The Rain.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Nerve 9 - Pray For The Rain.stem_vocals.mp3,voices,voices,True,4.929951861598614e-05,0.999950700481384,0.999950700481384,logreg
-PR - Happy Daze.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\PR - Happy Daze.stem_vocals.mp3,voices,voices,True,0.2497272542981125,0.7502727457018875,0.7502727457018875,logreg
-PR - Oh No.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\PR - Oh No.stem_vocals.mp3,voices,un-voices,False,0.779328504541565,0.22067149545843506,0.779328504541565,logreg
-Punkdisco - Oral Hygiene.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Punkdisco - Oral Hygiene.stem_vocals.mp3,voices,voices,True,0.003575741794648035,0.996424258205352,0.996424258205352,logreg
-Raft Monk - Tiring.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Raft Monk - Tiring.stem_vocals.mp3,voices,voices,True,0.001956423480533598,0.9980435765194664,0.9980435765194664,logreg
-Sambasevam Shanmugam - Kaathaadi.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Sambasevam Shanmugam - Kaathaadi.stem_vocals.mp3,voices,voices,True,0.0011693361319123907,0.9988306638680876,0.9988306638680876,logreg
-Secretariat - Borderline.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Secretariat - Borderline.stem_vocals.mp3,voices,voices,True,0.0007426674731465521,0.9992573325268534,0.9992573325268534,logreg
-Secretariat - Over The Top.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Secretariat - Over The Top.stem_vocals.mp3,voices,voices,True,5.785514605338715e-05,0.9999421448539466,0.9999421448539466,logreg
-Side Effects Project - Sing With Me.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Side Effects Project - Sing With Me.stem_vocals.mp3,voices,voices,True,3.205554488516782e-09,0.9999999967944455,0.9999999967944455,logreg
-Signe Jakobsen - What Have You Done To Me.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Signe Jakobsen - What Have You Done To Me.stem_vocals.mp3,voices,voices,True,3.435331266676833e-06,0.9999965646687333,0.9999965646687333,logreg
-Skelpolu - Resurrection.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Skelpolu - Resurrection.stem_vocals.mp3,voices,voices,True,0.015179970041599433,0.9848200299584006,0.9848200299584006,logreg
-Speak Softly - Broken Man.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Speak Softly - Broken Man.stem_vocals.mp3,voices,voices,True,0.27434801372501205,0.725651986274988,0.725651986274988,logreg
-Speak Softly - Like Horses.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Speak Softly - Like Horses.stem_vocals.mp3,voices,voices,True,0.005373252298616182,0.9946267477013838,0.9946267477013838,logreg
-The Doppler Shift - Atrophy.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\The Doppler Shift - Atrophy.stem_vocals.mp3,voices,voices,True,0.016225603654936638,0.9837743963450634,0.9837743963450634,logreg
-The Easton Ellises (Baumi) - SDRNR.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\The Easton Ellises (Baumi) - SDRNR.stem_vocals.mp3,voices,voices,True,0.0003906207270512052,0.9996093792729488,0.9996093792729488,logreg
-The Easton Ellises - Falcon 69.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\The Easton Ellises - Falcon 69.stem_vocals.mp3,voices,voices,True,0.005032906466183151,0.9949670935338168,0.9949670935338168,logreg
-The Long Wait - Dark Horses.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\The Long Wait - Dark Horses.stem_vocals.mp3,voices,voices,True,0.000519951283332043,0.999480048716668,0.999480048716668,logreg
-The Mountaineering Club - Mallory.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\The Mountaineering Club - Mallory.stem_vocals.mp3,voices,voices,True,0.01155939654788285,0.9884406034521172,0.9884406034521172,logreg
-The Sunshine Garcia Band - For I Am The Moon.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\The Sunshine Garcia Band - For I Am The Moon.stem_vocals.mp3,voices,voices,True,2.0657532134871204e-06,0.9999979342467865,0.9999979342467865,logreg
-Timboz - Pony.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Timboz - Pony.stem_vocals.mp3,voices,voices,True,0.21851398045294979,0.7814860195470502,0.7814860195470502,logreg
-Tom McKenzie - Directions.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Tom McKenzie - Directions.stem_vocals.mp3,voices,voices,True,0.0004460282509902713,0.9995539717490097,0.9995539717490097,logreg
-Triviul feat. The Fiend - Widow.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Triviul feat. The Fiend - Widow.stem_vocals.mp3,voices,voices,True,1.1528442498076608e-05,0.9999884715575019,0.9999884715575019,logreg
-We Fell From The Sky - Not You.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\We Fell From The Sky - Not You.stem_vocals.mp3,voices,voices,True,0.0021459285645214488,0.9978540714354786,0.9978540714354786,logreg
-Zeno - Signs.stem_vocals.mp3,D:\Project\MusicSort\testing\voices\Zeno - Signs.stem_vocals.mp3,voices,voices,True,6.307852067122255e-06,0.9999936921479329,0.9999936921479329,logreg
-Al James - Schoolboy Facination.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Al James - Schoolboy Facination.stem_unvoice.mp3,un-voices,un-voices,True,0.9895052625911237,0.010494737408876294,0.9895052625911237,logreg
-AM Contra - Heart Peripheral.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\AM Contra - Heart Peripheral.stem_unvoice.mp3,un-voices,un-voices,True,0.9974060277357835,0.0025939722642164937,0.9974060277357835,logreg
-Angels In Amplifiers - I'm Alright.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Angels In Amplifiers - I'm Alright.stem_unvoice.mp3,un-voices,un-voices,True,0.9235062125805928,0.07649378741940713,0.9235062125805928,logreg
-Arise - Run Run Run.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Arise - Run Run Run.stem_unvoice.mp3,un-voices,un-voices,True,0.9451640924475935,0.054835907552406506,0.9451640924475935,logreg
-Ben Carrigan - We'll Talk About It All Tonight.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Ben Carrigan - We'll Talk About It All Tonight.stem_unvoice.mp3,un-voices,un-voices,True,0.9997596988585564,0.00024030114144354096,0.9997596988585564,logreg
-BKS - Bulldozer.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\BKS - Bulldozer.stem_unvoice.mp3,un-voices,un-voices,True,0.9782513735100888,0.021748626489911188,0.9782513735100888,logreg
-BKS - Too Much.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\BKS - Too Much.stem_unvoice.mp3,un-voices,un-voices,True,0.9995753484386757,0.0004246515613242766,0.9995753484386757,logreg
-Bobby Nobody - Stitch Up.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Bobby Nobody - Stitch Up.stem_unvoice.mp3,un-voices,un-voices,True,0.9999694178352,3.058216480004034e-05,0.9999694178352,logreg
-Buitraker - Revo X.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Buitraker - Revo X.stem_unvoice.mp3,un-voices,un-voices,True,0.9692939300766465,0.030706069923353466,0.9692939300766465,logreg
-Carlos Gonzalez - A Place For Us.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Carlos Gonzalez - A Place For Us.stem_unvoice.mp3,un-voices,un-voices,True,0.9995765031717242,0.0004234968282758083,0.9995765031717242,logreg
-Cristina Vane - So Easy.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Cristina Vane - So Easy.stem_unvoice.mp3,un-voices,un-voices,True,0.9992001211307389,0.0007998788692611216,0.9992001211307389,logreg
-Detsky Sad - Walkie Talkie.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Detsky Sad - Walkie Talkie.stem_unvoice.mp3,un-voices,voices,False,0.0008397688214339949,0.999160231178566,0.999160231178566,logreg
-Enda Reilly - Cur An Long Ag Seol.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Enda Reilly - Cur An Long Ag Seol.stem_unvoice.mp3,un-voices,un-voices,True,0.99919835422121,0.0008016457787900942,0.99919835422121,logreg
-Forkupines - Semantics.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Forkupines - Semantics.stem_unvoice.mp3,un-voices,un-voices,True,0.9999885842131742,1.1415786825879704e-05,0.9999885842131742,logreg
-Georgia Wonder - Siren.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Georgia Wonder - Siren.stem_unvoice.mp3,un-voices,un-voices,True,0.5287249714308226,0.47127502856917736,0.5287249714308226,logreg
-Girls Under Glass - We Feel Alright.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Girls Under Glass - We Feel Alright.stem_unvoice.mp3,un-voices,un-voices,True,0.9867063948572223,0.013293605142777661,0.9867063948572223,logreg
-Hollow Ground - Ill Fate.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Hollow Ground - Ill Fate.stem_unvoice.mp3,un-voices,un-voices,True,0.9999873058657575,1.2694134242530868e-05,0.9999873058657575,logreg
-James Elder & Mark M Thompson - The English Actor.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\James Elder & Mark M Thompson - The English Actor.stem_unvoice.mp3,un-voices,un-voices,True,0.999093743768437,0.0009062562315630516,0.999093743768437,logreg
-Juliet's Rescue - Heartbeats.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Juliet's Rescue - Heartbeats.stem_unvoice.mp3,un-voices,un-voices,True,0.993591634550447,0.006408365449553056,0.993591634550447,logreg
-Little Chicago's Finest - My Own.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Little Chicago's Finest - My Own.stem_unvoice.mp3,un-voices,un-voices,True,0.999998434793027,1.5652069730170176e-06,0.999998434793027,logreg
-Louis Cressy Band - Good Time.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Louis Cressy Band - Good Time.stem_unvoice.mp3,un-voices,un-voices,True,0.9982971684893426,0.0017028315106573798,0.9982971684893426,logreg
-Lyndsey Ollard - Catching Up.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Lyndsey Ollard - Catching Up.stem_unvoice.mp3,un-voices,un-voices,True,0.9998569034338869,0.0001430965661131213,0.9998569034338869,logreg
-M.E.R.C. Music - Knockout.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\M.E.R.C. Music - Knockout.stem_unvoice.mp3,un-voices,un-voices,True,0.9952182313159236,0.0047817686840764114,0.9952182313159236,logreg
-Moosmusic - Big Dummy Shake.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Moosmusic - Big Dummy Shake.stem_unvoice.mp3,un-voices,un-voices,True,0.9894194063851763,0.01058059361482361,0.9894194063851763,logreg
-Motor Tapes - Shore.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Motor Tapes - Shore.stem_unvoice.mp3,un-voices,un-voices,True,0.9999801091126345,1.9890887365493796e-05,0.9999801091126345,logreg
-Mu - Too Bright.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Mu - Too Bright.stem_unvoice.mp3,un-voices,un-voices,True,0.9994609133684635,0.0005390866315364769,0.9994609133684635,logreg
-Nerve 9 - Pray For The Rain.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Nerve 9 - Pray For The Rain.stem_unvoice.mp3,un-voices,un-voices,True,0.99967985596615,0.000320144033849987,0.99967985596615,logreg
-PR - Happy Daze.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\PR - Happy Daze.stem_unvoice.mp3,un-voices,un-voices,True,0.9943905440867502,0.005609455913249779,0.9943905440867502,logreg
-PR - Oh No.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\PR - Oh No.stem_unvoice.mp3,un-voices,un-voices,True,0.9997977862197834,0.00020221378021658033,0.9997977862197834,logreg
-Punkdisco - Oral Hygiene.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Punkdisco - Oral Hygiene.stem_unvoice.mp3,un-voices,un-voices,True,0.9999602113211932,3.978867880679095e-05,0.9999602113211932,logreg
-Raft Monk - Tiring.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Raft Monk - Tiring.stem_unvoice.mp3,un-voices,un-voices,True,0.9968514164110793,0.0031485835889207025,0.9968514164110793,logreg
-Sambasevam Shanmugam - Kaathaadi.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Sambasevam Shanmugam - Kaathaadi.stem_unvoice.mp3,un-voices,un-voices,True,0.974872895790193,0.025127104209807027,0.974872895790193,logreg
-Secretariat - Borderline.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Secretariat - Borderline.stem_unvoice.mp3,un-voices,un-voices,True,0.9505217845993906,0.049478215400609336,0.9505217845993906,logreg
-Secretariat - Over The Top.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Secretariat - Over The Top.stem_unvoice.mp3,un-voices,un-voices,True,0.9967454292361196,0.0032545707638803713,0.9967454292361196,logreg
-Side Effects Project - Sing With Me.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Side Effects Project - Sing With Me.stem_unvoice.mp3,un-voices,un-voices,True,0.9999426231712364,5.737682876355617e-05,0.9999426231712364,logreg
-Signe Jakobsen - What Have You Done To Me.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Signe Jakobsen - What Have You Done To Me.stem_unvoice.mp3,un-voices,un-voices,True,0.9999517872147804,4.8212785219567616e-05,0.9999517872147804,logreg
-Skelpolu - Resurrection.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Skelpolu - Resurrection.stem_unvoice.mp3,un-voices,un-voices,True,0.9357987304803392,0.0642012695196608,0.9357987304803392,logreg
-Speak Softly - Broken Man.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Speak Softly - Broken Man.stem_unvoice.mp3,un-voices,un-voices,True,0.999975317297994,2.4682702005944307e-05,0.999975317297994,logreg
-Speak Softly - Like Horses.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Speak Softly - Like Horses.stem_unvoice.mp3,un-voices,un-voices,True,0.9998161743011594,0.0001838256988405649,0.9998161743011594,logreg
-The Doppler Shift - Atrophy.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\The Doppler Shift - Atrophy.stem_unvoice.mp3,un-voices,un-voices,True,0.9999982756275189,1.7243724811525834e-06,0.9999982756275189,logreg
-The Easton Ellises (Baumi) - SDRNR.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\The Easton Ellises (Baumi) - SDRNR.stem_unvoice.mp3,un-voices,un-voices,True,0.7924913723729392,0.20750862762706074,0.7924913723729392,logreg
-The Easton Ellises - Falcon 69.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\The Easton Ellises - Falcon 69.stem_unvoice.mp3,un-voices,un-voices,True,0.9955733609553046,0.004426639044695434,0.9955733609553046,logreg
-The Long Wait - Dark Horses.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\The Long Wait - Dark Horses.stem_unvoice.mp3,un-voices,un-voices,True,0.9992822004624748,0.0007177995375251937,0.9992822004624748,logreg
-The Mountaineering Club - Mallory.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\The Mountaineering Club - Mallory.stem_unvoice.mp3,un-voices,un-voices,True,0.9998533424932765,0.0001466575067234851,0.9998533424932765,logreg
-The Sunshine Garcia Band - For I Am The Moon.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\The Sunshine Garcia Band - For I Am The Moon.stem_unvoice.mp3,un-voices,un-voices,True,0.7602143876411556,0.23978561235884438,0.7602143876411556,logreg
-Timboz - Pony.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Timboz - Pony.stem_unvoice.mp3,un-voices,un-voices,True,0.9996184129405885,0.0003815870594115339,0.9996184129405885,logreg
-Tom McKenzie - Directions.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Tom McKenzie - Directions.stem_unvoice.mp3,un-voices,un-voices,True,0.9999588303650122,4.1169634987832665e-05,0.9999588303650122,logreg
-Triviul feat. The Fiend - Widow.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Triviul feat. The Fiend - Widow.stem_unvoice.mp3,un-voices,un-voices,True,0.7958372551049104,0.2041627448950895,0.7958372551049104,logreg
-We Fell From The Sky - Not You.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\We Fell From The Sky - Not You.stem_unvoice.mp3,un-voices,un-voices,True,0.999970724411452,2.927558854800463e-05,0.999970724411452,logreg
-Zeno - Signs.stem_unvoice.mp3,D:\Project\MusicSort\testing\un-voices\Zeno - Signs.stem_unvoice.mp3,un-voices,un-voices,True,0.9953167368761187,0.00468326312388136,0.9953167368761187,logreg
+model,display_name,filename,file_path,true_label_id,true_label,predicted_label_id,predicted_label,correct,prob_un_voice,prob_voice,confidence
+logreg,Logistic Regression,00001.mp3,D:\Project\MusicSort\testing\voices\00001.mp3,1,voices,1,voices,True,4.183433155446892e-08,0.9999999581656684,0.9999999581656684
+logreg,Logistic Regression,00002.mp3,D:\Project\MusicSort\testing\voices\00002.mp3,1,voices,1,voices,True,0.15001766309537545,0.8499823369046245,0.8499823369046245
+logreg,Logistic Regression,00003.mp3,D:\Project\MusicSort\testing\voices\00003.mp3,1,voices,1,voices,True,0.0001453647338690578,0.9998546352661309,0.9998546352661309
+logreg,Logistic Regression,00004.mp3,D:\Project\MusicSort\testing\voices\00004.mp3,1,voices,1,voices,True,3.765013545997675e-05,0.99996234986454,0.99996234986454
+logreg,Logistic Regression,00005.mp3,D:\Project\MusicSort\testing\voices\00005.mp3,1,voices,1,voices,True,0.0006932141016455784,0.9993067858983544,0.9993067858983544
+logreg,Logistic Regression,00006.mp3,D:\Project\MusicSort\testing\voices\00006.mp3,1,voices,1,voices,True,4.148573834994451e-05,0.99995851426165,0.99995851426165
+logreg,Logistic Regression,00007.mp3,D:\Project\MusicSort\testing\voices\00007.mp3,1,voices,1,voices,True,0.2697135673949592,0.7302864326050408,0.7302864326050408
+logreg,Logistic Regression,00008.mp3,D:\Project\MusicSort\testing\voices\00008.mp3,1,voices,0,un-voices,False,0.6927163368865609,0.30728366311343913,0.6927163368865609
+logreg,Logistic Regression,00009.mp3,D:\Project\MusicSort\testing\voices\00009.mp3,1,voices,1,voices,True,0.0009034956136654282,0.9990965043863346,0.9990965043863346
+logreg,Logistic Regression,00010.mp3,D:\Project\MusicSort\testing\voices\00010.mp3,1,voices,1,voices,True,0.014929361131613694,0.9850706388683863,0.9850706388683863
+logreg,Logistic Regression,00011.mp3,D:\Project\MusicSort\testing\voices\00011.mp3,1,voices,1,voices,True,0.01979999997924331,0.9802000000207567,0.9802000000207567
+logreg,Logistic Regression,00012.mp3,D:\Project\MusicSort\testing\voices\00012.mp3,1,voices,1,voices,True,0.011003235819056822,0.9889967641809432,0.9889967641809432
+logreg,Logistic Regression,00013.mp3,D:\Project\MusicSort\testing\voices\00013.mp3,1,voices,1,voices,True,5.999146223678586e-06,0.9999940008537763,0.9999940008537763
+logreg,Logistic Regression,00014.mp3,D:\Project\MusicSort\testing\voices\00014.mp3,1,voices,1,voices,True,0.00024633291908349175,0.9997536670809165,0.9997536670809165
+logreg,Logistic Regression,00015.mp3,D:\Project\MusicSort\testing\voices\00015.mp3,1,voices,1,voices,True,5.883447212751136e-06,0.9999941165527872,0.9999941165527872
+logreg,Logistic Regression,00016.mp3,D:\Project\MusicSort\testing\voices\00016.mp3,1,voices,1,voices,True,0.0012433984592141734,0.9987566015407858,0.9987566015407858
+logreg,Logistic Regression,00017.mp3,D:\Project\MusicSort\testing\voices\00017.mp3,1,voices,1,voices,True,0.0012433984592141734,0.9987566015407858,0.9987566015407858
+logreg,Logistic Regression,00018.mp3,D:\Project\MusicSort\testing\voices\00018.mp3,1,voices,1,voices,True,1.877103794623025e-08,0.999999981228962,0.999999981228962
+logreg,Logistic Regression,00019.mp3,D:\Project\MusicSort\testing\voices\00019.mp3,1,voices,1,voices,True,0.0038253694208966182,0.9961746305791034,0.9961746305791034
+logreg,Logistic Regression,00020.mp3,D:\Project\MusicSort\testing\voices\00020.mp3,1,voices,1,voices,True,1.3034399559797016e-05,0.9999869656004402,0.9999869656004402
+logreg,Logistic Regression,00021.mp3,D:\Project\MusicSort\testing\voices\00021.mp3,1,voices,1,voices,True,0.0009962493640969239,0.9990037506359031,0.9990037506359031
+logreg,Logistic Regression,00022.mp3,D:\Project\MusicSort\testing\voices\00022.mp3,1,voices,1,voices,True,1.1634346819278107e-09,0.9999999988365653,0.9999999988365653
+logreg,Logistic Regression,00023.mp3,D:\Project\MusicSort\testing\voices\00023.mp3,1,voices,1,voices,True,1.3009971544519772e-08,0.9999999869900285,0.9999999869900285
+logreg,Logistic Regression,00024.mp3,D:\Project\MusicSort\testing\voices\00024.mp3,1,voices,1,voices,True,0.00022155436562376618,0.9997784456343762,0.9997784456343762
+logreg,Logistic Regression,00025.mp3,D:\Project\MusicSort\testing\voices\00025.mp3,1,voices,1,voices,True,9.377698951817948e-07,0.9999990622301048,0.9999990622301048
+logreg,Logistic Regression,00026.mp3,D:\Project\MusicSort\testing\voices\00026.mp3,1,voices,1,voices,True,0.004994373983316702,0.9950056260166833,0.9950056260166833
+logreg,Logistic Regression,00027.mp3,D:\Project\MusicSort\testing\voices\00027.mp3,1,voices,1,voices,True,0.007651594914672044,0.992348405085328,0.992348405085328
+logreg,Logistic Regression,00028.mp3,D:\Project\MusicSort\testing\voices\00028.mp3,1,voices,1,voices,True,0.21602810149285723,0.7839718985071428,0.7839718985071428
+logreg,Logistic Regression,00029.mp3,D:\Project\MusicSort\testing\voices\00029.mp3,1,voices,1,voices,True,2.7051592699223193e-06,0.9999972948407301,0.9999972948407301
+logreg,Logistic Regression,00030.mp3,D:\Project\MusicSort\testing\voices\00030.mp3,1,voices,1,voices,True,4.552446111893982e-05,0.9999544755388811,0.9999544755388811
+logreg,Logistic Regression,00031.mp3,D:\Project\MusicSort\testing\voices\00031.mp3,1,voices,1,voices,True,0.0006926771024848843,0.9993073228975151,0.9993073228975151
+logreg,Logistic Regression,00032.mp3,D:\Project\MusicSort\testing\voices\00032.mp3,1,voices,1,voices,True,0.0002796196185858024,0.9997203803814142,0.9997203803814142
+logreg,Logistic Regression,00033.mp3,D:\Project\MusicSort\testing\voices\00033.mp3,1,voices,1,voices,True,0.00031067208548885006,0.9996893279145111,0.9996893279145111
+logreg,Logistic Regression,00034.mp3,D:\Project\MusicSort\testing\voices\00034.mp3,1,voices,1,voices,True,0.0010703596086234501,0.9989296403913765,0.9989296403913765
+logreg,Logistic Regression,00035.mp3,D:\Project\MusicSort\testing\voices\00035.mp3,1,voices,1,voices,True,0.00215125195665844,0.9978487480433416,0.9978487480433416
+logreg,Logistic Regression,00036.mp3,D:\Project\MusicSort\testing\voices\00036.mp3,1,voices,1,voices,True,0.0031577134641229687,0.996842286535877,0.996842286535877
+logreg,Logistic Regression,00037.mp3,D:\Project\MusicSort\testing\voices\00037.mp3,1,voices,1,voices,True,0.00019885492031013197,0.9998011450796899,0.9998011450796899
+logreg,Logistic Regression,00038.mp3,D:\Project\MusicSort\testing\voices\00038.mp3,1,voices,1,voices,True,4.524514533332802e-05,0.9999547548546667,0.9999547548546667
+logreg,Logistic Regression,00039.mp3,D:\Project\MusicSort\testing\voices\00039.mp3,1,voices,1,voices,True,9.294280900462581e-10,0.9999999990705719,0.9999999990705719
+logreg,Logistic Regression,00040.mp3,D:\Project\MusicSort\testing\voices\00040.mp3,1,voices,1,voices,True,5.590014017231582e-07,0.9999994409985983,0.9999994409985983
+logreg,Logistic Regression,00041.mp3,D:\Project\MusicSort\testing\voices\00041.mp3,1,voices,1,voices,True,0.002939434628974724,0.9970605653710253,0.9970605653710253
+logreg,Logistic Regression,00042.mp3,D:\Project\MusicSort\testing\voices\00042.mp3,1,voices,1,voices,True,0.002939434628974724,0.9970605653710253,0.9970605653710253
+logreg,Logistic Regression,00043.mp3,D:\Project\MusicSort\testing\voices\00043.mp3,1,voices,1,voices,True,0.0006950873177015149,0.9993049126822985,0.9993049126822985
+logreg,Logistic Regression,00044.mp3,D:\Project\MusicSort\testing\voices\00044.mp3,1,voices,1,voices,True,3.5189841429694724e-07,0.9999996481015857,0.9999996481015857
+logreg,Logistic Regression,00045.mp3,D:\Project\MusicSort\testing\voices\00045.mp3,1,voices,1,voices,True,3.5189841429694724e-07,0.9999996481015857,0.9999996481015857
+logreg,Logistic Regression,00046.mp3,D:\Project\MusicSort\testing\voices\00046.mp3,1,voices,1,voices,True,9.969916336949325e-08,0.9999999003008366,0.9999999003008366
+logreg,Logistic Regression,00047.mp3,D:\Project\MusicSort\testing\voices\00047.mp3,1,voices,1,voices,True,9.969916336949325e-08,0.9999999003008366,0.9999999003008366
+logreg,Logistic Regression,00048.mp3,D:\Project\MusicSort\testing\voices\00048.mp3,1,voices,1,voices,True,1.5675726296682235e-05,0.9999843242737033,0.9999843242737033
+logreg,Logistic Regression,00049.mp3,D:\Project\MusicSort\testing\voices\00049.mp3,1,voices,1,voices,True,1.5675726296682235e-05,0.9999843242737033,0.9999843242737033
+logreg,Logistic Regression,00050.mp3,D:\Project\MusicSort\testing\voices\00050.mp3,1,voices,0,un-voices,False,0.6019737319335263,0.3980262680664737,0.6019737319335263
+logreg,Logistic Regression,00051.mp3,D:\Project\MusicSort\testing\voices\00051.mp3,1,voices,0,un-voices,False,0.6019737319335263,0.3980262680664737,0.6019737319335263
+logreg,Logistic Regression,00052.mp3,D:\Project\MusicSort\testing\voices\00052.mp3,1,voices,1,voices,True,0.023713192682641493,0.9762868073173585,0.9762868073173585
+logreg,Logistic Regression,00053.mp3,D:\Project\MusicSort\testing\voices\00053.mp3,1,voices,1,voices,True,8.214299375208789e-05,0.9999178570062479,0.9999178570062479
+logreg,Logistic Regression,00054.mp3,D:\Project\MusicSort\testing\voices\00054.mp3,1,voices,1,voices,True,9.102623942269794e-06,0.9999908973760577,0.9999908973760577
+logreg,Logistic Regression,00055.mp3,D:\Project\MusicSort\testing\voices\00055.mp3,1,voices,1,voices,True,9.102623942269794e-06,0.9999908973760577,0.9999908973760577
+logreg,Logistic Regression,00056.mp3,D:\Project\MusicSort\testing\voices\00056.mp3,1,voices,1,voices,True,8.844868082391599e-08,0.9999999115513192,0.9999999115513192
+logreg,Logistic Regression,00057.mp3,D:\Project\MusicSort\testing\voices\00057.mp3,1,voices,1,voices,True,0.00011692549713093747,0.9998830745028691,0.9998830745028691
+logreg,Logistic Regression,00058.mp3,D:\Project\MusicSort\testing\voices\00058.mp3,1,voices,1,voices,True,9.462647750413389e-05,0.9999053735224959,0.9999053735224959
+logreg,Logistic Regression,00059.mp3,D:\Project\MusicSort\testing\voices\00059.mp3,1,voices,1,voices,True,2.5525640652057646e-05,0.9999744743593479,0.9999744743593479
+logreg,Logistic Regression,00060.mp3,D:\Project\MusicSort\testing\voices\00060.mp3,1,voices,1,voices,True,0.00017735945846342194,0.9998226405415366,0.9998226405415366
+logreg,Logistic Regression,00061.mp3,D:\Project\MusicSort\testing\voices\00061.mp3,1,voices,1,voices,True,0.0031921270167357685,0.9968078729832642,0.9968078729832642
+logreg,Logistic Regression,00062.mp3,D:\Project\MusicSort\testing\voices\00062.mp3,1,voices,1,voices,True,9.629388508791692e-09,0.9999999903706115,0.9999999903706115
+logreg,Logistic Regression,00063.mp3,D:\Project\MusicSort\testing\voices\00063.mp3,1,voices,1,voices,True,0.05324769708093813,0.9467523029190619,0.9467523029190619
+logreg,Logistic Regression,00064.mp3,D:\Project\MusicSort\testing\voices\00064.mp3,1,voices,1,voices,True,7.956524328278647e-12,0.9999999999920435,0.9999999999920435
+logreg,Logistic Regression,00065.mp3,D:\Project\MusicSort\testing\voices\00065.mp3,1,voices,1,voices,True,1.2770435482090114e-05,0.9999872295645179,0.9999872295645179
+logreg,Logistic Regression,00066.mp3,D:\Project\MusicSort\testing\voices\00066.mp3,1,voices,1,voices,True,2.237158115425686e-07,0.9999997762841885,0.9999997762841885
+logreg,Logistic Regression,00067.mp3,D:\Project\MusicSort\testing\voices\00067.mp3,1,voices,1,voices,True,3.6502995884868383e-06,0.9999963497004115,0.9999963497004115
+logreg,Logistic Regression,00068.mp3,D:\Project\MusicSort\testing\voices\00068.mp3,1,voices,1,voices,True,0.00017086049436132456,0.9998291395056387,0.9998291395056387
+logreg,Logistic Regression,00069.mp3,D:\Project\MusicSort\testing\voices\00069.mp3,1,voices,1,voices,True,0.2020930779909904,0.7979069220090096,0.7979069220090096
+logreg,Logistic Regression,00070.mp3,D:\Project\MusicSort\testing\voices\00070.mp3,1,voices,1,voices,True,0.34854997847366687,0.6514500215263331,0.6514500215263331
+logreg,Logistic Regression,00071.mp3,D:\Project\MusicSort\testing\voices\00071.mp3,1,voices,1,voices,True,1.4743961607166511e-08,0.9999999852560384,0.9999999852560384
+logreg,Logistic Regression,00072.mp3,D:\Project\MusicSort\testing\voices\00072.mp3,1,voices,1,voices,True,3.7898269465985734e-06,0.9999962101730534,0.9999962101730534
+logreg,Logistic Regression,00073.mp3,D:\Project\MusicSort\testing\voices\00073.mp3,1,voices,0,un-voices,False,0.916222287709566,0.083777712290434,0.916222287709566
+logreg,Logistic Regression,00074.mp3,D:\Project\MusicSort\testing\voices\00074.mp3,1,voices,1,voices,True,0.0003478502209314227,0.9996521497790686,0.9996521497790686
+logreg,Logistic Regression,00075.mp3,D:\Project\MusicSort\testing\voices\00075.mp3,1,voices,1,voices,True,3.836225304754137e-06,0.9999961637746952,0.9999961637746952
+logreg,Logistic Regression,00076.mp3,D:\Project\MusicSort\testing\voices\00076.mp3,1,voices,1,voices,True,2.6262284942291103e-06,0.9999973737715058,0.9999973737715058
+logreg,Logistic Regression,00077.mp3,D:\Project\MusicSort\testing\voices\00077.mp3,1,voices,1,voices,True,0.008448656322617154,0.9915513436773828,0.9915513436773828
+logreg,Logistic Regression,00078.mp3,D:\Project\MusicSort\testing\voices\00078.mp3,1,voices,1,voices,True,0.0011260595676946261,0.9988739404323054,0.9988739404323054
+logreg,Logistic Regression,00079.mp3,D:\Project\MusicSort\testing\voices\00079.mp3,1,voices,1,voices,True,7.805343707922852e-06,0.9999921946562921,0.9999921946562921
+logreg,Logistic Regression,00080.mp3,D:\Project\MusicSort\testing\voices\00080.mp3,1,voices,1,voices,True,1.7346759356051678e-05,0.999982653240644,0.999982653240644
+logreg,Logistic Regression,00081.mp3,D:\Project\MusicSort\testing\voices\00081.mp3,1,voices,1,voices,True,0.18045403697161932,0.8195459630283807,0.8195459630283807
+logreg,Logistic Regression,00082.mp3,D:\Project\MusicSort\testing\voices\00082.mp3,1,voices,1,voices,True,0.10940140045578672,0.8905985995442133,0.8905985995442133
+logreg,Logistic Regression,00083.mp3,D:\Project\MusicSort\testing\voices\00083.mp3,1,voices,1,voices,True,7.579668871438017e-07,0.9999992420331129,0.9999992420331129
+logreg,Logistic Regression,00084.mp3,D:\Project\MusicSort\testing\voices\00084.mp3,1,voices,1,voices,True,3.007739746152538e-08,0.9999999699226025,0.9999999699226025
+logreg,Logistic Regression,00085.mp3,D:\Project\MusicSort\testing\voices\00085.mp3,1,voices,1,voices,True,0.0027846219103687675,0.9972153780896312,0.9972153780896312
+logreg,Logistic Regression,00086.mp3,D:\Project\MusicSort\testing\voices\00086.mp3,1,voices,1,voices,True,0.4467969843433429,0.5532030156566571,0.5532030156566571
+logreg,Logistic Regression,00087.mp3,D:\Project\MusicSort\testing\voices\00087.mp3,1,voices,1,voices,True,0.0015951561071091414,0.9984048438928909,0.9984048438928909
+logreg,Logistic Regression,00088.mp3,D:\Project\MusicSort\testing\voices\00088.mp3,1,voices,1,voices,True,0.000271531321070162,0.9997284686789298,0.9997284686789298
+logreg,Logistic Regression,00089.mp3,D:\Project\MusicSort\testing\voices\00089.mp3,1,voices,1,voices,True,0.022496673404883705,0.9775033265951163,0.9775033265951163
+logreg,Logistic Regression,00090.mp3,D:\Project\MusicSort\testing\voices\00090.mp3,1,voices,1,voices,True,0.0034907982531158233,0.9965092017468842,0.9965092017468842
+logreg,Logistic Regression,00091.mp3,D:\Project\MusicSort\testing\voices\00091.mp3,1,voices,1,voices,True,2.167822910048578e-05,0.9999783217708995,0.9999783217708995
+logreg,Logistic Regression,00092.mp3,D:\Project\MusicSort\testing\voices\00092.mp3,1,voices,1,voices,True,5.033055627823302e-08,0.9999999496694437,0.9999999496694437
+logreg,Logistic Regression,00093.mp3,D:\Project\MusicSort\testing\voices\00093.mp3,1,voices,1,voices,True,0.014923141101329751,0.9850768588986702,0.9850768588986702
+logreg,Logistic Regression,00094.mp3,D:\Project\MusicSort\testing\voices\00094.mp3,1,voices,1,voices,True,0.0005089442888153162,0.9994910557111847,0.9994910557111847
+logreg,Logistic Regression,00095.mp3,D:\Project\MusicSort\testing\voices\00095.mp3,1,voices,1,voices,True,0.00015566585954751577,0.9998443341404525,0.9998443341404525
+logreg,Logistic Regression,00096.mp3,D:\Project\MusicSort\testing\voices\00096.mp3,1,voices,1,voices,True,0.0002486030981881937,0.9997513969018118,0.9997513969018118
+logreg,Logistic Regression,00097.mp3,D:\Project\MusicSort\testing\voices\00097.mp3,1,voices,1,voices,True,1.637240384133598e-05,0.9999836275961587,0.9999836275961587
+logreg,Logistic Regression,00098.mp3,D:\Project\MusicSort\testing\voices\00098.mp3,1,voices,0,un-voices,False,0.9128669417915517,0.08713305820844829,0.9128669417915517
+logreg,Logistic Regression,00099.mp3,D:\Project\MusicSort\testing\voices\00099.mp3,1,voices,1,voices,True,0.005068644123459198,0.9949313558765408,0.9949313558765408
+logreg,Logistic Regression,00100.mp3,D:\Project\MusicSort\testing\voices\00100.mp3,1,voices,1,voices,True,0.0018536373255082506,0.9981463626744917,0.9981463626744917
+logreg,Logistic Regression,00101.mp3,D:\Project\MusicSort\testing\voices\00101.mp3,1,voices,1,voices,True,0.10849635681545744,0.8915036431845426,0.8915036431845426
+logreg,Logistic Regression,00102.mp3,D:\Project\MusicSort\testing\voices\00102.mp3,1,voices,1,voices,True,7.0607465839644945e-06,0.999992939253416,0.999992939253416
+logreg,Logistic Regression,00103.mp3,D:\Project\MusicSort\testing\voices\00103.mp3,1,voices,1,voices,True,7.965752939187443e-05,0.9999203424706081,0.9999203424706081
+logreg,Logistic Regression,00104.mp3,D:\Project\MusicSort\testing\voices\00104.mp3,1,voices,1,voices,True,5.770127676774095e-07,0.9999994229872323,0.9999994229872323
+logreg,Logistic Regression,00105.mp3,D:\Project\MusicSort\testing\voices\00105.mp3,1,voices,1,voices,True,0.02344176006195131,0.9765582399380487,0.9765582399380487
+logreg,Logistic Regression,00106.mp3,D:\Project\MusicSort\testing\voices\00106.mp3,1,voices,1,voices,True,2.4930368880404785e-10,0.9999999997506963,0.9999999997506963
+logreg,Logistic Regression,00107.mp3,D:\Project\MusicSort\testing\voices\00107.mp3,1,voices,1,voices,True,0.006822824180290343,0.9931771758197097,0.9931771758197097
+logreg,Logistic Regression,00108.mp3,D:\Project\MusicSort\testing\voices\00108.mp3,1,voices,1,voices,True,2.9850031457057113e-05,0.9999701499685429,0.9999701499685429
+logreg,Logistic Regression,00109.mp3,D:\Project\MusicSort\testing\voices\00109.mp3,1,voices,1,voices,True,0.13048017765245457,0.8695198223475454,0.8695198223475454
+logreg,Logistic Regression,00110.mp3,D:\Project\MusicSort\testing\voices\00110.mp3,1,voices,1,voices,True,0.0038915471337162,0.9961084528662838,0.9961084528662838
+logreg,Logistic Regression,00111.mp3,D:\Project\MusicSort\testing\voices\00111.mp3,1,voices,1,voices,True,2.318605403006657e-06,0.999997681394597,0.999997681394597
+logreg,Logistic Regression,00112.mp3,D:\Project\MusicSort\testing\voices\00112.mp3,1,voices,0,un-voices,False,0.9999995276810733,4.723189267788294e-07,0.9999995276810733
+logreg,Logistic Regression,00113.mp3,D:\Project\MusicSort\testing\voices\00113.mp3,1,voices,0,un-voices,False,0.9999810624282355,1.8937571764562073e-05,0.9999810624282355
+logreg,Logistic Regression,00114.mp3,D:\Project\MusicSort\testing\voices\00114.mp3,1,voices,1,voices,True,0.3614932042978638,0.6385067957021362,0.6385067957021362
+logreg,Logistic Regression,00115.mp3,D:\Project\MusicSort\testing\voices\00115.mp3,1,voices,0,un-voices,False,0.7116190927856341,0.2883809072143659,0.7116190927856341
+logreg,Logistic Regression,00116.mp3,D:\Project\MusicSort\testing\voices\00116.mp3,1,voices,1,voices,True,1.5239865288729781e-05,0.9999847601347113,0.9999847601347113
+logreg,Logistic Regression,00117.mp3,D:\Project\MusicSort\testing\voices\00117.mp3,1,voices,1,voices,True,0.001808664506866342,0.9981913354931337,0.9981913354931337
+logreg,Logistic Regression,00118.mp3,D:\Project\MusicSort\testing\voices\00118.mp3,1,voices,1,voices,True,9.648108652893228e-06,0.9999903518913471,0.9999903518913471
+logreg,Logistic Regression,00119.mp3,D:\Project\MusicSort\testing\voices\00119.mp3,1,voices,1,voices,True,5.083323539878393e-09,0.9999999949166765,0.9999999949166765
+logreg,Logistic Regression,00120.mp3,D:\Project\MusicSort\testing\voices\00120.mp3,1,voices,1,voices,True,4.802067548936861e-06,0.9999951979324511,0.9999951979324511
+logreg,Logistic Regression,00121.mp3,D:\Project\MusicSort\testing\voices\00121.mp3,1,voices,0,un-voices,False,0.9924518693857938,0.007548130614206193,0.9924518693857938
+logreg,Logistic Regression,00122.mp3,D:\Project\MusicSort\testing\voices\00122.mp3,1,voices,0,un-voices,False,0.7849274475410375,0.21507255245896248,0.7849274475410375
+logreg,Logistic Regression,00123.mp3,D:\Project\MusicSort\testing\voices\00123.mp3,1,voices,1,voices,True,0.2781007531593678,0.7218992468406322,0.7218992468406322
+logreg,Logistic Regression,00124.mp3,D:\Project\MusicSort\testing\voices\00124.mp3,1,voices,0,un-voices,False,0.5709542689599936,0.4290457310400065,0.5709542689599936
+logreg,Logistic Regression,00125.mp3,D:\Project\MusicSort\testing\voices\00125.mp3,1,voices,0,un-voices,False,0.8951436755483247,0.10485632445167525,0.8951436755483247
+logreg,Logistic Regression,00126.mp3,D:\Project\MusicSort\testing\voices\00126.mp3,1,voices,1,voices,True,0.020539496763306686,0.9794605032366933,0.9794605032366933
+logreg,Logistic Regression,00127.mp3,D:\Project\MusicSort\testing\voices\00127.mp3,1,voices,1,voices,True,0.0006989394053346087,0.9993010605946654,0.9993010605946654
+logreg,Logistic Regression,00128.mp3,D:\Project\MusicSort\testing\voices\00128.mp3,1,voices,1,voices,True,0.0024930766482255118,0.9975069233517745,0.9975069233517745
+logreg,Logistic Regression,00129.mp3,D:\Project\MusicSort\testing\voices\00129.mp3,1,voices,1,voices,True,4.256830404281153e-06,0.9999957431695957,0.9999957431695957
+logreg,Logistic Regression,00130.mp3,D:\Project\MusicSort\testing\voices\00130.mp3,1,voices,0,un-voices,False,0.9482134372727582,0.05178656272724177,0.9482134372727582
+logreg,Logistic Regression,00131.mp3,D:\Project\MusicSort\testing\voices\00131.mp3,1,voices,1,voices,True,0.0003234271427805524,0.9996765728572194,0.9996765728572194
+logreg,Logistic Regression,00132.mp3,D:\Project\MusicSort\testing\voices\00132.mp3,1,voices,1,voices,True,0.0003996022261111287,0.9996003977738889,0.9996003977738889
+logreg,Logistic Regression,00133.mp3,D:\Project\MusicSort\testing\voices\00133.mp3,1,voices,1,voices,True,0.004365060812261179,0.9956349391877388,0.9956349391877388
+logreg,Logistic Regression,00134.mp3,D:\Project\MusicSort\testing\voices\00134.mp3,1,voices,1,voices,True,0.007736631579482234,0.9922633684205178,0.9922633684205178
+logreg,Logistic Regression,00001.mp3,D:\Project\MusicSort\testing\un-voices\00001.mp3,0,un-voices,1,voices,False,0.022318035755321763,0.9776819642446782,0.9776819642446782
+logreg,Logistic Regression,00002.mp3,D:\Project\MusicSort\testing\un-voices\00002.mp3,0,un-voices,1,voices,False,0.1726183268382846,0.8273816731617154,0.8273816731617154
+logreg,Logistic Regression,00003.mp3,D:\Project\MusicSort\testing\un-voices\00003.mp3,0,un-voices,0,un-voices,True,0.8682302640303712,0.13176973596962888,0.8682302640303712
+logreg,Logistic Regression,00004.mp3,D:\Project\MusicSort\testing\un-voices\00004.mp3,0,un-voices,0,un-voices,True,0.9656957405528389,0.034304259447161076,0.9656957405528389
+logreg,Logistic Regression,00005.mp3,D:\Project\MusicSort\testing\un-voices\00005.mp3,0,un-voices,0,un-voices,True,0.9979851259501877,0.0020148740498122826,0.9979851259501877
+logreg,Logistic Regression,00006.mp3,D:\Project\MusicSort\testing\un-voices\00006.mp3,0,un-voices,0,un-voices,True,0.7114174984051204,0.28858250159487964,0.7114174984051204
+logreg,Logistic Regression,00007.mp3,D:\Project\MusicSort\testing\un-voices\00007.mp3,0,un-voices,1,voices,False,0.23604473674468418,0.7639552632553158,0.7639552632553158
+logreg,Logistic Regression,00008.mp3,D:\Project\MusicSort\testing\un-voices\00008.mp3,0,un-voices,0,un-voices,True,0.9658390093753804,0.03416099062461964,0.9658390093753804
+logreg,Logistic Regression,00009.mp3,D:\Project\MusicSort\testing\un-voices\00009.mp3,0,un-voices,1,voices,False,0.00028679432448153186,0.9997132056755185,0.9997132056755185
+logreg,Logistic Regression,00010.mp3,D:\Project\MusicSort\testing\un-voices\00010.mp3,0,un-voices,0,un-voices,True,0.9969465996369185,0.0030534003630815934,0.9969465996369185
+logreg,Logistic Regression,00011.mp3,D:\Project\MusicSort\testing\un-voices\00011.mp3,0,un-voices,0,un-voices,True,0.9242895696338291,0.07571043036617083,0.9242895696338291
+logreg,Logistic Regression,00012.mp3,D:\Project\MusicSort\testing\un-voices\00012.mp3,0,un-voices,0,un-voices,True,0.6130059055405771,0.3869940944594229,0.6130059055405771
+logreg,Logistic Regression,00013.mp3,D:\Project\MusicSort\testing\un-voices\00013.mp3,0,un-voices,0,un-voices,True,0.9920305879475826,0.007969412052417454,0.9920305879475826
+logreg,Logistic Regression,00014.mp3,D:\Project\MusicSort\testing\un-voices\00014.mp3,0,un-voices,1,voices,False,0.1663925813496061,0.8336074186503939,0.8336074186503939
+logreg,Logistic Regression,00015.mp3,D:\Project\MusicSort\testing\un-voices\00015.mp3,0,un-voices,1,voices,False,0.1663925813496061,0.8336074186503939,0.8336074186503939
+logreg,Logistic Regression,00016.mp3,D:\Project\MusicSort\testing\un-voices\00016.mp3,0,un-voices,0,un-voices,True,0.9417424235176806,0.058257576482319474,0.9417424235176806
+logreg,Logistic Regression,00017.mp3,D:\Project\MusicSort\testing\un-voices\00017.mp3,0,un-voices,0,un-voices,True,0.9417424235176806,0.058257576482319474,0.9417424235176806
+logreg,Logistic Regression,00018.mp3,D:\Project\MusicSort\testing\un-voices\00018.mp3,0,un-voices,1,voices,False,0.19675713241754444,0.8032428675824556,0.8032428675824556
+logreg,Logistic Regression,00019.mp3,D:\Project\MusicSort\testing\un-voices\00019.mp3,0,un-voices,0,un-voices,True,0.9396908420189661,0.06030915798103383,0.9396908420189661
+logreg,Logistic Regression,00020.mp3,D:\Project\MusicSort\testing\un-voices\00020.mp3,0,un-voices,0,un-voices,True,0.9999835265653217,1.647343467829495e-05,0.9999835265653217
+logreg,Logistic Regression,00021.mp3,D:\Project\MusicSort\testing\un-voices\00021.mp3,0,un-voices,0,un-voices,True,0.9995761815836114,0.000423818416388639,0.9995761815836114
+logreg,Logistic Regression,00022.mp3,D:\Project\MusicSort\testing\un-voices\00022.mp3,0,un-voices,0,un-voices,True,0.9999968573228842,3.1426771157928572e-06,0.9999968573228842
+logreg,Logistic Regression,00023.mp3,D:\Project\MusicSort\testing\un-voices\00023.mp3,0,un-voices,0,un-voices,True,0.8174702887444485,0.18252971125555145,0.8174702887444485
+logreg,Logistic Regression,00024.mp3,D:\Project\MusicSort\testing\un-voices\00024.mp3,0,un-voices,0,un-voices,True,0.7347107387352982,0.2652892612647017,0.7347107387352982
+logreg,Logistic Regression,00025.mp3,D:\Project\MusicSort\testing\un-voices\00025.mp3,0,un-voices,0,un-voices,True,0.7347107387352982,0.2652892612647017,0.7347107387352982
+logreg,Logistic Regression,00026.mp3,D:\Project\MusicSort\testing\un-voices\00026.mp3,0,un-voices,0,un-voices,True,0.863457708932147,0.13654229106785296,0.863457708932147
+logreg,Logistic Regression,00027.mp3,D:\Project\MusicSort\testing\un-voices\00027.mp3,0,un-voices,0,un-voices,True,0.9512903773474997,0.048709622652500284,0.9512903773474997
+logreg,Logistic Regression,00028.mp3,D:\Project\MusicSort\testing\un-voices\00028.mp3,0,un-voices,0,un-voices,True,0.9512903773474997,0.048709622652500284,0.9512903773474997
+logreg,Logistic Regression,00029.mp3,D:\Project\MusicSort\testing\un-voices\00029.mp3,0,un-voices,0,un-voices,True,0.9998653262111368,0.00013467378886323754,0.9998653262111368
+logreg,Logistic Regression,00030.mp3,D:\Project\MusicSort\testing\un-voices\00030.mp3,0,un-voices,1,voices,False,0.34122089166349834,0.6587791083365017,0.6587791083365017
+logreg,Logistic Regression,00031.mp3,D:\Project\MusicSort\testing\un-voices\00031.mp3,0,un-voices,0,un-voices,True,0.9999999845773806,1.54226194576033e-08,0.9999999845773806
+logreg,Logistic Regression,00032.mp3,D:\Project\MusicSort\testing\un-voices\00032.mp3,0,un-voices,0,un-voices,True,0.7682157727894626,0.23178422721053735,0.7682157727894626
+logreg,Logistic Regression,00033.mp3,D:\Project\MusicSort\testing\un-voices\00033.mp3,0,un-voices,0,un-voices,True,0.701788842396837,0.29821115760316297,0.701788842396837
+logreg,Logistic Regression,00034.mp3,D:\Project\MusicSort\testing\un-voices\00034.mp3,0,un-voices,1,voices,False,0.21603665240859649,0.7839633475914035,0.7839633475914035
+logreg,Logistic Regression,00035.mp3,D:\Project\MusicSort\testing\un-voices\00035.mp3,0,un-voices,1,voices,False,0.01808738009705213,0.9819126199029479,0.9819126199029479
+logreg,Logistic Regression,00036.mp3,D:\Project\MusicSort\testing\un-voices\00036.mp3,0,un-voices,1,voices,False,0.09017780049338908,0.9098221995066109,0.9098221995066109
+logreg,Logistic Regression,00037.mp3,D:\Project\MusicSort\testing\un-voices\00037.mp3,0,un-voices,1,voices,False,0.3060388916507806,0.6939611083492194,0.6939611083492194
+logreg,Logistic Regression,00038.mp3,D:\Project\MusicSort\testing\un-voices\00038.mp3,0,un-voices,0,un-voices,True,0.9275533180303782,0.07244668196962181,0.9275533180303782
+logreg,Logistic Regression,00039.mp3,D:\Project\MusicSort\testing\un-voices\00039.mp3,0,un-voices,0,un-voices,True,0.9986176643558546,0.0013823356441453056,0.9986176643558546
+logreg,Logistic Regression,00040.mp3,D:\Project\MusicSort\testing\un-voices\00040.mp3,0,un-voices,0,un-voices,True,0.913599537913973,0.08640046208602697,0.913599537913973
+logreg,Logistic Regression,00041.mp3,D:\Project\MusicSort\testing\un-voices\00041.mp3,0,un-voices,0,un-voices,True,0.9925760212619759,0.007423978738024116,0.9925760212619759
+logreg,Logistic Regression,00042.mp3,D:\Project\MusicSort\testing\un-voices\00042.mp3,0,un-voices,0,un-voices,True,0.9999518790249909,4.812097500908814e-05,0.9999518790249909
+logreg,Logistic Regression,00043.mp3,D:\Project\MusicSort\testing\un-voices\00043.mp3,0,un-voices,0,un-voices,True,0.8687599404711361,0.13124005952886392,0.8687599404711361
+logreg,Logistic Regression,00044.mp3,D:\Project\MusicSort\testing\un-voices\00044.mp3,0,un-voices,1,voices,False,0.33888728874417906,0.6611127112558209,0.6611127112558209
+logreg,Logistic Regression,00045.mp3,D:\Project\MusicSort\testing\un-voices\00045.mp3,0,un-voices,1,voices,False,0.19071655383839925,0.8092834461616008,0.8092834461616008
+logreg,Logistic Regression,00046.mp3,D:\Project\MusicSort\testing\un-voices\00046.mp3,0,un-voices,0,un-voices,True,0.7842495878450542,0.2157504121549459,0.7842495878450542
+logreg,Logistic Regression,00047.mp3,D:\Project\MusicSort\testing\un-voices\00047.mp3,0,un-voices,0,un-voices,True,0.9998740576782476,0.00012594232175246227,0.9998740576782476
+logreg,Logistic Regression,00048.mp3,D:\Project\MusicSort\testing\un-voices\00048.mp3,0,un-voices,0,un-voices,True,0.9998017819078798,0.00019821809212015062,0.9998017819078798
+logreg,Logistic Regression,00049.mp3,D:\Project\MusicSort\testing\un-voices\00049.mp3,0,un-voices,0,un-voices,True,0.9999998886071466,1.1139285335347752e-07,0.9999998886071466
+logreg,Logistic Regression,00050.mp3,D:\Project\MusicSort\testing\un-voices\00050.mp3,0,un-voices,0,un-voices,True,0.9999994911973614,5.088026385890606e-07,0.9999994911973614
+logreg,Logistic Regression,00051.mp3,D:\Project\MusicSort\testing\un-voices\00051.mp3,0,un-voices,0,un-voices,True,0.9884406299051218,0.011559370094878191,0.9884406299051218
+logreg,Logistic Regression,00052.mp3,D:\Project\MusicSort\testing\un-voices\00052.mp3,0,un-voices,1,voices,False,0.018964629021380075,0.9810353709786199,0.9810353709786199
+logreg,Logistic Regression,00053.mp3,D:\Project\MusicSort\testing\un-voices\00053.mp3,0,un-voices,0,un-voices,True,0.9999972467817516,2.7532182484223737e-06,0.9999972467817516
+logreg,Logistic Regression,00054.mp3,D:\Project\MusicSort\testing\un-voices\00054.mp3,0,un-voices,0,un-voices,True,0.8345620078203463,0.16543799217965374,0.8345620078203463
+logreg,Logistic Regression,00055.mp3,D:\Project\MusicSort\testing\un-voices\00055.mp3,0,un-voices,0,un-voices,True,0.9999751004887274,2.4899511272596142e-05,0.9999751004887274
+logreg,Logistic Regression,00056.mp3,D:\Project\MusicSort\testing\un-voices\00056.mp3,0,un-voices,0,un-voices,True,0.9996115388111824,0.0003884611888176447,0.9996115388111824
+logreg,Logistic Regression,00057.mp3,D:\Project\MusicSort\testing\un-voices\00057.mp3,0,un-voices,0,un-voices,True,0.9957258654923075,0.004274134507692546,0.9957258654923075
+logreg,Logistic Regression,00058.mp3,D:\Project\MusicSort\testing\un-voices\00058.mp3,0,un-voices,0,un-voices,True,0.99961254570273,0.00038745429727010563,0.99961254570273
+logreg,Logistic Regression,00059.mp3,D:\Project\MusicSort\testing\un-voices\00059.mp3,0,un-voices,0,un-voices,True,0.9990583649831477,0.0009416350168522757,0.9990583649831477
+logreg,Logistic Regression,00060.mp3,D:\Project\MusicSort\testing\un-voices\00060.mp3,0,un-voices,1,voices,False,0.05409060941813548,0.9459093905818645,0.9459093905818645
+logreg,Logistic Regression,00061.mp3,D:\Project\MusicSort\testing\un-voices\00061.mp3,0,un-voices,0,un-voices,True,0.9997814636837935,0.0002185363162064836,0.9997814636837935
+logreg,Logistic Regression,00062.mp3,D:\Project\MusicSort\testing\un-voices\00062.mp3,0,un-voices,0,un-voices,True,0.999999959374426,4.06255740230965e-08,0.999999959374426
+logreg,Logistic Regression,00063.mp3,D:\Project\MusicSort\testing\un-voices\00063.mp3,0,un-voices,0,un-voices,True,0.9472233746654528,0.052776625334547245,0.9472233746654528
+logreg,Logistic Regression,00064.mp3,D:\Project\MusicSort\testing\un-voices\00064.mp3,0,un-voices,0,un-voices,True,0.9993827208983234,0.0006172791016766713,0.9993827208983234
+logreg,Logistic Regression,00065.mp3,D:\Project\MusicSort\testing\un-voices\00065.mp3,0,un-voices,0,un-voices,True,0.99901705289752,0.0009829471024800703,0.99901705289752
+logreg,Logistic Regression,00066.mp3,D:\Project\MusicSort\testing\un-voices\00066.mp3,0,un-voices,0,un-voices,True,0.999999136544513,8.634554869523285e-07,0.999999136544513
+logreg,Logistic Regression,00067.mp3,D:\Project\MusicSort\testing\un-voices\00067.mp3,0,un-voices,0,un-voices,True,0.9999874790737745,1.2520926225470965e-05,0.9999874790737745
+logreg,Logistic Regression,00068.mp3,D:\Project\MusicSort\testing\un-voices\00068.mp3,0,un-voices,0,un-voices,True,0.999810916783191,0.00018908321680896604,0.999810916783191
+logreg,Logistic Regression,00069.mp3,D:\Project\MusicSort\testing\un-voices\00069.mp3,0,un-voices,0,un-voices,True,0.9999509284424989,4.907155750112883e-05,0.9999509284424989
+logreg,Logistic Regression,00070.mp3,D:\Project\MusicSort\testing\un-voices\00070.mp3,0,un-voices,0,un-voices,True,0.9439703542608995,0.05602964573910056,0.9439703542608995
+logreg,Logistic Regression,00071.mp3,D:\Project\MusicSort\testing\un-voices\00071.mp3,0,un-voices,0,un-voices,True,0.9999998245260655,1.7547393448273914e-07,0.9999998245260655
+logreg,Logistic Regression,00072.mp3,D:\Project\MusicSort\testing\un-voices\00072.mp3,0,un-voices,0,un-voices,True,0.8516655112125118,0.1483344887874882,0.8516655112125118
+logreg,Logistic Regression,00073.mp3,D:\Project\MusicSort\testing\un-voices\00073.mp3,0,un-voices,0,un-voices,True,0.9999999887384025,1.1261597574718104e-08,0.9999999887384025
+logreg,Logistic Regression,00074.mp3,D:\Project\MusicSort\testing\un-voices\00074.mp3,0,un-voices,0,un-voices,True,0.9999963376874949,3.6623125051781048e-06,0.9999963376874949
+logreg,Logistic Regression,00075.mp3,D:\Project\MusicSort\testing\un-voices\00075.mp3,0,un-voices,0,un-voices,True,0.9916355769021782,0.008364423097821852,0.9916355769021782
+logreg,Logistic Regression,00076.mp3,D:\Project\MusicSort\testing\un-voices\00076.mp3,0,un-voices,0,un-voices,True,0.9999999845922583,1.540774179983404e-08,0.9999999845922583
+logreg,Logistic Regression,00077.mp3,D:\Project\MusicSort\testing\un-voices\00077.mp3,0,un-voices,0,un-voices,True,0.9999999923116286,7.688371419077353e-09,0.9999999923116286
+logreg,Logistic Regression,00078.mp3,D:\Project\MusicSort\testing\un-voices\00078.mp3,0,un-voices,0,un-voices,True,0.9999998649089692,1.3509103075826758e-07,0.9999998649089692
+logreg,Logistic Regression,00079.mp3,D:\Project\MusicSort\testing\un-voices\00079.mp3,0,un-voices,0,un-voices,True,0.9999935947343805,6.405265619429059e-06,0.9999935947343805
+logreg,Logistic Regression,00080.mp3,D:\Project\MusicSort\testing\un-voices\00080.mp3,0,un-voices,0,un-voices,True,0.6578703463447921,0.3421296536552079,0.6578703463447921
+logreg,Logistic Regression,00081.mp3,D:\Project\MusicSort\testing\un-voices\00081.mp3,0,un-voices,0,un-voices,True,0.96239720251383,0.037602797486170056,0.96239720251383
+logreg,Logistic Regression,00082.mp3,D:\Project\MusicSort\testing\un-voices\00082.mp3,0,un-voices,0,un-voices,True,0.9785654790295185,0.021434520970481517,0.9785654790295185
+logreg,Logistic Regression,00083.mp3,D:\Project\MusicSort\testing\un-voices\00083.mp3,0,un-voices,0,un-voices,True,0.9999982299827511,1.7700172488990906e-06,0.9999982299827511
+logreg,Logistic Regression,00084.mp3,D:\Project\MusicSort\testing\un-voices\00084.mp3,0,un-voices,0,un-voices,True,0.9999949619864911,5.038013508885086e-06,0.9999949619864911
+logreg,Logistic Regression,00085.mp3,D:\Project\MusicSort\testing\un-voices\00085.mp3,0,un-voices,0,un-voices,True,0.9998975301584948,0.00010246984150516897,0.9998975301584948
+logreg,Logistic Regression,00086.mp3,D:\Project\MusicSort\testing\un-voices\00086.mp3,0,un-voices,0,un-voices,True,0.9990813422939185,0.0009186577060814426,0.9990813422939185
+logreg,Logistic Regression,00087.mp3,D:\Project\MusicSort\testing\un-voices\00087.mp3,0,un-voices,0,un-voices,True,0.9999923967058538,7.6032941461603e-06,0.9999923967058538
+logreg,Logistic Regression,00088.mp3,D:\Project\MusicSort\testing\un-voices\00088.mp3,0,un-voices,0,un-voices,True,0.9999999976278224,2.3721775512334587e-09,0.9999999976278224
+logreg,Logistic Regression,00089.mp3,D:\Project\MusicSort\testing\un-voices\00089.mp3,0,un-voices,0,un-voices,True,0.999960696601021,3.930339897891425e-05,0.999960696601021
+logreg,Logistic Regression,00090.mp3,D:\Project\MusicSort\testing\un-voices\00090.mp3,0,un-voices,0,un-voices,True,0.5318775870650799,0.4681224129349201,0.5318775870650799
+logreg,Logistic Regression,00091.mp3,D:\Project\MusicSort\testing\un-voices\00091.mp3,0,un-voices,0,un-voices,True,0.9993291941905785,0.0006708058094215182,0.9993291941905785
+logreg,Logistic Regression,00092.mp3,D:\Project\MusicSort\testing\un-voices\00092.mp3,0,un-voices,0,un-voices,True,0.9995447898635037,0.0004552101364963377,0.9995447898635037
+logreg,Logistic Regression,00093.mp3,D:\Project\MusicSort\testing\un-voices\00093.mp3,0,un-voices,0,un-voices,True,0.8332372074261395,0.16676279257386054,0.8332372074261395
+logreg,Logistic Regression,00094.mp3,D:\Project\MusicSort\testing\un-voices\00094.mp3,0,un-voices,0,un-voices,True,0.9999723952264155,2.7604773584496966e-05,0.9999723952264155
+logreg,Logistic Regression,00095.mp3,D:\Project\MusicSort\testing\un-voices\00095.mp3,0,un-voices,0,un-voices,True,0.9999874694172192,1.2530582780878453e-05,0.9999874694172192
+logreg,Logistic Regression,00096.mp3,D:\Project\MusicSort\testing\un-voices\00096.mp3,0,un-voices,0,un-voices,True,0.995688648001306,0.004311351998694053,0.995688648001306
+logreg,Logistic Regression,00097.mp3,D:\Project\MusicSort\testing\un-voices\00097.mp3,0,un-voices,0,un-voices,True,0.9999993358221078,6.641778922775264e-07,0.9999993358221078
+logreg,Logistic Regression,00098.mp3,D:\Project\MusicSort\testing\un-voices\00098.mp3,0,un-voices,0,un-voices,True,0.9999889633735459,1.1036626454081659e-05,0.9999889633735459

@@ -11,14 +11,16 @@
 ├── audio_features.py              # 共享模块：特征提取 + 数据集加载
 ├── model_factory.py               # 模型工厂：统一创建 SVM/BP/Bayes pipeline
 ├── evaluation_utils.py            # 共享模块：评估函数 + 结果保存
-├── train_voice_classifier.py      # 原有 SVM 训练脚本（兼容旧用法）
-├── train_compare_classifiers.py   # 三模型对比实验脚本
+├── bayes_analysis_utils.py         # 共享模块：贝叶斯专题评估与模型构建
+├── train_all_models.py            # ★ 全模型训练脚本（当前标准，7 模型）
+├── evaluate_all_models.py         # ★ 全模型评估脚本（当前标准，7 模型）
+├── train_compare_classifiers.py   # 旧：三模型对比实验（保留兼容）
+├── train_voice_classifier.py      # 旧：单独 SVM 训练（保留兼容）
 ├── predict_voice.py               # 单文件预测脚本（支持 --model 参数）
-├── evaluate_model.py              # 独立评估脚本（支持 --model 参数）
+├── evaluate_model.py              # 旧：独立评估脚本（保留兼容）
 ├── script.py                      # 数据准备：musdb18 MP4 → training/testing MP3
 ├── requirements.txt               # Python 依赖
 ├── README.md                      # 本文件
-├── CLAUDE.md                      # Claude Code 指引
 ├── training/
 │   ├── voices/                    # 训练集：有人声 MP3
 │   └── un-voices/                 # 训练集：无人声 MP3
@@ -29,17 +31,18 @@
 │   ├── voice_svm_pipeline.joblib
 │   ├── voice_bp_pipeline.joblib
 │   ├── voice_bayes_pipeline.joblib
-│   ├── model_info.json
-│   ├── model_info_svm.json
-│   ├── model_info_bp.json
-│   └── model_info_bayes.json
+│   ├── voice_gaussian_nb_retrained_pipeline.joblib
+│   ├── voice_lda_pipeline.joblib
+│   ├── voice_qda_pipeline.joblib
+│   ├── voice_logreg_pipeline.joblib
+│   └── model_info_*.json
 └── results/
-    ├── test_predictions.csv
-    ├── test_predictions_svm.csv
-    ├── test_predictions_bp.csv
-    ├── test_predictions_bayes.csv
-    ├── model_comparison.csv
-    └── model_comparison.json
+    ├── train_model_comparison.{csv,json}
+    ├── test_model_comparison.{csv,json}
+    ├── test_predictions_{model}.csv
+    ├── test_predictions_all_models.csv
+    ├── model_comparison.{csv,json}
+    └── bayes_*.{csv,json}
 ```
 
 ## 安装依赖
@@ -50,7 +53,17 @@ pip install -r requirements.txt
 
 ## 训练
 
-### 三模型对比实验（推荐）
+### 全模型训练（当前标准，7 模型）
+
+```bash
+python train_all_models.py
+```
+
+训练 SVM、BP、GaussianNB、GaussianNB(retrained)、Shrinkage LDA、Regularized QDA、Logistic Regression 共七个模型，保存到 `models/`，输出训练汇总到 `results/train_model_comparison.csv`。
+
+训练完成后用 `evaluate_all_models.py` 在测试集上评估。
+
+### 三模型对比实验（旧，保留兼容）
 
 ```bash
 python train_compare_classifiers.py
@@ -94,7 +107,17 @@ Prediction: voices (human voice)
   Probability (voice):    0.8766
 ```
 
-## 独立评估（已训练的模型）
+## 独立评估
+
+### 全模型评估（当前标准）
+
+```bash
+python evaluate_all_models.py
+```
+
+加载 `models/` 下所有已训练模型，在统一测试集上评估，输出 `results/test_model_comparison.csv` 和 `results/test_predictions_all_models.csv`。
+
+### 单模型评估（旧，保留兼容）（已训练的模型）
 
 ```bash
 # 评估单个模型
